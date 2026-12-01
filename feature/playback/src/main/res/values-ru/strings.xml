@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Сохранено. В каждой серии появится «Пропустить заставку».</string>
     <string name="player_sleep_timer">Таймер сна</string>
     <string name="player_sleep_timer_remaining">Таймер сна: осталось %1$d мин</string>
+    <string name="player_brightness_title">Яркость</string>
+    <string name="player_brightness_hint">Затемняет изображение. Настройка яркости телевизора не меняется.</string>
+    <string name="player_brightness_normal">100% (обычная)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Яркость: %1$d%%</string>
 </resources>

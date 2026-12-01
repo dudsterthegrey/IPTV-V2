@@ -8,6 +8,15 @@ import kotlinx.coroutines.flow.Flow
 interface PlayerPreferences : SettingsPreferences {
     val playerMuted: Flow<Boolean>
 
+    /**
+     * How bright the picture is shown, 30-100 percent; 100 is unchanged. TV sticks have no
+     * backlight an app can control, so the player dims the picture with an overlay instead.
+     */
+    val playerBrightnessPercent: Flow<Int>
+        get() = kotlinx.coroutines.flow.flowOf(PLAYER_BRIGHTNESS_FULL)
+
+    suspend fun setPlayerBrightnessPercent(percent: Int) = Unit
+
     val liveVariantObservations: Flow<Map<Long, LiveChannelObservedQuality>>
 
     val vodVariantObservations: Flow<Map<Long, VodVariantObservation>>
@@ -68,3 +77,7 @@ interface PlayerPreferences : SettingsPreferences {
 
     suspend fun setMultiViewPerformanceMode(mode: String)
 }
+
+const val PLAYER_BRIGHTNESS_FULL = 100
+const val PLAYER_BRIGHTNESS_MIN = 30
+

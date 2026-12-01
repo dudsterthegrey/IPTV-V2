@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Lagret. Alle episoder av serien tilbyr nå Hopp over intro.</string>
     <string name="player_sleep_timer">Sovetimer</string>
     <string name="player_sleep_timer_remaining">Sovetimer: %1$d min igjen</string>
+    <string name="player_brightness_title">Lysstyrke</string>
+    <string name="player_brightness_hint">Demper bildet. TV-ens egen lysstyrke endres ikke.</string>
+    <string name="player_brightness_normal">100 % (normal)</string>
+    <string name="player_brightness_level">%1$d %%</string>
+    <string name="player_brightness_value">Lysstyrke: %1$d %%</string>
 </resources>

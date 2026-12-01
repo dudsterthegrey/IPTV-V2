@@ -807,6 +807,18 @@ fun PlayerScreen(
             modifier = Modifier.fillMaxSize()
         )
 
+        // Picture brightness: TV sticks have no backlight an app can set, so the picture is dimmed
+        // with a dark layer above the video and below the controls.
+        val brightnessPercent by viewModel.playerBrightnessPercent()
+            .collectAsStateWithLifecycle(initialValue = com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL)
+        if (brightnessPercent < com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL) {
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .background(Color.Black.copy(alpha = (100 - brightnessPercent) / 100f))
+            )
+        }
+
         if (backButtonPlacement == PlayerBackButtonPlacement.STANDALONE) {
             PlayerBackButton(
                 onClick = onBack,
@@ -955,6 +967,7 @@ fun PlayerScreen(
             onOpenAudioTracks = { modalState = modalState.open(PlayerModal.TrackSelection(TrackType.AUDIO)) },
             onOpenVideoTracks = { modalState = modalState.open(PlayerModal.TrackSelection(TrackType.VIDEO)) },
             onOpenPlaybackSpeed = { modalState = modalState.open(PlayerModal.SpeedSelection) },
+            onOpenBrightness = { modalState = modalState.open(PlayerModal.BrightnessSelection) },
             onOpenStopPlaybackTimer = { modalState = modalState.open(PlayerModal.StopPlaybackTimer) },
             onOpenIdleStandbyTimer = { modalState = modalState.open(PlayerModal.IdleStandbyTimer) },
             onOpenAudioVideoSync = { modalState = modalState.open(PlayerModal.AudioVideoOffset) },
@@ -1097,7 +1110,8 @@ fun PlayerScreen(
             onlineSubtitleSearchAvailable = onlineSubtitleSearchAvailable,
             showVariantSelection = modalState.showVariantSelection,
             currentChannel = currentChannel,
-            showSpeedSelection = modalState.showSpeedSelection,
+            showSpeedSelection = modalState.showSpeedDialog,
+            showBrightnessSelection = modalState.showBrightnessSelection,
             showStopPlaybackTimerDialog = modalState.showStopPlaybackTimerDialog,
             showIdleStandbyTimerDialog = modalState.showIdleStandbyTimerDialog,
             canSaveChannel = currentChannel != null,

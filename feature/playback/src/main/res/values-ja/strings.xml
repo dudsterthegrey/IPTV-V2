@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">保存しました。この番組の全エピソードで「イントロをスキップ」が表示されます。</string>
     <string name="player_sleep_timer">スリープタイマー</string>
     <string name="player_sleep_timer_remaining">スリープタイマー: 残り %1$d 分</string>
+    <string name="player_brightness_title">明るさ</string>
+    <string name="player_brightness_hint">映像を暗くします。テレビ本体の明るさ設定は変わりません。</string>
+    <string name="player_brightness_normal">100%（標準）</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">明るさ: %1$d%%</string>
 </resources>

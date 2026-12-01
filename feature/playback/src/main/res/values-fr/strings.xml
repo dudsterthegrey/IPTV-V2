@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Enregistré. Chaque épisode de cette série proposera Passer l’intro.</string>
     <string name="player_sleep_timer">Minuterie de veille</string>
     <string name="player_sleep_timer_remaining">Minuterie : %1$d min restantes</string>
+    <string name="player_brightness_title">Luminosité</string>
+    <string name="player_brightness_hint">Assombrit l\'image. Le réglage de luminosité du téléviseur ne change pas.</string>
+    <string name="player_brightness_normal">100 % (normale)</string>
+    <string name="player_brightness_level">%1$d %%</string>
+    <string name="player_brightness_value">Luminosité : %1$d %%</string>
 </resources>

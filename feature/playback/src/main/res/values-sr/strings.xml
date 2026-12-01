@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Сачувано. Свака епизода ће нудити Прескочи увод.</string>
     <string name="player_sleep_timer">Тајмер за спавање</string>
     <string name="player_sleep_timer_remaining">Тајмер за спавање: још %1$d мин</string>
+    <string name="player_brightness_title">Осветљеност</string>
+    <string name="player_brightness_hint">Затамњује слику. Подешавање осветљености телевизора се не мења.</string>
+    <string name="player_brightness_normal">100% (нормално)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Осветљеност: %1$d%%</string>
 </resources>

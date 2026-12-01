@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Збережено. У кожній серії буде «Пропустити заставку».</string>
     <string name="player_sleep_timer">Таймер сну</string>
     <string name="player_sleep_timer_remaining">Таймер сну: залишилося %1$d хв</string>
+    <string name="player_brightness_title">Яскравість</string>
+    <string name="player_brightness_hint">Затемнює зображення. Налаштування яскравості телевізора не змінюється.</string>
+    <string name="player_brightness_normal">100% (звичайна)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Яскравість: %1$d%%</string>
 </resources>

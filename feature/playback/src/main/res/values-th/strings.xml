@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">บันทึกแล้ว ทุกตอนของรายการนี้จะมีปุ่มข้ามอินโทร</string>
     <string name="player_sleep_timer">ตั้งเวลาปิด</string>
     <string name="player_sleep_timer_remaining">ตั้งเวลาปิด: เหลือ %1$d นาที</string>
+    <string name="player_brightness_title">ความสว่าง</string>
+    <string name="player_brightness_hint">ทำให้ภาพมืดลง การตั้งค่าความสว่างของทีวีไม่เปลี่ยน</string>
+    <string name="player_brightness_normal">100% (ปกติ)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">ความสว่าง: %1$d%%</string>
 </resources>

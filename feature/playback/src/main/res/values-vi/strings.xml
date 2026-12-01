@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Đã lưu. Mọi tập của chương trình này sẽ có Bỏ qua phần mở đầu.</string>
     <string name="player_sleep_timer">Hẹn giờ ngủ</string>
     <string name="player_sleep_timer_remaining">Hẹn giờ ngủ: còn %1$d phút</string>
+    <string name="player_brightness_title">Độ sáng</string>
+    <string name="player_brightness_hint">Làm tối hình ảnh. Cài đặt độ sáng của TV không thay đổi.</string>
+    <string name="player_brightness_normal">100% (bình thường)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Độ sáng: %1$d%%</string>
 </resources>

@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">נשמר. כל פרק בסדרה יציע דילוג על הפתיח.</string>
     <string name="player_sleep_timer">טיימר שינה</string>
     <string name="player_sleep_timer_remaining">טיימר שינה: נותרו %1$d דק׳</string>
+    <string name="player_brightness_title">בהירות</string>
+    <string name="player_brightness_hint">מעמעם את התמונה. הגדרת הבהירות של הטלוויזיה לא משתנה.</string>
+    <string name="player_brightness_normal">100% (רגיל)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">בהירות: %1$d%%</string>
 </resources>

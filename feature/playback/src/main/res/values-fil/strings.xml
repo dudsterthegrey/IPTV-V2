@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Na-save. Mag-aalok ng Skip intro ang bawat episode ng palabas na ito.</string>
     <string name="player_sleep_timer">Sleep timer</string>
     <string name="player_sleep_timer_remaining">Sleep timer: %1$d min na lang</string>
+    <string name="player_brightness_title">Liwanag</string>
+    <string name="player_brightness_hint">Pinadidilim ang larawan. Hindi nagbabago ang sariling setting ng liwanag ng TV.</string>
+    <string name="player_brightness_normal">100% (normal)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Liwanag: %1$d%%</string>
 </resources>

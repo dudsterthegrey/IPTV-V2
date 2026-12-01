@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Guardado. Cada episodio de esta serie ofrecerá Saltar intro.</string>
     <string name="player_sleep_timer">Temporizador de apagado</string>
     <string name="player_sleep_timer_remaining">Temporizador: quedan %1$d min</string>
+    <string name="player_brightness_title">Brillo</string>
+    <string name="player_brightness_hint">Oscurece la imagen. El ajuste de brillo del televisor no cambia.</string>
+    <string name="player_brightness_normal">100 % (normal)</string>
+    <string name="player_brightness_level">%1$d %%</string>
+    <string name="player_brightness_value">Brillo: %1$d %%</string>
 </resources>

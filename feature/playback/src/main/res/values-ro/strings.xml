@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Salvat. Fiecare episod va oferi Omite introducerea.</string>
     <string name="player_sleep_timer">Temporizator de oprire</string>
     <string name="player_sleep_timer_remaining">Temporizator: mai sunt %1$d min</string>
+    <string name="player_brightness_title">Luminozitate</string>
+    <string name="player_brightness_hint">Întunecă imaginea. Setarea de luminozitate a televizorului nu se schimbă.</string>
+    <string name="player_brightness_normal">100% (normal)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Luminozitate: %1$d%%</string>
 </resources>

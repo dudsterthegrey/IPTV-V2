@@ -68,6 +68,7 @@ internal fun PlayerControlsOverlayHost(
     onOpenAudioTracks: () -> Unit,
     onOpenVideoTracks: () -> Unit,
     onOpenPlaybackSpeed: () -> Unit,
+    onOpenBrightness: () -> Unit = {},
     onOpenStopPlaybackTimer: () -> Unit,
     onOpenIdleStandbyTimer: () -> Unit,
     onOpenAudioVideoSync: () -> Unit,
@@ -111,6 +112,8 @@ internal fun PlayerControlsOverlayHost(
     val seekPreview by viewModel.seekPreview.collectAsControlsState(observeControls)
     val timeshiftUiState by viewModel.timeshiftUiState.collectAsControlsState(observeControls)
     val sleepTimerUiState by viewModel.sleepTimerUiState.collectAsControlsState(observeControls)
+    val brightnessPercent by viewModel.playerBrightnessPercent()
+        .collectAsStateWithLifecycle(initialValue = com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL)
     val currentSeriesSeasons = remember(currentSeries) {
         currentSeries?.seasons.sanitizedForPlayer()
     }
@@ -209,6 +212,8 @@ internal fun PlayerControlsOverlayHost(
                 onOpenAudioTracks = onOpenAudioTracks,
                 onOpenVideoTracks = onOpenVideoTracks,
                 onOpenPlaybackSpeed = onOpenPlaybackSpeed,
+                onOpenBrightness = onOpenBrightness,
+                brightnessPercent = brightnessPercent,
                 onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
                 onOpenIdleStandbyTimer = onOpenIdleStandbyTimer,
                 onOpenAudioVideoSync = onOpenAudioVideoSync,
@@ -272,6 +277,7 @@ internal fun PlayerControlsOverlayHost(
             onOpenAudioTracks = onOpenAudioTracks,
             onOpenVideoTracks = onOpenVideoTracks,
             onOpenPlaybackSpeed = onOpenPlaybackSpeed,
+            onOpenBrightness = onOpenBrightness,
             onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
             onOpenIdleStandbyTimer = onOpenIdleStandbyTimer,
             onOpenAudioVideoSync = onOpenAudioVideoSync,

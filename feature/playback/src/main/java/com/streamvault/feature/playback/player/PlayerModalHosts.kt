@@ -11,6 +11,7 @@ import com.streamvault.feature.playback.ui.components.dialogs.ProgramHistoryDial
 import com.streamvault.feature.playback.player.overlay.ChannelVariantSelectionDialog
 import com.streamvault.feature.playback.player.overlay.PlayerAudioVideoOffsetDialog
 import com.streamvault.feature.playback.player.overlay.PlayerEpisodeSelectionDialog
+import com.streamvault.feature.playback.player.overlay.PlayerBrightnessDialog
 import com.streamvault.feature.playback.player.overlay.PlayerSleepTimerDialog
 import com.streamvault.feature.playback.player.overlay.PlayerSpeedSelectionDialog
 import com.streamvault.feature.playback.player.overlay.PlayerSubtitleOffsetDialog
@@ -58,6 +59,7 @@ internal fun PlayerControlsModalHost(
     showVariantSelection: Boolean,
     currentChannel: Channel?,
     showSpeedSelection: Boolean,
+    showBrightnessSelection: Boolean = false,
     showStopPlaybackTimerDialog: Boolean,
     showIdleStandbyTimerDialog: Boolean,
     canSaveChannel: Boolean,
@@ -260,6 +262,17 @@ internal fun PlayerControlsModalHost(
             channel = currentChannel,
             onDismiss = onDismissModal,
             onSelectVariant = viewModel::selectLiveVariant
+        )
+    }
+    if (!isInPictureInPictureMode && showBrightnessSelection) {
+        val brightness by viewModel.playerBrightnessPercent()
+            .collectAsStateWithLifecycle(initialValue = com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL)
+        PlayerBrightnessDialog(
+            visible = true,
+            levels = PLAYER_BRIGHTNESS_LEVELS,
+            selectedPercent = brightness,
+            onDismiss = onDismissModal,
+            onSelectPercent = viewModel::setPlayerBrightness
         )
     }
     if (!isInPictureInPictureMode && showSpeedSelection) {

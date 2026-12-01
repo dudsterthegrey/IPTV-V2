@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Spremljeno. Svaka epizoda ove serije ponudit će Preskoči uvod.</string>
     <string name="player_sleep_timer">Mjerač vremena za spavanje</string>
     <string name="player_sleep_timer_remaining">Mjerač vremena: još %1$d min</string>
+    <string name="player_brightness_title">Svjetlina</string>
+    <string name="player_brightness_hint">Zatamnjuje sliku. Postavka svjetline televizora se ne mijenja.</string>
+    <string name="player_brightness_normal">100 % (normalno)</string>
+    <string name="player_brightness_level">%1$d %%</string>
+    <string name="player_brightness_value">Svjetlina: %1$d %%</string>
 </resources>

@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Αποθηκεύτηκε. Κάθε επεισόδιο θα προσφέρει Παράλειψη εισαγωγής.</string>
     <string name="player_sleep_timer">Χρονοδιακόπτης ύπνου</string>
     <string name="player_sleep_timer_remaining">Χρονοδιακόπτης ύπνου: απομένουν %1$d λεπ.</string>
+    <string name="player_brightness_title">Φωτεινότητα</string>
+    <string name="player_brightness_hint">Σκουραίνει την εικόνα. Η ρύθμιση φωτεινότητας της τηλεόρασης δεν αλλάζει.</string>
+    <string name="player_brightness_normal">100% (κανονική)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Φωτεινότητα: %1$d%%</string>
 </resources>

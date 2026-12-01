@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Tallennettu. Sarjan jaksoissa voi nyt ohittaa intron.</string>
     <string name="player_sleep_timer">Uniajastin</string>
     <string name="player_sleep_timer_remaining">Uniajastin: %1$d min jäljellä</string>
+    <string name="player_brightness_title">Kirkkaus</string>
+    <string name="player_brightness_hint">Himmentää kuvaa. Television oma kirkkausasetus ei muutu.</string>
+    <string name="player_brightness_normal">100 % (normaali)</string>
+    <string name="player_brightness_level">%1$d %%</string>
+    <string name="player_brightness_value">Kirkkaus: %1$d %%</string>
 </resources>

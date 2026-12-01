@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Tersimpan. Setiap episode acara ini akan menawarkan Lewati intro.</string>
     <string name="player_sleep_timer">Timer tidur</string>
     <string name="player_sleep_timer_remaining">Timer tidur: sisa %1$d mnt</string>
+    <string name="player_brightness_title">Kecerahan</string>
+    <string name="player_brightness_hint">Meredupkan gambar. Setelan kecerahan TV tidak berubah.</string>
+    <string name="player_brightness_normal">100% (normal)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Kecerahan: %1$d%%</string>
 </resources>

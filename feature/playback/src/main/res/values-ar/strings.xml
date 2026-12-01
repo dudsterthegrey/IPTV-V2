@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">تم الحفظ. ستعرض كل حلقات هذا المسلسل خيار تخطي المقدمة.</string>
     <string name="player_sleep_timer">مؤقت النوم</string>
     <string name="player_sleep_timer_remaining">مؤقت النوم: متبقٍ %1$d د</string>
+    <string name="player_brightness_title">السطوع</string>
+    <string name="player_brightness_hint">يخفّف إضاءة الصورة. لا يتغير إعداد السطوع في التلفزيون.</string>
+    <string name="player_brightness_normal">100% (عادي)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">السطوع: %1$d%%</string>
 </resources>

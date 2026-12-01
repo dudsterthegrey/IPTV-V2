@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Uložené. Každý diel ponúkne Preskočiť úvod.</string>
     <string name="player_sleep_timer">Časovač vypnutia</string>
     <string name="player_sleep_timer_remaining">Časovač vypnutia: zostáva %1$d min</string>
+    <string name="player_brightness_title">Jas</string>
+    <string name="player_brightness_hint">Stlmí obraz. Nastavenie jasu televízora sa nezmení.</string>
+    <string name="player_brightness_normal">100 % (normálny)</string>
+    <string name="player_brightness_level">%1$d %%</string>
+    <string name="player_brightness_value">Jas: %1$d %%</string>
 </resources>

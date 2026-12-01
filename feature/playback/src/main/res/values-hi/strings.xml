@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">सहेजा गया। इस शो के हर एपिसोड में इंट्रो छोड़ें दिखेगा।</string>
     <string name="player_sleep_timer">स्लीप टाइमर</string>
     <string name="player_sleep_timer_remaining">स्लीप टाइमर: %1$d मिनट बाकी</string>
+    <string name="player_brightness_title">चमक</string>
+    <string name="player_brightness_hint">तस्वीर को धीमा करता है। टीवी की अपनी चमक सेटिंग नहीं बदलती।</string>
+    <string name="player_brightness_normal">100% (सामान्य)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">चमक: %1$d%%</string>
 </resources>

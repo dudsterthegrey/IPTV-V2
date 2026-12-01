@@ -520,6 +520,7 @@ class PreferencesRepository @Inject constructor(
         val PLAYER_COMPATIBILITY_MEMORY_ENABLED = booleanPreferencesKey("player_compatibility_memory_enabled")
         val PLAYER_SURFACE_MODE = stringPreferencesKey("player_surface_mode")
         val PLAYER_PLAYBACK_SPEED = stringPreferencesKey("player_playback_speed")
+        val PLAYER_BRIGHTNESS_PERCENT = intPreferencesKey("player_brightness_percent")
         val PLAYER_EXTERNAL_PLAYBACK_MODE = stringPreferencesKey("player_external_playback_mode")
         val PLAYER_AUDIO_VIDEO_SYNC_ENABLED = booleanPreferencesKey("player_av_sync_enabled")
         val PLAYER_AUDIO_VIDEO_OFFSET_MS = intPreferencesKey("player_av_offset_ms")
@@ -829,6 +830,20 @@ class PreferencesRepository @Inject constructor(
 
     override val playerCompatibilityMemoryEnabled: Flow<Boolean> = context.dataStore.data.map { preferences ->
         preferences[PreferencesKeys.PLAYER_COMPATIBILITY_MEMORY_ENABLED] ?: true
+    }
+
+    override val playerBrightnessPercent: Flow<Int> = context.dataStore.data.map { preferences ->
+        (preferences[PreferencesKeys.PLAYER_BRIGHTNESS_PERCENT] ?: com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL)
+            .coerceIn(com.streamvault.domain.settings.PLAYER_BRIGHTNESS_MIN, com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL)
+    }
+
+    override suspend fun setPlayerBrightnessPercent(percent: Int) {
+        context.dataStore.edit { preferences ->
+            preferences[PreferencesKeys.PLAYER_BRIGHTNESS_PERCENT] = percent.coerceIn(
+                com.streamvault.domain.settings.PLAYER_BRIGHTNESS_MIN,
+                com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL
+            )
+        }
     }
 
     override val playerPlaybackSpeed: Flow<Float> = context.dataStore.data.map { preferences ->

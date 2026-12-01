@@ -130,6 +130,12 @@ class PlayerPreferencesCoordinator @Inject constructor(
         preferencesRepository.setPlayerMuted(muted)
     }
 
+    internal val playerBrightnessPercent get() = preferencesRepository.playerBrightnessPercent
+
+    internal suspend fun setPlayerBrightnessPercent(percent: Int) {
+        preferencesRepository.setPlayerBrightnessPercent(percent)
+    }
+
     internal suspend fun setPlayerPlaybackSpeed(speed: Float) {
         preferencesRepository.setPlayerPlaybackSpeed(speed)
     }

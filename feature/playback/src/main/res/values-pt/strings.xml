@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Salvo. Todo episódio desta série oferecerá Pular abertura.</string>
     <string name="player_sleep_timer">Temporizador para dormir</string>
     <string name="player_sleep_timer_remaining">Temporizador: faltam %1$d min</string>
+    <string name="player_brightness_title">Brilho</string>
+    <string name="player_brightness_hint">Escurece a imagem. A definição de brilho do televisor não muda.</string>
+    <string name="player_brightness_normal">100% (normal)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Brilho: %1$d%%</string>
 </resources>

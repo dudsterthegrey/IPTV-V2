@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">저장했습니다. 이 프로그램의 모든 에피소드에서 인트로 건너뛰기를 제공합니다.</string>
     <string name="player_sleep_timer">취침 타이머</string>
     <string name="player_sleep_timer_remaining">취침 타이머: %1$d분 남음</string>
+    <string name="player_brightness_title">밝기</string>
+    <string name="player_brightness_hint">화면을 어둡게 합니다. TV 자체의 밝기 설정은 바뀌지 않습니다.</string>
+    <string name="player_brightness_normal">100%(기본)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">밝기: %1$d%%</string>
 </resources>

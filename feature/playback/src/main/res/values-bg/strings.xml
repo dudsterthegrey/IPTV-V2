@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Запазено. Всеки епизод от това шоу ще предлага „Пропусни въведението“.</string>
     <string name="player_sleep_timer">Таймер за заспиване</string>
     <string name="player_sleep_timer_remaining">Таймер за заспиване: остават %1$d мин</string>
+    <string name="player_brightness_title">Яркост</string>
+    <string name="player_brightness_hint">Затъмнява картината. Настройката за яркост на телевизора не се променя.</string>
+    <string name="player_brightness_normal">100% (нормално)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Яркост: %1$d%%</string>
 </resources>

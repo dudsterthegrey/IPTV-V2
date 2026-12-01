@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">已保存。此剧的每一集都会提供“跳过片头”。</string>
     <string name="player_sleep_timer">睡眠定时器</string>
     <string name="player_sleep_timer_remaining">睡眠定时器：剩余 %1$d 分钟</string>
+    <string name="player_brightness_title">亮度</string>
+    <string name="player_brightness_hint">调暗画面。电视本身的亮度设置不会改变。</string>
+    <string name="player_brightness_normal">100%（正常）</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">亮度：%1$d%%</string>
 </resources>

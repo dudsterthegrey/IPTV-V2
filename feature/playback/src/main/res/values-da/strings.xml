@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Gemt. Alle afsnit af serien tilbyder nu Spring intro over.</string>
     <string name="player_sleep_timer">Sleep-timer</string>
     <string name="player_sleep_timer_remaining">Sleep-timer: %1$d min tilbage</string>
+    <string name="player_brightness_title">Lysstyrke</string>
+    <string name="player_brightness_hint">Dæmper billedet. Tv\'ets egen lysstyrke ændres ikke.</string>
+    <string name="player_brightness_normal">100 % (normal)</string>
+    <string name="player_brightness_level">%1$d %%</string>
+    <string name="player_brightness_value">Lysstyrke: %1$d %%</string>
 </resources>

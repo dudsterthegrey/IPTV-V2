@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">ذخیره شد. همه قسمت‌های این سریال گزینه رد کردن تیتراژ را نشان می‌دهند.</string>
     <string name="player_sleep_timer">تایمر خواب</string>
     <string name="player_sleep_timer_remaining">تایمر خواب: %1$d دقیقه مانده</string>
+    <string name="player_brightness_title">روشنایی</string>
+    <string name="player_brightness_hint">تصویر را تیره‌تر می‌کند. تنظیم روشنایی تلویزیون تغییر نمی‌کند.</string>
+    <string name="player_brightness_normal">۱۰۰٪ (عادی)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">روشنایی: %1$d%%</string>
 </resources>

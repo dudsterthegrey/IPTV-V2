@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Mentve. A sorozat minden epizódja felajánlja az intró átugrását.</string>
     <string name="player_sleep_timer">Elalvási időzítő</string>
     <string name="player_sleep_timer_remaining">Elalvási időzítő: még %1$d perc</string>
+    <string name="player_brightness_title">Fényerő</string>
+    <string name="player_brightness_hint">Elsötétíti a képet. A tévé saját fényerő-beállítása nem változik.</string>
+    <string name="player_brightness_normal">100% (normál)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Fényerő: %1$d%%</string>
 </resources>

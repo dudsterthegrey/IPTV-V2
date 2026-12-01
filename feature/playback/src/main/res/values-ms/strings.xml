@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Disimpan. Setiap episod rancangan ini akan menawarkan Langkau intro.</string>
     <string name="player_sleep_timer">Pemasa tidur</string>
     <string name="player_sleep_timer_remaining">Pemasa tidur: tinggal %1$d min</string>
+    <string name="player_brightness_title">Kecerahan</string>
+    <string name="player_brightness_hint">Malapkan gambar. Tetapan kecerahan TV tidak berubah.</string>
+    <string name="player_brightness_normal">100% (biasa)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Kecerahan: %1$d%%</string>
 </resources>

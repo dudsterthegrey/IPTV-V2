@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Salvato. Ogni episodio di questa serie offrirà Salta intro.</string>
     <string name="player_sleep_timer">Timer di spegnimento</string>
     <string name="player_sleep_timer_remaining">Timer: mancano %1$d min</string>
+    <string name="player_brightness_title">Luminosità</string>
+    <string name="player_brightness_hint">Scurisce l\'immagine. L\'impostazione di luminosità del televisore non cambia.</string>
+    <string name="player_brightness_normal">100% (normale)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Luminosità: %1$d%%</string>
 </resources>

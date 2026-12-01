@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">已儲存。此劇的每一集都會提供「略過片頭」。</string>
     <string name="player_sleep_timer">睡眠計時器</string>
     <string name="player_sleep_timer_remaining">睡眠計時器：剩餘 %1$d 分鐘</string>
+    <string name="player_brightness_title">亮度</string>
+    <string name="player_brightness_hint">調暗畫面。電視本身的亮度設定不會改變。</string>
+    <string name="player_brightness_normal">100%（正常）</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">亮度：%1$d%%</string>
 </resources>

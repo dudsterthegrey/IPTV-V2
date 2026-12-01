@@ -975,6 +975,98 @@ fun PlayerSpeedSelectionDialog(
 }
 
 @Composable
+fun PlayerBrightnessDialog(
+    visible: Boolean,
+    levels: List<Int>,
+    selectedPercent: Int,
+    onDismiss: () -> Unit,
+    onSelectPercent: (Int) -> Unit
+) {
+    if (!visible) return
+
+    val selectedFocusRequester = remember { FocusRequester() }
+    val focusTarget = levels.firstOrNull { it == selectedPercent } ?: levels.first()
+
+    LaunchedEffect(visible) {
+        selectedFocusRequester.requestFocusSafely(
+            tag = "PlayerBrightnessDialog",
+            target = "Selected brightness level"
+        )
+    }
+
+    Dialog(
+        onDismissRequest = onDismiss,
+        properties = DialogProperties(usePlatformDefaultWidth = false)
+    ) {
+        // No dimming behind this dialog, so the new brightness can be judged while choosing.
+        val dialogWindow = (androidx.compose.ui.platform.LocalView.current.parent as?
+            androidx.compose.ui.window.DialogWindowProvider)?.window
+        LaunchedEffect(dialogWindow) { dialogWindow?.setDimAmount(0f) }
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .clickable(onClick = onDismiss),
+            contentAlignment = Alignment.CenterEnd
+        ) {
+            Column(
+                modifier = Modifier
+                    .padding(end = 48.dp)
+                    .widthIn(min = 280.dp, max = 360.dp)
+                    .background(SurfaceElevated, RoundedCornerShape(12.dp))
+                    .padding(24.dp)
+                    .onPreviewKeyEvent { event ->
+                        if (event.nativeKeyEvent.action != KeyEvent.ACTION_DOWN) return@onPreviewKeyEvent false
+                        when (event.nativeKeyEvent.keyCode) {
+                            KeyEvent.KEYCODE_DPAD_UP,
+                            KeyEvent.KEYCODE_DPAD_DOWN,
+                            KeyEvent.KEYCODE_DPAD_LEFT,
+                            KeyEvent.KEYCODE_DPAD_RIGHT,
+                            KeyEvent.KEYCODE_DPAD_CENTER,
+                            KeyEvent.KEYCODE_ENTER,
+                            KeyEvent.KEYCODE_NUMPAD_ENTER,
+                            KeyEvent.KEYCODE_BACK -> false
+                            else -> true
+                        }
+                    }
+            ) {
+                Text(
+                    text = stringResource(R.string.player_brightness_title),
+                    style = MaterialTheme.typography.titleLarge,
+                    color = Color.White,
+                    modifier = Modifier.padding(bottom = 6.dp)
+                )
+                Text(
+                    text = stringResource(R.string.player_brightness_hint),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = Color.White.copy(alpha = 0.7f),
+                    modifier = Modifier.padding(bottom = 14.dp)
+                )
+
+                LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    items(levels, key = { it }) { percent ->
+                        TrackSelectionItem(
+                            name = if (percent >= 100) {
+                                stringResource(R.string.player_brightness_normal)
+                            } else {
+                                stringResource(R.string.player_brightness_level, percent)
+                            },
+                            isSelected = percent == selectedPercent,
+                            // Selecting previews immediately; the dialog stays open to compare.
+                            onClick = { onSelectPercent(percent) },
+                            modifier = if (percent == focusTarget) {
+                                Modifier.focusRequester(selectedFocusRequester)
+                            } else {
+                                Modifier
+                            }
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
 fun PlayerSleepTimerDialog(
     visible: Boolean,
     title: String,

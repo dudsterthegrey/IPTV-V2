@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Gespeichert. Jede Folge dieser Serie bietet jetzt „Intro überspringen“.</string>
     <string name="player_sleep_timer">Schlaf-Timer</string>
     <string name="player_sleep_timer_remaining">Schlaf-Timer: noch %1$d Min.</string>
+    <string name="player_brightness_title">Helligkeit</string>
+    <string name="player_brightness_hint">Dunkelt das Bild ab. Die Helligkeitseinstellung des Fernsehers bleibt gleich.</string>
+    <string name="player_brightness_normal">100 % (normal)</string>
+    <string name="player_brightness_level">%1$d %%</string>
+    <string name="player_brightness_value">Helligkeit: %1$d %%</string>
 </resources>

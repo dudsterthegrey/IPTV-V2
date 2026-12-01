@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Opgeslagen. Elke aflevering van deze serie biedt Intro overslaan.</string>
     <string name="player_sleep_timer">Slaaptimer</string>
     <string name="player_sleep_timer_remaining">Slaaptimer: nog %1$d min</string>
+    <string name="player_brightness_title">Helderheid</string>
+    <string name="player_brightness_hint">Dimt het beeld. De helderheidsinstelling van je tv verandert niet.</string>
+    <string name="player_brightness_normal">100% (normaal)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Helderheid: %1$d%%</string>
 </resources>

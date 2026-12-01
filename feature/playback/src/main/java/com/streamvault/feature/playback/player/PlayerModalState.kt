@@ -6,6 +6,7 @@ internal sealed interface PlayerModal {
     data class TrackSelection(val trackType: TrackType) : PlayerModal
     data object VariantSelection : PlayerModal
     data object SpeedSelection : PlayerModal
+    data object BrightnessSelection : PlayerModal
     data object AudioVideoOffset : PlayerModal
     data object SubtitleOffset : PlayerModal
     data object StopPlaybackTimer : PlayerModal
@@ -33,8 +34,15 @@ internal data class PlayerModalState(
     val showVariantSelection: Boolean
         get() = active is PlayerModal.VariantSelection
 
+    /** A small list dialog (playback speed or brightness) that Back and keys close the same way. */
     val showSpeedSelection: Boolean
+        get() = active is PlayerModal.SpeedSelection || active is PlayerModal.BrightnessSelection
+
+    val showSpeedDialog: Boolean
         get() = active is PlayerModal.SpeedSelection
+
+    val showBrightnessSelection: Boolean
+        get() = active is PlayerModal.BrightnessSelection
 
     val showAudioVideoOffsetDialog: Boolean
         get() = active is PlayerModal.AudioVideoOffset

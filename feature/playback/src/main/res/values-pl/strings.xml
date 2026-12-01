@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">Zapisano. Każdy odcinek tego serialu zaproponuje Pomiń czołówkę.</string>
     <string name="player_sleep_timer">Wyłącznik czasowy</string>
     <string name="player_sleep_timer_remaining">Wyłącznik czasowy: zostało %1$d min</string>
+    <string name="player_brightness_title">Jasność</string>
+    <string name="player_brightness_hint">Przyciemnia obraz. Ustawienie jasności telewizora się nie zmienia.</string>
+    <string name="player_brightness_normal">100% (normalna)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Jasność: %1$d%%</string>
 </resources>

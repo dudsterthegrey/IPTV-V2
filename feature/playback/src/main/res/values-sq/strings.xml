@@ -5,4 +5,9 @@
     <string name="player_intro_end_saved">U ruajt. Çdo episod do të ofrojë Kalo hyrjen.</string>
     <string name="player_sleep_timer">Kohëmatësi i gjumit</string>
     <string name="player_sleep_timer_remaining">Kohëmatësi i gjumit: edhe %1$d min</string>
+    <string name="player_brightness_title">Ndriçimi</string>
+    <string name="player_brightness_hint">Errëson figurën. Cilësimi i ndriçimit të televizorit nuk ndryshon.</string>
+    <string name="player_brightness_normal">100% (normal)</string>
+    <string name="player_brightness_level">%1$d%%</string>
+    <string name="player_brightness_value">Ndriçimi: %1$d%%</string>
 </resources>
