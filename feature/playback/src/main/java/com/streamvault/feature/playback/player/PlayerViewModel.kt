@@ -57,6 +57,7 @@ import com.streamvault.player.timeshift.TimeshiftConfig
 import com.streamvault.feature.playback.R
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
+import kotlinx.coroutines.async
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
@@ -1731,17 +1732,35 @@ class PlayerViewModel @Inject constructor(
                     val episodeFromLoadedSeries = _currentSeries.value?.seasons?.any { season ->
                         season.episodes.any { it.id == internalChannelId && it.streamUrl == streamUrl }
                     } == true
-                    val shouldAwaitRefreshedEpisode = providerType == ProviderType.STALKER_PORTAL ||
-                        (playerContentResolver.isInternalStreamUrl(streamUrl) && !episodeFromLoadedSeries)
+                    // Continue Watching and the episode list open episodes the library already
+                    // holds. Their Xtream link is built from that local copy, so waiting for a
+                    // full series refresh from the provider only delayed the start.
+                    val episodeInLocalLibrary = !episodeFromLoadedSeries &&
+                        providerType == ProviderType.XTREAM_CODES &&
+                        playerContentResolver.getEpisodeById(internalChannelId)
+                            ?.streamUrl?.isNotBlank() == true
+                    val shouldAwaitRefreshedEpisode = shouldAwaitEpisodeRefreshBeforePlayback(
+                        providerType = providerType,
+                        isInternalStreamUrl = playerContentResolver.isInternalStreamUrl(streamUrl),
+                        episodeFromLoadedSeries = episodeFromLoadedSeries,
+                        episodeInLocalLibrary = episodeInLocalLibrary
+                    )
                     if (shouldAwaitRefreshedEpisode) {
-                        val resolvedEpisode = loadSeriesEpisodeContext(
-                            requestVersion = requestVersion,
-                            providerId = providerId,
-                            seriesId = currentSeriesId ?: -1L,
-                            episodeId = currentStableEpisodeId?.takeIf { it > 0 } ?: internalChannelId,
-                            seasonNumber = seasonNumber,
-                            episodeNumber = episodeNumber
-                        )
+                        val refresh = async {
+                            loadSeriesEpisodeContext(
+                                requestVersion = requestVersion,
+                                providerId = providerId,
+                                seriesId = currentSeriesId ?: -1L,
+                                episodeId = currentStableEpisodeId?.takeIf { it > 0 } ?: internalChannelId,
+                                seasonNumber = seasonNumber,
+                                episodeNumber = episodeNumber
+                            )
+                        }
+                        // A slow provider must not hold "Preparing playback" for a minute; the
+                        // refresh keeps going in the background and updates the episode details.
+                        val resolvedEpisode = kotlinx.coroutines.withTimeoutOrNull(
+                            SERIES_REFRESH_PLAYBACK_WAIT_MS
+                        ) { refresh.await() }
                         if (!isActivePlaybackSession(requestVersion, streamUrl)) return@launch
                         resolvedEpisode?.streamUrl
                             ?.takeIf { it.isNotBlank() }
@@ -2093,3 +2112,20 @@ class PlayerViewModel @Inject constructor(
         cleanupAfterCleared(playerEngineCoordinator.mainEngine)
     }
 }
+
+/**
+ * Whether an episode must wait for a series refresh before it plays. Stalker links expire, so
+ * they always wait; Xtream builds its link from the local episode, so only an episode the library
+ * does not hold yet needs the refresh.
+ */
+internal fun shouldAwaitEpisodeRefreshBeforePlayback(
+    providerType: ProviderType?,
+    isInternalStreamUrl: Boolean,
+    episodeFromLoadedSeries: Boolean,
+    episodeInLocalLibrary: Boolean
+): Boolean = providerType == ProviderType.STALKER_PORTAL ||
+    (isInternalStreamUrl && !episodeFromLoadedSeries && !episodeInLocalLibrary)
+
+/** Longest the player waits for a series refresh before starting an episode with what it has. */
+internal const val SERIES_REFRESH_PLAYBACK_WAIT_MS = 10_000L
+

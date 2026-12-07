@@ -267,6 +267,9 @@ class PlayerPreparationCoordinator @Inject constructor(
                     .url(streamInfo.url)
                     .get()
                     .header("Range", "bytes=0-0")
+                    // Close the probe's connection at once. Kept open in the pool, it can still
+                    // count against a one-connection account when playback connects next.
+                    .header("Connection", "close")
                     .apply {
                         streamInfo.userAgent?.takeIf { it.isNotBlank() }?.let { header("User-Agent", it) }
                         streamInfo.headers.forEach { (name, value) -> header(name, value) }
@@ -291,7 +294,12 @@ class PlayerPreparationCoordinator @Inject constructor(
                 } else {
                     okHttpClient
                 }
-                probeClient.newCall(request).execute().use { response ->
+                // The probe only catches an obviously dead link early. It must not hold the
+                // start for the client's full 30 s connect + 30 s read on a slow provider.
+                probeClient.newBuilder()
+                    .callTimeout(PLAYBACK_PROBE_TIMEOUT_SECONDS, java.util.concurrent.TimeUnit.SECONDS)
+                    .build()
+                    .newCall(request).execute().use { response ->
                     resolvePlaybackProbeFailure(response.code)
                 }
             }
@@ -304,3 +312,7 @@ class PlayerPreparationCoordinator @Inject constructor(
         return Proxy(Proxy.Type.HTTP, InetSocketAddress(host, port))
     }
 }
+
+/** Longest the pre-play check of a provider link may take before playback starts anyway. */
+internal const val PLAYBACK_PROBE_TIMEOUT_SECONDS = 6L
+
