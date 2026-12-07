@@ -1440,21 +1440,27 @@ fun PlayerEpisodeSelectionDialog(
 ) {
     if (!visible) return
 
-    val availableSeasons = remember(seasons) { seasons.filter { it.episodes.isNotEmpty() } }
+    // Hold what the menu opened with. An episode started from Continue Watching keeps loading its
+    // series in the background, and swapping the list while the menu is open lost the focus.
+    val openedSeasons = remember { seasons }
+    val openedEpisodeId = remember { currentEpisodeId }
+    val openedSeasonNumber = remember { currentSeasonNumber }
+    val availableSeasons = remember(openedSeasons) { openedSeasons.filter { it.episodes.isNotEmpty() } }
     if (availableSeasons.isEmpty()) return
 
     val totalEpisodeCount = remember(availableSeasons) { availableSeasons.sumOf { it.episodes.size } }
 
-    var selectedSeasonNumber by remember(visible, currentSeasonNumber, availableSeasons) {
-        mutableStateOf(currentSeasonNumber ?: availableSeasons.first().seasonNumber)
+    var selectedSeasonNumber by remember(availableSeasons) {
+        mutableStateOf(openedSeasonNumber ?: availableSeasons.first().seasonNumber)
     }
     val selectedSeason = availableSeasons.firstOrNull { it.seasonNumber == selectedSeasonNumber }
         ?: availableSeasons.first()
-    val selectedEpisode = remember(selectedSeason, currentEpisodeId) {
-        selectedSeason.episodes.firstOrNull { it.id == currentEpisodeId }
+    val selectedEpisode = remember(selectedSeason, openedEpisodeId) {
+        selectedSeason.episodes.firstOrNull { it.id == openedEpisodeId }
     }
     val selectedSeasonFocusRequester = remember(visible, selectedSeason.seasonNumber) { FocusRequester() }
-    val episodeEntryFocusRequester = remember(visible, selectedSeason.seasonNumber, currentEpisodeId) { FocusRequester() }
+    val episodeEntryFocusRequester = remember(selectedSeason.seasonNumber) { FocusRequester() }
+    val episodeListState = androidx.compose.foundation.lazy.rememberLazyListState()
 
     LaunchedEffect(availableSeasons, selectedSeasonNumber) {
         if (availableSeasons.none { it.seasonNumber == selectedSeasonNumber }) {
@@ -1462,11 +1468,23 @@ fun PlayerEpisodeSelectionDialog(
         }
     }
 
-    LaunchedEffect(visible, selectedSeason.seasonNumber) {
-        episodeEntryFocusRequester.requestFocusSafely(
+    LaunchedEffect(selectedSeason.seasonNumber) {
+        // A lazy list only builds the rows on screen. Scroll the current episode into view first,
+        // or the focus request finds no row and nothing in the menu takes the remote's keys.
+        val entryIndex = selectedSeason.episodes.indexOfFirst { it.id == selectedEpisode?.id }
+            .takeIf { it >= 0 } ?: 0
+        episodeListState.scrollToItem(entryIndex)
+        androidx.compose.runtime.withFrameNanos { }
+        val focused = episodeEntryFocusRequester.requestFocusSafely(
             tag = "PlayerEpisodeSelectionDialog",
             target = "Selected episode option"
         )
+        if (!focused) {
+            selectedSeasonFocusRequester.requestFocusSafely(
+                tag = "PlayerEpisodeSelectionDialog",
+                target = "Selected season fallback"
+            )
+        }
     }
 
     Dialog(
@@ -1668,13 +1686,14 @@ fun PlayerEpisodeSelectionDialog(
                                 }
 
                                 LazyColumn(
+                                    state = episodeListState,
                                     modifier = Modifier
                                         .fillMaxWidth()
                                         .heightIn(max = 440.dp),
                                     verticalArrangement = Arrangement.spacedBy(8.dp)
                                 ) {
                                     itemsIndexed(selectedSeason.episodes, key = { _, episode -> episode.id }) { index, episode ->
-                                        val isSelectedEpisode = episode.id == currentEpisodeId
+                                        val isSelectedEpisode = episode.id == openedEpisodeId
                                         TvClickableSurface(
                                             onClick = { onSelectEpisode(episode) },
                                             shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(16.dp)),
