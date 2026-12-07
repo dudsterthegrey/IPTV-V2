@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.19",
-  "versionCode": 24,
+  "versionName": "2.1.20",
+  "versionCode": 25,
   "downloadUrl": "https://raw.githubusercontent.com/dudsterthegrey/IPTV-V2/main/release/IPTVPlayer-V2-2.0.0.apk",
-  "sha256": "3225f818c3777f8227eb2ed5a8169acd4d6dd04c1fbc35420c19bb10db2e230b",
-  "releaseNotes": "Continue Watching starts faster (2.1.19)",
+  "sha256": "2c19b6447996c36c315e046f936b2f370a52226e801f10f964c56e6dfb91a408",
+  "releaseNotes": "Episode menu navigation fixed (2.1.20)",
   "publishedAt": "2026-12-07",
   "downloaderCode": "7935478"
 }
