@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (biasa)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Kecerahan: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Selesai ditonton</string>
+    <string name="player_finished_cleanup_message">Padam fail yang dimuat turun untuk %1$s bagi mengosongkan ruang?</string>
+    <string name="player_finished_cleanup_subtitle">Fail sari kata · %1$s</string>
+    <string name="player_finished_cleanup_download">Filem yang dimuat turun · %1$s</string>
+    <string name="player_finished_cleanup_keep">Simpan</string>
+    <string name="player_finished_cleanup_delete">Padam</string>
+    <string name="player_finished_cleanup_done">Fail yang dimuat turun telah dipadam</string>
+    <string name="player_finished_cleanup_failed">Sesetengah fail tidak dapat dipadam</string>
 </resources>

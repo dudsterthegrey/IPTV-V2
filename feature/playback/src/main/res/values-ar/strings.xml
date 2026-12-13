@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (عادي)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">السطوع: %1$d%%</string>
+    <string name="player_finished_cleanup_title">انتهت المشاهدة</string>
+    <string name="player_finished_cleanup_message">هل تريد حذف الملفات التي نُزّلت لـ %1$s لتوفير مساحة؟</string>
+    <string name="player_finished_cleanup_subtitle">ملف الترجمة · %1$s</string>
+    <string name="player_finished_cleanup_download">الفيلم المُنزَّل · %1$s</string>
+    <string name="player_finished_cleanup_keep">الاحتفاظ</string>
+    <string name="player_finished_cleanup_delete">حذف</string>
+    <string name="player_finished_cleanup_done">تم حذف الملفات المُنزَّلة</string>
+    <string name="player_finished_cleanup_failed">تعذر حذف بعض الملفات</string>
 </resources>

@@ -93,6 +93,7 @@ import com.streamvault.feature.playback.player.overlay.PlayerBackButtonPlacement
 import com.streamvault.feature.playback.player.overlay.playerBackButtonPlacement
 import com.streamvault.feature.playback.player.overlay.PlayerNumericInputOverlay
 import com.streamvault.feature.playback.player.overlay.PlayerResolutionBadge
+import com.streamvault.feature.playback.player.overlay.PlayerFinishedCleanupDialog
 import com.streamvault.feature.playback.player.overlay.PlayerSleepTimerWarningOverlay
 import com.streamvault.feature.playback.player.overlay.NextEpisodeCountdownOverlay
 import com.streamvault.feature.playback.player.overlay.SkipChapterOverlay
@@ -1058,6 +1059,33 @@ fun PlayerScreen(
                 title = resumePrompt.title,
                 onStartOver = { viewModel.dismissResumePrompt(resume = false) },
                 onResume = { viewModel.dismissResumePrompt(resume = true) }
+            )
+        }
+
+        // Finished movie: offer to delete its downloaded subtitle and offline copy.
+        val finishedCleanup by viewModel.finishedCleanupPromptFlow.collectAsStateWithLifecycle()
+        val cleanupContext = androidx.compose.ui.platform.LocalContext.current
+        val cleanupDoneMessage = stringResource(R.string.player_finished_cleanup_done)
+        val cleanupFailedMessage = stringResource(R.string.player_finished_cleanup_failed)
+        finishedCleanup?.takeIf { !isInPictureInPictureMode }?.let { prompt ->
+            PlayerFinishedCleanupDialog(
+                title = prompt.title,
+                subtitleSizeLabel = prompt.subtitleDownloadId?.let {
+                    android.text.format.Formatter.formatShortFileSize(cleanupContext, prompt.subtitleBytes)
+                },
+                downloadSizeLabel = prompt.downloadIds.takeIf { it.isNotEmpty() }?.let {
+                    android.text.format.Formatter.formatShortFileSize(cleanupContext, prompt.downloadBytes)
+                },
+                onDelete = {
+                    viewModel.deleteFinishedCleanupFiles { allDeleted ->
+                        android.widget.Toast.makeText(
+                            cleanupContext,
+                            if (allDeleted) cleanupDoneMessage else cleanupFailedMessage,
+                            android.widget.Toast.LENGTH_SHORT
+                        ).show()
+                    }
+                },
+                onKeep = viewModel::keepFinishedCleanupFiles
             )
         }
 

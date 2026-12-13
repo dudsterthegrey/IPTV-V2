@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100 % (normal)</string>
     <string name="player_brightness_level">%1$d %%</string>
     <string name="player_brightness_value">Helligkeit: %1$d %%</string>
+    <string name="player_finished_cleanup_title">Fertig angesehen</string>
+    <string name="player_finished_cleanup_message">Für %1$s heruntergeladene Dateien löschen, um Speicher freizugeben?</string>
+    <string name="player_finished_cleanup_subtitle">Untertiteldatei · %1$s</string>
+    <string name="player_finished_cleanup_download">Heruntergeladener Film · %1$s</string>
+    <string name="player_finished_cleanup_keep">Behalten</string>
+    <string name="player_finished_cleanup_delete">Löschen</string>
+    <string name="player_finished_cleanup_done">Heruntergeladene Dateien gelöscht</string>
+    <string name="player_finished_cleanup_failed">Einige Dateien konnten nicht gelöscht werden</string>
 </resources>

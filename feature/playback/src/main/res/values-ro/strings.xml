@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (normal)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Luminozitate: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Vizionare încheiată</string>
+    <string name="player_finished_cleanup_message">Ștergi fișierele descărcate pentru %1$s ca să eliberezi spațiu?</string>
+    <string name="player_finished_cleanup_subtitle">Fișier de subtitrare · %1$s</string>
+    <string name="player_finished_cleanup_download">Film descărcat · %1$s</string>
+    <string name="player_finished_cleanup_keep">Păstrează</string>
+    <string name="player_finished_cleanup_delete">Șterge</string>
+    <string name="player_finished_cleanup_done">Fișierele descărcate au fost șterse</string>
+    <string name="player_finished_cleanup_failed">Unele fișiere nu au putut fi șterse</string>
 </resources>

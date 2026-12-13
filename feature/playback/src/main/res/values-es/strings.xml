@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100 % (normal)</string>
     <string name="player_brightness_level">%1$d %%</string>
     <string name="player_brightness_value">Brillo: %1$d %%</string>
+    <string name="player_finished_cleanup_title">Has terminado de verla</string>
+    <string name="player_finished_cleanup_message">¿Eliminar los archivos descargados para %1$s y liberar espacio?</string>
+    <string name="player_finished_cleanup_subtitle">Archivo de subtítulos · %1$s</string>
+    <string name="player_finished_cleanup_download">Película descargada · %1$s</string>
+    <string name="player_finished_cleanup_keep">Conservar</string>
+    <string name="player_finished_cleanup_delete">Eliminar</string>
+    <string name="player_finished_cleanup_done">Archivos descargados eliminados</string>
+    <string name="player_finished_cleanup_failed">No se pudieron eliminar algunos archivos</string>
 </resources>

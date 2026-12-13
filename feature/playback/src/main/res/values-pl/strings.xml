@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (normalna)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Jasność: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Obejrzano do końca</string>
+    <string name="player_finished_cleanup_message">Usunąć pliki pobrane dla %1$s, aby zwolnić miejsce?</string>
+    <string name="player_finished_cleanup_subtitle">Plik napisów · %1$s</string>
+    <string name="player_finished_cleanup_download">Pobrany film · %1$s</string>
+    <string name="player_finished_cleanup_keep">Zachowaj</string>
+    <string name="player_finished_cleanup_delete">Usuń</string>
+    <string name="player_finished_cleanup_done">Pobrane pliki zostały usunięte</string>
+    <string name="player_finished_cleanup_failed">Nie udało się usunąć niektórych plików</string>
 </resources>

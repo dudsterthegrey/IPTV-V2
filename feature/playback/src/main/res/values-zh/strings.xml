@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100%（正常）</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">亮度：%1$d%%</string>
+    <string name="player_finished_cleanup_title">已看完</string>
+    <string name="player_finished_cleanup_message">要删除为《%1$s》下载的文件以释放空间吗？</string>
+    <string name="player_finished_cleanup_subtitle">字幕文件 · %1$s</string>
+    <string name="player_finished_cleanup_download">已下载的电影 · %1$s</string>
+    <string name="player_finished_cleanup_keep">保留</string>
+    <string name="player_finished_cleanup_delete">删除</string>
+    <string name="player_finished_cleanup_done">已删除下载的文件</string>
+    <string name="player_finished_cleanup_failed">部分文件无法删除</string>
 </resources>

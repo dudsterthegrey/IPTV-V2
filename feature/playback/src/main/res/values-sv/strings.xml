@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100 % (normal)</string>
     <string name="player_brightness_level">%1$d %%</string>
     <string name="player_brightness_value">Ljusstyrka: %1$d %%</string>
+    <string name="player_finished_cleanup_title">Färdigtittad</string>
+    <string name="player_finished_cleanup_message">Vill du ta bort filerna som laddats ned för %1$s för att frigöra utrymme?</string>
+    <string name="player_finished_cleanup_subtitle">Undertextfil · %1$s</string>
+    <string name="player_finished_cleanup_download">Nedladdad film · %1$s</string>
+    <string name="player_finished_cleanup_keep">Behåll</string>
+    <string name="player_finished_cleanup_delete">Ta bort</string>
+    <string name="player_finished_cleanup_done">Nedladdade filer har tagits bort</string>
+    <string name="player_finished_cleanup_failed">Vissa filer kunde inte tas bort</string>
 </resources>

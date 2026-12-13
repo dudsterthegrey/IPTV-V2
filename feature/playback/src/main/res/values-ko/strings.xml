@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100%(기본)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">밝기: %1$d%%</string>
+    <string name="player_finished_cleanup_title">시청 완료</string>
+    <string name="player_finished_cleanup_message">공간을 확보하기 위해 %1$s에 대해 다운로드한 파일을 삭제할까요?</string>
+    <string name="player_finished_cleanup_subtitle">자막 파일 · %1$s</string>
+    <string name="player_finished_cleanup_download">다운로드한 영화 · %1$s</string>
+    <string name="player_finished_cleanup_keep">유지</string>
+    <string name="player_finished_cleanup_delete">삭제</string>
+    <string name="player_finished_cleanup_done">다운로드한 파일을 삭제했습니다</string>
+    <string name="player_finished_cleanup_failed">일부 파일을 삭제하지 못했습니다</string>
 </resources>

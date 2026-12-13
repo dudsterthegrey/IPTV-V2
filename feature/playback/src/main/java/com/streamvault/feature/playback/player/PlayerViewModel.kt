@@ -102,7 +102,11 @@ class PlayerViewModel @Inject constructor(
     internal val getExternalSubtitleLanguagesUseCase: GetExternalSubtitleLanguages,
     internal val openSubtitlesAccountManager: OpenSubtitlesAccountManager,
     internal val multiViewManager: com.streamvault.feature.playback.multiview.MultiViewManager,
+    internal val downloadManager: com.streamvault.domain.repository.DownloadManager,
 ) : ViewModel() {
+    /** Offered when a movie finishes: delete its downloaded subtitle and offline copy. */
+    internal val finishedCleanupPromptFlow = MutableStateFlow<FinishedCleanupPrompt?>(null)
+
     companion object {
         private const val MIN_WATCHED_FOR_AUTO_PLAY_MS = 5_000L
         private const val AUTO_PLAY_COUNTDOWN_SECONDS = 10

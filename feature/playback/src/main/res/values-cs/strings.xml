@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100 % (normální)</string>
     <string name="player_brightness_level">%1$d %%</string>
     <string name="player_brightness_value">Jas: %1$d %%</string>
+    <string name="player_finished_cleanup_title">Dosledováno</string>
+    <string name="player_finished_cleanup_message">Smazat soubory stažené pro %1$s a uvolnit místo?</string>
+    <string name="player_finished_cleanup_subtitle">Soubor titulků · %1$s</string>
+    <string name="player_finished_cleanup_download">Stažený film · %1$s</string>
+    <string name="player_finished_cleanup_keep">Ponechat</string>
+    <string name="player_finished_cleanup_delete">Smazat</string>
+    <string name="player_finished_cleanup_done">Stažené soubory byly smazány</string>
+    <string name="player_finished_cleanup_failed">Některé soubory nelze smazat</string>
 </resources>

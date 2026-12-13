@@ -42,6 +42,9 @@ internal fun PlayerViewModel.handlePlaybackEnded() {
     val requestVersion = prepareRequestVersion
     playbackSessionScope(requestVersion)?.launch {
         persistPlaybackCompletion()
+        if (currentContentType == ContentType.MOVIE || currentContentType == ContentType.VOD) {
+            offerFinishedCleanup()
+        }
         if (currentContentType == ContentType.SERIES_EPISODE) {
             val position = playerEngine.currentPosition.value
             val duration = playerEngine.duration.value

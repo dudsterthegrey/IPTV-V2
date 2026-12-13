@@ -327,6 +327,9 @@ Built and unit-tested, but not yet tried with real shows. Use the TV emulator (`
   OpenSubtitles, downloads the chosen file and saves it for the movie or for the episode the
   Play button starts (`VodTrackPreferenceScope.Episode`). The player loads it on Play. A
   downloaded file never carries over to another episode, and episode entries are not backed up.
+- When a movie plays to the end, the player offers to delete what it left on the device: the
+  downloaded OpenSubtitles file and any completed offline download (`PlayerFinishedCleanup`).
+  Focus starts on Keep. Subtitle files otherwise stay in `filesDir/subtitles/opensubtitles`.
 - [ ] Optional: point the in-app updater (`APP_UPDATES_ENABLED`) at your own release feed
 
 ## Rules for every port

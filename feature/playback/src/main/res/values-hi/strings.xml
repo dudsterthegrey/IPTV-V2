@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (सामान्य)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">चमक: %1$d%%</string>
+    <string name="player_finished_cleanup_title">देखना पूरा हुआ</string>
+    <string name="player_finished_cleanup_message">जगह खाली करने के लिए %1$s के लिए डाउनलोड की गई फ़ाइलें हटाएँ?</string>
+    <string name="player_finished_cleanup_subtitle">सबटाइटल फ़ाइल · %1$s</string>
+    <string name="player_finished_cleanup_download">डाउनलोड की गई फ़िल्म · %1$s</string>
+    <string name="player_finished_cleanup_keep">रखें</string>
+    <string name="player_finished_cleanup_delete">हटाएँ</string>
+    <string name="player_finished_cleanup_done">डाउनलोड की गई फ़ाइलें हटा दी गईं</string>
+    <string name="player_finished_cleanup_failed">कुछ फ़ाइलें हटाई नहीं जा सकीं</string>
 </resources>

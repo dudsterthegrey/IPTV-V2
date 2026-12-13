@@ -19,4 +19,12 @@
     <string name="player_brightness_normal">100% (normal)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Brightness: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Finished watching</string>
+    <string name="player_finished_cleanup_message">Delete the files downloaded for %1$s to free up space?</string>
+    <string name="player_finished_cleanup_subtitle">Subtitle file · %1$s</string>
+    <string name="player_finished_cleanup_download">Downloaded movie · %1$s</string>
+    <string name="player_finished_cleanup_keep">Keep</string>
+    <string name="player_finished_cleanup_delete">Delete</string>
+    <string name="player_finished_cleanup_done">Downloaded files deleted</string>
+    <string name="player_finished_cleanup_failed">Some files could not be deleted</string>
 </resources>

@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (normal)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Kecerahan: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Selesai ditonton</string>
+    <string name="player_finished_cleanup_message">Hapus file yang diunduh untuk %1$s agar ruang kosong bertambah?</string>
+    <string name="player_finished_cleanup_subtitle">File subtitel · %1$s</string>
+    <string name="player_finished_cleanup_download">Film yang diunduh · %1$s</string>
+    <string name="player_finished_cleanup_keep">Simpan</string>
+    <string name="player_finished_cleanup_delete">Hapus</string>
+    <string name="player_finished_cleanup_done">File yang diunduh telah dihapus</string>
+    <string name="player_finished_cleanup_failed">Beberapa file tidak dapat dihapus</string>
 </resources>

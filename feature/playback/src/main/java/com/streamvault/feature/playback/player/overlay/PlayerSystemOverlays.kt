@@ -2065,6 +2065,112 @@ fun PlayerResumePrompt(
 }
 
 @Composable
+fun PlayerFinishedCleanupDialog(
+    title: String,
+    subtitleSizeLabel: String?,
+    downloadSizeLabel: String?,
+    onDelete: () -> Unit,
+    onKeep: () -> Unit
+) {
+    val keepFocusRequester = remember { FocusRequester() }
+    val deleteFocusRequester = remember { FocusRequester() }
+    LaunchedEffect(Unit) {
+        // Start on Keep: a stray OK press after the credits must not delete a downloaded movie.
+        keepFocusRequester.requestFocusSafely(tag = "PlayerFinishedCleanup", target = "Keep button")
+    }
+    Dialog(
+        onDismissRequest = onKeep,
+        properties = DialogProperties(usePlatformDefaultWidth = false)
+    ) {
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(Color.Black.copy(alpha = 0.7f)),
+            contentAlignment = Alignment.Center
+        ) {
+            Column(
+                modifier = Modifier
+                    .widthIn(max = 520.dp)
+                    .background(SurfaceElevated, RoundedCornerShape(12.dp))
+                    .focusGroup()
+                    .padding(32.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                Text(
+                    text = stringResource(R.string.player_finished_cleanup_title),
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = Color.White
+                )
+                Spacer(modifier = Modifier.height(12.dp))
+                Text(
+                    text = stringResource(R.string.player_finished_cleanup_message, title),
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = TextSecondary,
+                    textAlign = TextAlign.Center
+                )
+                Spacer(modifier = Modifier.height(16.dp))
+                subtitleSizeLabel?.let {
+                    Text(
+                        text = stringResource(R.string.player_finished_cleanup_subtitle, it),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = Color.White
+                    )
+                }
+                downloadSizeLabel?.let {
+                    Text(
+                        text = stringResource(R.string.player_finished_cleanup_download, it),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = Color.White
+                    )
+                }
+                Spacer(modifier = Modifier.height(28.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                    TvClickableSurface(
+                        onClick = onKeep,
+                        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(8.dp)),
+                        colors = ClickableSurfaceDefaults.colors(
+                            containerColor = SurfaceElevated,
+                            focusedContainerColor = SurfaceHighlight
+                        ),
+                        modifier = Modifier
+                            .weight(1f)
+                            .focusRequester(keepFocusRequester)
+                            .focusProperties { right = deleteFocusRequester }
+                    ) {
+                        Text(
+                            stringResource(R.string.player_finished_cleanup_keep),
+                            modifier = Modifier.padding(vertical = 12.dp).fillMaxWidth(),
+                            textAlign = TextAlign.Center,
+                            color = Color.White
+                        )
+                    }
+                    TvClickableSurface(
+                        onClick = onDelete,
+                        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(8.dp)),
+                        colors = ClickableSurfaceDefaults.colors(
+                            containerColor = Primary,
+                            focusedContainerColor = PrimaryLight
+                        ),
+                        modifier = Modifier
+                            .weight(1f)
+                            .focusRequester(deleteFocusRequester)
+                            .focusProperties { left = keepFocusRequester }
+                    ) {
+                        Text(
+                            stringResource(R.string.player_finished_cleanup_delete),
+                            modifier = Modifier.padding(vertical = 12.dp).fillMaxWidth(),
+                            textAlign = TextAlign.Center,
+                            color = Color.White,
+                            fontWeight = FontWeight.Bold
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
 fun PlayerClosePlaybackConfirmation(
     onConfirm: () -> Unit,
     onCancel: () -> Unit

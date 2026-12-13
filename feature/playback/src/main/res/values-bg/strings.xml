@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (нормално)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Яркост: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Гледането приключи</string>
+    <string name="player_finished_cleanup_message">Да се изтрият ли файловете, изтеглени за %1$s, за да се освободи място?</string>
+    <string name="player_finished_cleanup_subtitle">Файл със субтитри · %1$s</string>
+    <string name="player_finished_cleanup_download">Изтеглен филм · %1$s</string>
+    <string name="player_finished_cleanup_keep">Запази</string>
+    <string name="player_finished_cleanup_delete">Изтрий</string>
+    <string name="player_finished_cleanup_done">Изтеглените файлове са изтрити</string>
+    <string name="player_finished_cleanup_failed">Някои файлове не можаха да бъдат изтрити</string>
 </resources>

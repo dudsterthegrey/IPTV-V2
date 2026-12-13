@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (normál)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Fényerő: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Megnézve</string>
+    <string name="player_finished_cleanup_message">Törlöd a(z) %1$s címhez letöltött fájlokat a hely felszabadításához?</string>
+    <string name="player_finished_cleanup_subtitle">Feliratfájl · %1$s</string>
+    <string name="player_finished_cleanup_download">Letöltött film · %1$s</string>
+    <string name="player_finished_cleanup_keep">Megtartás</string>
+    <string name="player_finished_cleanup_delete">Törlés</string>
+    <string name="player_finished_cleanup_done">A letöltött fájlok törölve</string>
+    <string name="player_finished_cleanup_failed">Néhány fájlt nem sikerült törölni</string>
 </resources>

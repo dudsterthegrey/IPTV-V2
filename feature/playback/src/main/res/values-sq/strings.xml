@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (normal)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Ndriçimi: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Përfundoi shikimi</string>
+    <string name="player_finished_cleanup_message">Të fshihen skedarët e shkarkuar për %1$s për të liruar hapësirë?</string>
+    <string name="player_finished_cleanup_subtitle">Skedari i titrave · %1$s</string>
+    <string name="player_finished_cleanup_download">Filmi i shkarkuar · %1$s</string>
+    <string name="player_finished_cleanup_keep">Mbaji</string>
+    <string name="player_finished_cleanup_delete">Fshi</string>
+    <string name="player_finished_cleanup_done">Skedarët e shkarkuar u fshinë</string>
+    <string name="player_finished_cleanup_failed">Disa skedarë nuk u fshinë dot</string>
 </resources>

@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (bình thường)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Độ sáng: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Đã xem xong</string>
+    <string name="player_finished_cleanup_message">Xóa các tệp đã tải xuống cho %1$s để giải phóng dung lượng?</string>
+    <string name="player_finished_cleanup_subtitle">Tệp phụ đề · %1$s</string>
+    <string name="player_finished_cleanup_download">Phim đã tải xuống · %1$s</string>
+    <string name="player_finished_cleanup_keep">Giữ lại</string>
+    <string name="player_finished_cleanup_delete">Xóa</string>
+    <string name="player_finished_cleanup_done">Đã xóa các tệp đã tải xuống</string>
+    <string name="player_finished_cleanup_failed">Không thể xóa một số tệp</string>
 </resources>

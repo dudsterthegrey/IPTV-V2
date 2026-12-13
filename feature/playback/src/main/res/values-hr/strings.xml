@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100 % (normalno)</string>
     <string name="player_brightness_level">%1$d %%</string>
     <string name="player_brightness_value">Svjetlina: %1$d %%</string>
+    <string name="player_finished_cleanup_title">Gledanje završeno</string>
+    <string name="player_finished_cleanup_message">Izbrisati datoteke preuzete za %1$s kako bi se oslobodio prostor?</string>
+    <string name="player_finished_cleanup_subtitle">Datoteka titlova · %1$s</string>
+    <string name="player_finished_cleanup_download">Preuzeti film · %1$s</string>
+    <string name="player_finished_cleanup_keep">Zadrži</string>
+    <string name="player_finished_cleanup_delete">Izbriši</string>
+    <string name="player_finished_cleanup_done">Preuzete datoteke su izbrisane</string>
+    <string name="player_finished_cleanup_failed">Neke datoteke nije bilo moguće izbrisati</string>
 </resources>

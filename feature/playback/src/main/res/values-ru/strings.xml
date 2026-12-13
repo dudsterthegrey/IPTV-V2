@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (обычная)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Яркость: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Просмотр завершён</string>
+    <string name="player_finished_cleanup_message">Удалить файлы, загруженные для «%1$s», чтобы освободить место?</string>
+    <string name="player_finished_cleanup_subtitle">Файл субтитров · %1$s</string>
+    <string name="player_finished_cleanup_download">Загруженный фильм · %1$s</string>
+    <string name="player_finished_cleanup_keep">Оставить</string>
+    <string name="player_finished_cleanup_delete">Удалить</string>
+    <string name="player_finished_cleanup_done">Загруженные файлы удалены</string>
+    <string name="player_finished_cleanup_failed">Не удалось удалить некоторые файлы</string>
 </resources>

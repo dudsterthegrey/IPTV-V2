@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">%100 (normal)</string>
     <string name="player_brightness_level">%%%1$d</string>
     <string name="player_brightness_value">Parlaklık: %%%1$d</string>
+    <string name="player_finished_cleanup_title">İzleme bitti</string>
+    <string name="player_finished_cleanup_message">Yer açmak için %1$s için indirilen dosyalar silinsin mi?</string>
+    <string name="player_finished_cleanup_subtitle">Altyazı dosyası · %1$s</string>
+    <string name="player_finished_cleanup_download">İndirilen film · %1$s</string>
+    <string name="player_finished_cleanup_keep">Sakla</string>
+    <string name="player_finished_cleanup_delete">Sil</string>
+    <string name="player_finished_cleanup_done">İndirilen dosyalar silindi</string>
+    <string name="player_finished_cleanup_failed">Bazı dosyalar silinemedi</string>
 </resources>

@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (normaal)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Helderheid: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Uitgekeken</string>
+    <string name="player_finished_cleanup_message">De voor %1$s gedownloade bestanden verwijderen om ruimte vrij te maken?</string>
+    <string name="player_finished_cleanup_subtitle">Ondertitelbestand · %1$s</string>
+    <string name="player_finished_cleanup_download">Gedownloade film · %1$s</string>
+    <string name="player_finished_cleanup_keep">Behouden</string>
+    <string name="player_finished_cleanup_delete">Verwijderen</string>
+    <string name="player_finished_cleanup_done">Gedownloade bestanden verwijderd</string>
+    <string name="player_finished_cleanup_failed">Sommige bestanden konden niet worden verwijderd</string>
 </resources>

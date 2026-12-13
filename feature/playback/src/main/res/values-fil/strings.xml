@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (normal)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Liwanag: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Tapos nang panoorin</string>
+    <string name="player_finished_cleanup_message">Burahin ang mga file na na-download para sa %1$s para magbakante ng espasyo?</string>
+    <string name="player_finished_cleanup_subtitle">Subtitle file · %1$s</string>
+    <string name="player_finished_cleanup_download">Na-download na pelikula · %1$s</string>
+    <string name="player_finished_cleanup_keep">Itago</string>
+    <string name="player_finished_cleanup_delete">Burahin</string>
+    <string name="player_finished_cleanup_done">Nabura na ang mga na-download na file</string>
+    <string name="player_finished_cleanup_failed">May mga file na hindi nabura</string>
 </resources>

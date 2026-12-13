@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100%（標準）</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">明るさ: %1$d%%</string>
+    <string name="player_finished_cleanup_title">視聴が終わりました</string>
+    <string name="player_finished_cleanup_message">空き容量を増やすため、%1$s のダウンロード済みファイルを削除しますか？</string>
+    <string name="player_finished_cleanup_subtitle">字幕ファイル · %1$s</string>
+    <string name="player_finished_cleanup_download">ダウンロード済みの映画 · %1$s</string>
+    <string name="player_finished_cleanup_keep">残す</string>
+    <string name="player_finished_cleanup_delete">削除</string>
+    <string name="player_finished_cleanup_done">ダウンロード済みファイルを削除しました</string>
+    <string name="player_finished_cleanup_failed">一部のファイルを削除できませんでした</string>
 </resources>

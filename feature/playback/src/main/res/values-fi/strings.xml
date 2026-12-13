@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100 % (normaali)</string>
     <string name="player_brightness_level">%1$d %%</string>
     <string name="player_brightness_value">Kirkkaus: %1$d %%</string>
+    <string name="player_finished_cleanup_title">Katsottu loppuun</string>
+    <string name="player_finished_cleanup_message">Poistetaanko kohteelle %1$s ladatut tiedostot tilan vapauttamiseksi?</string>
+    <string name="player_finished_cleanup_subtitle">Tekstitystiedosto · %1$s</string>
+    <string name="player_finished_cleanup_download">Ladattu elokuva · %1$s</string>
+    <string name="player_finished_cleanup_keep">Säilytä</string>
+    <string name="player_finished_cleanup_delete">Poista</string>
+    <string name="player_finished_cleanup_done">Ladatut tiedostot poistettu</string>
+    <string name="player_finished_cleanup_failed">Joitakin tiedostoja ei voitu poistaa</string>
 </resources>

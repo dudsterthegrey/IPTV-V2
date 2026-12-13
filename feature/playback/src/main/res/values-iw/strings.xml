@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (רגיל)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">בהירות: %1$d%%</string>
+    <string name="player_finished_cleanup_title">הצפייה הסתיימה</string>
+    <string name="player_finished_cleanup_message">למחוק את הקבצים שהורדו עבור %1$s כדי לפנות מקום?</string>
+    <string name="player_finished_cleanup_subtitle">קובץ כתוביות · %1$s</string>
+    <string name="player_finished_cleanup_download">סרט שהורד · %1$s</string>
+    <string name="player_finished_cleanup_keep">שמירה</string>
+    <string name="player_finished_cleanup_delete">מחיקה</string>
+    <string name="player_finished_cleanup_done">הקבצים שהורדו נמחקו</string>
+    <string name="player_finished_cleanup_failed">לא ניתן היה למחוק חלק מהקבצים</string>
 </resources>

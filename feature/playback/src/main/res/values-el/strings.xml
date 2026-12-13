@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">100% (κανονική)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">Φωτεινότητα: %1$d%%</string>
+    <string name="player_finished_cleanup_title">Η προβολή ολοκληρώθηκε</string>
+    <string name="player_finished_cleanup_message">Διαγραφή των αρχείων που κατέβηκαν για %1$s για να ελευθερωθεί χώρος;</string>
+    <string name="player_finished_cleanup_subtitle">Αρχείο υποτίτλων · %1$s</string>
+    <string name="player_finished_cleanup_download">Ταινία που κατέβηκε · %1$s</string>
+    <string name="player_finished_cleanup_keep">Διατήρηση</string>
+    <string name="player_finished_cleanup_delete">Διαγραφή</string>
+    <string name="player_finished_cleanup_done">Τα αρχεία που κατέβηκαν διαγράφηκαν</string>
+    <string name="player_finished_cleanup_failed">Δεν ήταν δυνατή η διαγραφή ορισμένων αρχείων</string>
 </resources>

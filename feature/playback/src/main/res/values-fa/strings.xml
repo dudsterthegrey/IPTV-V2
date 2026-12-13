@@ -10,4 +10,12 @@
     <string name="player_brightness_normal">۱۰۰٪ (عادی)</string>
     <string name="player_brightness_level">%1$d%%</string>
     <string name="player_brightness_value">روشنایی: %1$d%%</string>
+    <string name="player_finished_cleanup_title">تماشا تمام شد</string>
+    <string name="player_finished_cleanup_message">فایل‌های دانلودشده برای %1$s حذف شوند تا فضا آزاد شود؟</string>
+    <string name="player_finished_cleanup_subtitle">فایل زیرنویس · %1$s</string>
+    <string name="player_finished_cleanup_download">فیلم دانلودشده · %1$s</string>
+    <string name="player_finished_cleanup_keep">نگه‌داشتن</string>
+    <string name="player_finished_cleanup_delete">حذف</string>
+    <string name="player_finished_cleanup_done">فایل‌های دانلودشده حذف شدند</string>
+    <string name="player_finished_cleanup_failed">برخی فایل‌ها حذف نشدند</string>
 </resources>
