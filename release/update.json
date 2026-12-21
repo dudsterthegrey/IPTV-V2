@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.20",
-  "versionCode": 25,
+  "versionName": "2.1.21",
+  "versionCode": 26,
   "downloadUrl": "https://raw.githubusercontent.com/dudsterthegrey/IPTV-V2/main/release/IPTVPlayer-V2-2.0.0.apk",
-  "sha256": "2c19b6447996c36c315e046f936b2f370a52226e801f10f964c56e6dfb91a408",
-  "releaseNotes": "Episode menu navigation fixed (2.1.20)",
-  "publishedAt": "2026-12-07",
+  "sha256": "c043e1b4e0704e5879186230ccd34ff0ffbeee0a43c832228005977fac39e095",
+  "releaseNotes": "Color fix toggle and delete-files prompt after a movie (2.1.21)",
+  "publishedAt": "2026-12-21",
   "downloaderCode": "7935478"
 }
