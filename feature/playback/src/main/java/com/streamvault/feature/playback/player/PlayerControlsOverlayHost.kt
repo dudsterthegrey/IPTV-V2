@@ -217,6 +217,10 @@ internal fun PlayerControlsOverlayHost(
                 brightnessPercent = brightnessPercent,
                 colorFixEnabled = colorFixEnabled,
                 onToggleColorFix = viewModel::toggleColorFix,
+                onOpenDiagnostics = {
+                    onDismissVodSheet()
+                    viewModel.toggleDiagnostics()
+                },
                 onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
                 onOpenIdleStandbyTimer = onOpenIdleStandbyTimer,
                 onOpenAudioVideoSync = onOpenAudioVideoSync,

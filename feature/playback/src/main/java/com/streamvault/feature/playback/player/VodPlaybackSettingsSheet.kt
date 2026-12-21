@@ -1,5 +1,6 @@
 package com.streamvault.feature.playback.player
 
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.BrightnessMedium
 import androidx.compose.foundation.background
@@ -64,6 +65,7 @@ internal fun VodPlaybackSettingsSheet(
     brightnessPercent: Int = com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL,
     colorFixEnabled: Boolean = false,
     onToggleColorFix: () -> Unit = {},
+    onOpenDiagnostics: () -> Unit = {},
     onOpenStopPlaybackTimer: () -> Unit,
     onOpenIdleStandbyTimer: () -> Unit,
     onOpenAudioVideoSync: () -> Unit,
@@ -124,6 +126,7 @@ internal fun VodPlaybackSettingsSheet(
                 onClick = if (isCastConnected) onStopCasting else onCast
             )
         )
+        add(VodSettingsAction("diagnostics", stringResource(R.string.player_action_diagnostics), onClick = onOpenDiagnostics))
         if (state.showAudioVideoSyncAction) {
             add(VodSettingsAction("av_sync", stringResource(R.string.player_av_sync_short), onClick = onOpenAudioVideoSync))
         }
@@ -241,6 +244,7 @@ private fun vodSettingsIcon(id: String, isMuted: Boolean): ImageVector = when (i
     "speed" -> Icons.Default.Speed
     "brightness" -> Icons.Default.BrightnessMedium
     "color_fix" -> Icons.Default.Palette
+    "diagnostics" -> Icons.Default.Info
     "stop_timer" -> Icons.Default.Timer
     "idle_timer" -> Icons.Default.Bedtime
     "aspect" -> Icons.Default.AspectRatio

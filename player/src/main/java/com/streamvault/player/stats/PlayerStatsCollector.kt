@@ -182,7 +182,9 @@ class PlayerStatsCollector(
                             )
                         )
                         playerStats.value = playerStats.value.copy(
-                            videoCodec        = video?.sampleMimeType ?: video?.codecs
+                            // Codec profile and colour details help diagnose wrong colours
+                            // (bit depth, colour space, range and transfer).
+                            videoCodec        = video?.let(::describeVideoFormat)
                                                 ?: playerStats.value.videoCodec,
                             audioCodec        = audio?.sampleMimeType ?: audio?.codecs
                                                 ?: playerStats.value.audioCodec,
@@ -229,3 +231,13 @@ class PlayerStatsCollector(
         private const val STATS_UPDATE_INTERVAL_MS = 1_000L
     }
 }
+
+internal fun describeVideoFormat(format: Format): String? {
+    val mime = format.sampleMimeType ?: format.codecs ?: return null
+    return buildString {
+        append(mime)
+        format.codecs?.takeIf { it.isNotBlank() && it != mime }?.let { append(" (").append(it).append(')') }
+        format.colorInfo?.let { append(" · ").append(it.toLogString()) }
+    }
+}
+
