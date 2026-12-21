@@ -17,6 +17,15 @@ interface PlayerPreferences : SettingsPreferences {
 
     suspend fun setPlayerBrightnessPercent(percent: Int) = Unit
 
+    /**
+     * Opens video decoders without the stream's colour description (matrix, range, transfer).
+     * A workaround for devices that show wrong colours, such as blue faces, with that description.
+     */
+    val playerIgnoreVideoColorInfo: Flow<Boolean>
+        get() = kotlinx.coroutines.flow.flowOf(false)
+
+    suspend fun setPlayerIgnoreVideoColorInfo(enabled: Boolean) = Unit
+
     val liveVariantObservations: Flow<Map<Long, LiveChannelObservedQuality>>
 
     val vodVariantObservations: Flow<Map<Long, VodVariantObservation>>

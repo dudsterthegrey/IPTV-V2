@@ -146,6 +146,8 @@ fun PlayerControlsOverlay(
     onOpenVideoTracks: () -> Unit,
     onOpenPlaybackSpeed: () -> Unit = {},
     onOpenBrightness: () -> Unit = {},
+    colorFixEnabled: Boolean = false,
+    onToggleColorFix: () -> Unit = {},
     onOpenStopPlaybackTimer: () -> Unit = {},
     onOpenIdleStandbyTimer: () -> Unit = {},
     onOpenAudioVideoSync: () -> Unit = {},
@@ -244,6 +246,8 @@ fun PlayerControlsOverlay(
                 onOpenVideoTracks = onOpenVideoTracks,
                 onOpenPlaybackSpeed = onOpenPlaybackSpeed,
                 onOpenBrightness = onOpenBrightness,
+                colorFixEnabled = colorFixEnabled,
+                onToggleColorFix = onToggleColorFix,
                 onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
                 onOpenIdleStandbyTimer = onOpenIdleStandbyTimer,
                 onOpenAudioVideoSync = onOpenAudioVideoSync,
@@ -593,6 +597,8 @@ private fun PlayerBottomBar(
     onOpenVideoTracks: () -> Unit,
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit,
+    colorFixEnabled: Boolean,
+    onToggleColorFix: () -> Unit,
     onOpenStopPlaybackTimer: () -> Unit,
     onOpenIdleStandbyTimer: () -> Unit,
     onOpenAudioVideoSync: () -> Unit,
@@ -694,6 +700,8 @@ private fun PlayerBottomBar(
                         onOpenVideoTracks = onOpenVideoTracks,
                         onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
                         onOpenBrightness = onOpenBrightness,
+                        colorFixEnabled = colorFixEnabled,
+                        onToggleColorFix = onToggleColorFix,
                         onOpenIdleStandbyTimer = onOpenIdleStandbyTimer,
                         onOpenAudioVideoSync = onOpenAudioVideoSync,
                         audioVideoSyncEnabled = audioVideoSyncEnabled,
@@ -738,6 +746,8 @@ private fun PlayerBottomBar(
                         onOpenVideoTracks = onOpenVideoTracks,
                         onOpenPlaybackSpeed = onOpenPlaybackSpeed,
                         onOpenBrightness = onOpenBrightness,
+                        colorFixEnabled = colorFixEnabled,
+                        onToggleColorFix = onToggleColorFix,
                         onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
                         onOpenIdleStandbyTimer = onOpenIdleStandbyTimer,
                         onOpenAudioVideoSync = onOpenAudioVideoSync,
@@ -796,6 +806,8 @@ private fun PlayerLiveInfo(
     onOpenAudioTracks: () -> Unit,
     onOpenVideoTracks: () -> Unit,
     onOpenBrightness: () -> Unit,
+    colorFixEnabled: Boolean,
+    onToggleColorFix: () -> Unit,
     onOpenStopPlaybackTimer: () -> Unit,
     onOpenIdleStandbyTimer: () -> Unit,
     onOpenAudioVideoSync: () -> Unit,
@@ -861,6 +873,11 @@ private fun PlayerLiveInfo(
             onOpenIdleStandbyTimer
         ))
         add(PlayerActionSpec("brightness", stringResource(R.string.player_brightness_title), onOpenBrightness))
+        add(PlayerActionSpec(
+            "color_fix",
+            stringResource(if (colorFixEnabled) R.string.player_color_fix_on else R.string.player_color_fix_off),
+            onToggleColorFix
+        ))
         add(PlayerActionSpec("picture_in_picture", stringResource(R.string.player_picture_in_picture), onEnterPictureInPicture))
         if (showExternalPlayerAction) {
             add(PlayerActionSpec("external_player", stringResource(R.string.player_open_in_external_player), onOpenExternalPlayer))
@@ -1052,6 +1069,8 @@ private fun PlayerVodInfo(
     onOpenVideoTracks: () -> Unit,
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit,
+    colorFixEnabled: Boolean,
+    onToggleColorFix: () -> Unit,
     onOpenStopPlaybackTimer: () -> Unit,
     onOpenIdleStandbyTimer: () -> Unit,
     onOpenAudioVideoSync: () -> Unit,
@@ -1135,6 +1154,11 @@ private fun PlayerVodInfo(
             )
         )
         add(PlayerActionSpec("brightness", stringResource(R.string.player_brightness_title), onOpenBrightness))
+        add(PlayerActionSpec(
+            "color_fix",
+            stringResource(if (colorFixEnabled) R.string.player_color_fix_on else R.string.player_color_fix_off),
+            onToggleColorFix
+        ))
         if (audioVideoSyncEnabled && !isCastConnected) {
             add(PlayerActionSpec("audio_video_sync", stringResource(R.string.player_av_sync_short), onOpenAudioVideoSync))
         }

@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Видалити</string>
     <string name="player_finished_cleanup_done">Завантажені файли видалено</string>
     <string name="player_finished_cleanup_failed">Не вдалося видалити деякі файли</string>
+    <string name="player_color_fix_off">Виправлення кольорів: вимк.</string>
+    <string name="player_color_fix_on">Виправлення кольорів: увімк.</string>
 </resources>

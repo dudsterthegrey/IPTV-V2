@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Padam</string>
     <string name="player_finished_cleanup_done">Fail yang dimuat turun telah dipadam</string>
     <string name="player_finished_cleanup_failed">Sesetengah fail tidak dapat dipadam</string>
+    <string name="player_color_fix_off">Pembetulan warna: mati</string>
+    <string name="player_color_fix_on">Pembetulan warna: hidup</string>
 </resources>

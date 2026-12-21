@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Törlés</string>
     <string name="player_finished_cleanup_done">A letöltött fájlok törölve</string>
     <string name="player_finished_cleanup_failed">Néhány fájlt nem sikerült törölni</string>
+    <string name="player_color_fix_off">Színjavítás: ki</string>
+    <string name="player_color_fix_on">Színjavítás: be</string>
 </resources>

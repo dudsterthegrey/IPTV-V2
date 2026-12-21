@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Удалить</string>
     <string name="player_finished_cleanup_done">Загруженные файлы удалены</string>
     <string name="player_finished_cleanup_failed">Не удалось удалить некоторые файлы</string>
+    <string name="player_color_fix_off">Коррекция цвета: выкл.</string>
+    <string name="player_color_fix_on">Коррекция цвета: вкл.</string>
 </resources>

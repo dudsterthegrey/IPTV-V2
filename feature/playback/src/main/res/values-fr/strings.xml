@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Supprimer</string>
     <string name="player_finished_cleanup_done">Fichiers téléchargés supprimés</string>
     <string name="player_finished_cleanup_failed">Certains fichiers n’ont pas pu être supprimés</string>
+    <string name="player_color_fix_off">Correction des couleurs : désactivée</string>
+    <string name="player_color_fix_on">Correction des couleurs : activée</string>
 </resources>

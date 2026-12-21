@@ -171,6 +171,8 @@ interface PlayerEngine {
         label: String? = null,
         subtitleSource: SubtitleTrackSource = SubtitleTrackSource.ONLINE
     ): Boolean = false
+    /** Open video decoders without the stream's colour description; applies from the next open. */
+    fun setIgnoreVideoColorInfo(ignore: Boolean) {}
     fun setInjectedSubtitleText(text: String?)
     fun setLiveAudioTap(tap: LiveAudioTap?)
     fun clearLiveAudioTap() = setLiveAudioTap(null)

@@ -521,6 +521,7 @@ class PreferencesRepository @Inject constructor(
         val PLAYER_SURFACE_MODE = stringPreferencesKey("player_surface_mode")
         val PLAYER_PLAYBACK_SPEED = stringPreferencesKey("player_playback_speed")
         val PLAYER_BRIGHTNESS_PERCENT = intPreferencesKey("player_brightness_percent")
+        val PLAYER_IGNORE_VIDEO_COLOR_INFO = booleanPreferencesKey("player_ignore_video_color_info")
         val PLAYER_EXTERNAL_PLAYBACK_MODE = stringPreferencesKey("player_external_playback_mode")
         val PLAYER_AUDIO_VIDEO_SYNC_ENABLED = booleanPreferencesKey("player_av_sync_enabled")
         val PLAYER_AUDIO_VIDEO_OFFSET_MS = intPreferencesKey("player_av_offset_ms")
@@ -830,6 +831,16 @@ class PreferencesRepository @Inject constructor(
 
     override val playerCompatibilityMemoryEnabled: Flow<Boolean> = context.dataStore.data.map { preferences ->
         preferences[PreferencesKeys.PLAYER_COMPATIBILITY_MEMORY_ENABLED] ?: true
+    }
+
+    override val playerIgnoreVideoColorInfo: Flow<Boolean> = context.dataStore.data.map { preferences ->
+        preferences[PreferencesKeys.PLAYER_IGNORE_VIDEO_COLOR_INFO] ?: false
+    }
+
+    override suspend fun setPlayerIgnoreVideoColorInfo(enabled: Boolean) {
+        context.dataStore.edit { preferences ->
+            preferences[PreferencesKeys.PLAYER_IGNORE_VIDEO_COLOR_INFO] = enabled
+        }
     }
 
     override val playerBrightnessPercent: Flow<Int> = context.dataStore.data.map { preferences ->

@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">حذف</string>
     <string name="player_finished_cleanup_done">تم حذف الملفات المُنزَّلة</string>
     <string name="player_finished_cleanup_failed">تعذر حذف بعض الملفات</string>
+    <string name="player_color_fix_off">إصلاح الألوان: متوقف</string>
+    <string name="player_color_fix_on">إصلاح الألوان: يعمل</string>
 </resources>

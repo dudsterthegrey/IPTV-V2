@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Burahin</string>
     <string name="player_finished_cleanup_done">Nabura na ang mga na-download na file</string>
     <string name="player_finished_cleanup_failed">May mga file na hindi nabura</string>
+    <string name="player_color_fix_off">Ayos ng kulay: off</string>
+    <string name="player_color_fix_on">Ayos ng kulay: on</string>
 </resources>

@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Ta bort</string>
     <string name="player_finished_cleanup_done">Nedladdade filer har tagits bort</string>
     <string name="player_finished_cleanup_failed">Vissa filer kunde inte tas bort</string>
+    <string name="player_color_fix_off">Färgkorrigering: av</string>
+    <string name="player_color_fix_on">Färgkorrigering: på</string>
 </resources>

@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Poista</string>
     <string name="player_finished_cleanup_done">Ladatut tiedostot poistettu</string>
     <string name="player_finished_cleanup_failed">Joitakin tiedostoja ei voitu poistaa</string>
+    <string name="player_color_fix_off">Värikorjaus: pois</string>
+    <string name="player_color_fix_on">Värikorjaus: päällä</string>
 </resources>

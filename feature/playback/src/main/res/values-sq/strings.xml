@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Fshi</string>
     <string name="player_finished_cleanup_done">Skedarët e shkarkuar u fshinë</string>
     <string name="player_finished_cleanup_failed">Disa skedarë nuk u fshinë dot</string>
+    <string name="player_color_fix_off">Rregullimi i ngjyrave: joaktiv</string>
+    <string name="player_color_fix_on">Rregullimi i ngjyrave: aktiv</string>
 </resources>

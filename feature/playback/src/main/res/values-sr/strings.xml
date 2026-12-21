@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Обриши</string>
     <string name="player_finished_cleanup_done">Преузете датотеке су обрисане</string>
     <string name="player_finished_cleanup_failed">Неке датотеке нису могле да се обришу</string>
+    <string name="player_color_fix_off">Исправка боја: искључено</string>
+    <string name="player_color_fix_on">Исправка боја: укључено</string>
 </resources>

@@ -114,6 +114,7 @@ internal fun PlayerControlsOverlayHost(
     val sleepTimerUiState by viewModel.sleepTimerUiState.collectAsControlsState(observeControls)
     val brightnessPercent by viewModel.playerBrightnessPercent()
         .collectAsStateWithLifecycle(initialValue = com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL)
+    val colorFixEnabled by viewModel.playerColorFixEnabled().collectAsStateWithLifecycle(initialValue = false)
     val currentSeriesSeasons = remember(currentSeries) {
         currentSeries?.seasons.sanitizedForPlayer()
     }
@@ -214,6 +215,8 @@ internal fun PlayerControlsOverlayHost(
                 onOpenPlaybackSpeed = onOpenPlaybackSpeed,
                 onOpenBrightness = onOpenBrightness,
                 brightnessPercent = brightnessPercent,
+                colorFixEnabled = colorFixEnabled,
+                onToggleColorFix = viewModel::toggleColorFix,
                 onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
                 onOpenIdleStandbyTimer = onOpenIdleStandbyTimer,
                 onOpenAudioVideoSync = onOpenAudioVideoSync,
@@ -278,6 +281,8 @@ internal fun PlayerControlsOverlayHost(
             onOpenVideoTracks = onOpenVideoTracks,
             onOpenPlaybackSpeed = onOpenPlaybackSpeed,
             onOpenBrightness = onOpenBrightness,
+            colorFixEnabled = colorFixEnabled,
+            onToggleColorFix = viewModel::toggleColorFix,
             onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
             onOpenIdleStandbyTimer = onOpenIdleStandbyTimer,
             onOpenAudioVideoSync = onOpenAudioVideoSync,

@@ -258,6 +258,8 @@ class Media3PlayerEngine @Inject constructor(
     private var liveAudioTap: LiveAudioTap? = null
     private var lastStreamInfo: StreamInfo? = null
     private var activeExternalSubtitle: ActiveExternalSubtitle? = null
+    /** Read when each video decoder is opened; see [setIgnoreVideoColorInfo]. */
+    @Volatile private var ignoreVideoColorInfo: Boolean = false
     private var lastMediaId: String? = null
     private var currentResolvedStreamType: ResolvedStreamType = ResolvedStreamType.UNKNOWN
     private var currentTimeoutProfile: PlayerTimeoutProfile = PlayerTimeoutProfile.VOD
@@ -1278,6 +1280,10 @@ class Media3PlayerEngine @Inject constructor(
         )
     }
 
+    override fun setIgnoreVideoColorInfo(ignore: Boolean) {
+        ignoreVideoColorInfo = ignore
+    }
+
     override fun attachExternalSubtitleOnPrepare(
         streamInfo: StreamInfo,
         subtitleUri: android.net.Uri,
@@ -1998,6 +2004,11 @@ class Media3PlayerEngine @Inject constructor(
         )
 
         val factory = object : DefaultRenderersFactory(context) {
+            override fun getCodecAdapterFactory(): androidx.media3.exoplayer.mediacodec.MediaCodecAdapter.Factory =
+                com.streamvault.player.playback.VideoColorInfoAdapterFactory(super.getCodecAdapterFactory()) {
+                    ignoreVideoColorInfo
+                }
+
             override fun buildAudioSink(
                 context: Context,
                 enableFloatOutput: Boolean,
@@ -2069,6 +2080,7 @@ class Media3PlayerEngine @Inject constructor(
                 }
 
                 val rendererBuilder = MediaCodecVideoRenderer.Builder(context)
+                    .setCodecAdapterFactory(getCodecAdapterFactory())
                     .setMediaCodecSelector(videoCodecSelector)
                     .setAllowedJoiningTimeMs(allowedVideoJoiningTimeMs)
                     .setEnableDecoderFallback(enableDecoderFallback && rendererFactorySettings.enableDecoderFallback)

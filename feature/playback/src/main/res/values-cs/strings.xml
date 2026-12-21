@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Smazat</string>
     <string name="player_finished_cleanup_done">Stažené soubory byly smazány</string>
     <string name="player_finished_cleanup_failed">Některé soubory nelze smazat</string>
+    <string name="player_color_fix_off">Oprava barev: vyp.</string>
+    <string name="player_color_fix_on">Oprava barev: zap.</string>
 </resources>

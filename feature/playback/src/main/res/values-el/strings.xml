@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Διαγραφή</string>
     <string name="player_finished_cleanup_done">Τα αρχεία που κατέβηκαν διαγράφηκαν</string>
     <string name="player_finished_cleanup_failed">Δεν ήταν δυνατή η διαγραφή ορισμένων αρχείων</string>
+    <string name="player_color_fix_off">Διόρθωση χρωμάτων: ανενεργή</string>
+    <string name="player_color_fix_on">Διόρθωση χρωμάτων: ενεργή</string>
 </resources>

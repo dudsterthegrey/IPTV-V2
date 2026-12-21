@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">ลบ</string>
     <string name="player_finished_cleanup_done">ลบไฟล์ที่ดาวน์โหลดแล้ว</string>
     <string name="player_finished_cleanup_failed">ลบบางไฟล์ไม่ได้</string>
+    <string name="player_color_fix_off">แก้สี: ปิด</string>
+    <string name="player_color_fix_on">แก้สี: เปิด</string>
 </resources>

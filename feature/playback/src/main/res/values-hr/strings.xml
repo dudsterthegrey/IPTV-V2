@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Izbriši</string>
     <string name="player_finished_cleanup_done">Preuzete datoteke su izbrisane</string>
     <string name="player_finished_cleanup_failed">Neke datoteke nije bilo moguće izbrisati</string>
+    <string name="player_color_fix_off">Ispravak boja: isključeno</string>
+    <string name="player_color_fix_on">Ispravak boja: uključeno</string>
 </resources>

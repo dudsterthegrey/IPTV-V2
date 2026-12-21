@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Slet</string>
     <string name="player_finished_cleanup_done">Downloadede filer er slettet</string>
     <string name="player_finished_cleanup_failed">Nogle filer kunne ikke slettes</string>
+    <string name="player_color_fix_off">Farverettelse: fra</string>
+    <string name="player_color_fix_on">Farverettelse: til</string>
 </resources>

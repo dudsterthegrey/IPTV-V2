@@ -132,6 +132,12 @@ class PlayerPreferencesCoordinator @Inject constructor(
 
     internal val playerBrightnessPercent get() = preferencesRepository.playerBrightnessPercent
 
+    internal val playerIgnoreVideoColorInfo get() = preferencesRepository.playerIgnoreVideoColorInfo
+
+    internal suspend fun setPlayerIgnoreVideoColorInfo(enabled: Boolean) {
+        preferencesRepository.setPlayerIgnoreVideoColorInfo(enabled)
+    }
+
     internal suspend fun setPlayerBrightnessPercent(percent: Int) {
         preferencesRepository.setPlayerBrightnessPercent(percent)
     }

@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Usuń</string>
     <string name="player_finished_cleanup_done">Pobrane pliki zostały usunięte</string>
     <string name="player_finished_cleanup_failed">Nie udało się usunąć niektórych plików</string>
+    <string name="player_color_fix_off">Korekta kolorów: wył.</string>
+    <string name="player_color_fix_on">Korekta kolorów: wł.</string>
 </resources>

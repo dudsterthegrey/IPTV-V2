@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Odstrániť</string>
     <string name="player_finished_cleanup_done">Stiahnuté súbory boli odstránené</string>
     <string name="player_finished_cleanup_failed">Niektoré súbory sa nepodarilo odstrániť</string>
+    <string name="player_color_fix_off">Oprava farieb: vyp.</string>
+    <string name="player_color_fix_on">Oprava farieb: zap.</string>
 </resources>

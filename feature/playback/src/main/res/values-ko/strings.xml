@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">삭제</string>
     <string name="player_finished_cleanup_done">다운로드한 파일을 삭제했습니다</string>
     <string name="player_finished_cleanup_failed">일부 파일을 삭제하지 못했습니다</string>
+    <string name="player_color_fix_off">색상 보정: 끔</string>
+    <string name="player_color_fix_on">색상 보정: 켬</string>
 </resources>

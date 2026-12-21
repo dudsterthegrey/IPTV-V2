@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Sil</string>
     <string name="player_finished_cleanup_done">İndirilen dosyalar silindi</string>
     <string name="player_finished_cleanup_failed">Bazı dosyalar silinemedi</string>
+    <string name="player_color_fix_off">Renk düzeltme: kapalı</string>
+    <string name="player_color_fix_on">Renk düzeltme: açık</string>
 </resources>

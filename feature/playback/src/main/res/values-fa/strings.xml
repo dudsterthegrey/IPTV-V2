@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">حذف</string>
     <string name="player_finished_cleanup_done">فایل‌های دانلودشده حذف شدند</string>
     <string name="player_finished_cleanup_failed">برخی فایل‌ها حذف نشدند</string>
+    <string name="player_color_fix_off">اصلاح رنگ: خاموش</string>
+    <string name="player_color_fix_on">اصلاح رنگ: روشن</string>
 </resources>

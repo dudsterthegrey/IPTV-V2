@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Избриши</string>
     <string name="player_finished_cleanup_done">Преземените датотеки се избришани</string>
     <string name="player_finished_cleanup_failed">Некои датотеки не можеа да се избришат</string>
+    <string name="player_color_fix_off">Поправка на бои: исклучено</string>
+    <string name="player_color_fix_on">Поправка на бои: вклучено</string>
 </resources>

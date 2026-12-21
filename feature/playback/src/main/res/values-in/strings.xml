@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Hapus</string>
     <string name="player_finished_cleanup_done">File yang diunduh telah dihapus</string>
     <string name="player_finished_cleanup_failed">Beberapa file tidak dapat dihapus</string>
+    <string name="player_color_fix_off">Perbaikan warna: nonaktif</string>
+    <string name="player_color_fix_on">Perbaikan warna: aktif</string>
 </resources>

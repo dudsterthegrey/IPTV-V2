@@ -27,4 +27,6 @@
     <string name="player_finished_cleanup_delete">Delete</string>
     <string name="player_finished_cleanup_done">Downloaded files deleted</string>
     <string name="player_finished_cleanup_failed">Some files could not be deleted</string>
+    <string name="player_color_fix_off">Color fix: off</string>
+    <string name="player_color_fix_on">Color fix: on</string>
 </resources>

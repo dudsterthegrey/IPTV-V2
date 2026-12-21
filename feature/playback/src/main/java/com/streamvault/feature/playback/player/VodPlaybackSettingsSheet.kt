@@ -1,5 +1,6 @@
 package com.streamvault.feature.playback.player
 
+import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.BrightnessMedium
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -61,6 +62,8 @@ internal fun VodPlaybackSettingsSheet(
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit = {},
     brightnessPercent: Int = com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL,
+    colorFixEnabled: Boolean = false,
+    onToggleColorFix: () -> Unit = {},
     onOpenStopPlaybackTimer: () -> Unit,
     onOpenIdleStandbyTimer: () -> Unit,
     onOpenAudioVideoSync: () -> Unit,
@@ -93,6 +96,13 @@ internal fun VodPlaybackSettingsSheet(
         // First, so it is one press away when the panel opens.
         add(VodSettingsAction("stop_timer", sleepTimerLabel, onClick = onOpenStopPlaybackTimer))
         add(VodSettingsAction("brightness", stringResource(R.string.player_brightness_value, brightnessPercent), onClick = onOpenBrightness))
+        add(
+            VodSettingsAction(
+                "color_fix",
+                stringResource(if (colorFixEnabled) R.string.player_color_fix_on else R.string.player_color_fix_off),
+                onClick = onToggleColorFix
+            )
+        )
         if (state.showSubtitleAction) add(VodSettingsAction("subtitles", stringResource(R.string.player_subs), onClick = onOpenSubtitleTracks))
         if (state.showAudioAction) add(VodSettingsAction("audio", stringResource(R.string.player_audio), onClick = onOpenAudioTracks))
         if (state.showVideoQualityAction) add(VodSettingsAction("quality", stringResource(R.string.player_video_quality), onClick = onOpenVideoTracks))
@@ -230,6 +240,7 @@ private fun vodSettingsIcon(id: String, isMuted: Boolean): ImageVector = when (i
     "quality" -> Icons.Default.HighQuality
     "speed" -> Icons.Default.Speed
     "brightness" -> Icons.Default.BrightnessMedium
+    "color_fix" -> Icons.Default.Palette
     "stop_timer" -> Icons.Default.Timer
     "idle_timer" -> Icons.Default.Bedtime
     "aspect" -> Icons.Default.AspectRatio

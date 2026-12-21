@@ -18,4 +18,6 @@
     <string name="player_finished_cleanup_delete">Xóa</string>
     <string name="player_finished_cleanup_done">Đã xóa các tệp đã tải xuống</string>
     <string name="player_finished_cleanup_failed">Không thể xóa một số tệp</string>
+    <string name="player_color_fix_off">Sửa màu: tắt</string>
+    <string name="player_color_fix_on">Sửa màu: bật</string>
 </resources>

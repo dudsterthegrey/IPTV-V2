@@ -143,6 +143,17 @@ class PlayerPreparationCoordinator @Inject constructor(
                 subtitleSource = com.streamvault.player.SubtitleTrackSource.ONLINE
             )
         } ?: false
+        engine.setIgnoreVideoColorInfo(
+            try {
+                playerPreferencesCoordinator.playerIgnoreVideoColorInfo.first()
+            } catch (cancelled: kotlinx.coroutines.CancellationException) {
+                throw cancelled
+            } catch (_: Exception) {
+                false
+            } catch (_: NullPointerException) {
+                false
+            }
+        )
         engine.prepare(preparedStreamInfo)
         return Result.Success(
             streamInfo = preparedStreamInfo,
