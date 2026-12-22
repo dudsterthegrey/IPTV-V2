@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">إصلاح الألوان: يعمل</string>
     <string name="player_dolby_vision_on">Dolby Vision: يعمل</string>
     <string name="player_dolby_vision_off">Dolby Vision: متوقف</string>
+    <string name="player_streams_title">البثوث</string>
+    <string name="player_streams_next_value">البث التالي: %1$s</string>
+    <string name="player_streams_choose">كل البثوث والخيارات</string>
+    <string name="player_streams_current">قيد التشغيل</string>
+    <string name="player_streams_current_value">قيد التشغيل: %1$s</string>
+    <string name="player_streams_loading">جارٍ البحث عن بثوث أخرى…</string>
+    <string name="player_streams_none">لم يُعثر على بثوث أخرى لهذا العنوان</string>
+    <string name="player_streams_count">البثوث التي عُثر عليها: %1$d</string>
+    <string name="player_streams_resume_on">البدء: من حيث أنا الآن</string>
+    <string name="player_streams_resume_off">البدء: من البداية</string>
+    <string name="player_streams_remember_on">تذكّر الاختيار: مفعّل</string>
+    <string name="player_streams_remember_off">تذكّر الاختيار: متوقف</string>
+    <string name="player_streams_sort_quality">الترتيب: الأعلى جودة أولاً</string>
+    <string name="player_streams_sort_library">الترتيب: كما في المكتبة</string>
+    <string name="player_streams_switching">جارٍ التبديل إلى %1$s</string>
+    <string name="player_streams_failed">تعذّر تشغيل هذا البث. جرّب بثًا آخر.</string>
+    <string name="player_streams_failed_badge">فشل</string>
+    <string name="player_streams_minutes">%1$d د</string>
+    <string name="player_streams_search_again">ابحث مجددًا</string>
 </resources>

@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Корекция на цветовете: вкл.</string>
     <string name="player_dolby_vision_on">Dolby Vision: вкл.</string>
     <string name="player_dolby_vision_off">Dolby Vision: изкл.</string>
+    <string name="player_streams_title">Потоци</string>
+    <string name="player_streams_next_value">Следващ поток: %1$s</string>
+    <string name="player_streams_choose">Всички потоци и опции</string>
+    <string name="player_streams_current">Сега се възпроизвежда</string>
+    <string name="player_streams_current_value">Сега се възпроизвежда: %1$s</string>
+    <string name="player_streams_loading">Търсене на други потоци…</string>
+    <string name="player_streams_none">Няма намерени други потоци за това заглавие</string>
+    <string name="player_streams_count">Намерени потоци: %1$d</string>
+    <string name="player_streams_resume_on">Начало: от текущото място</string>
+    <string name="player_streams_resume_off">Начало: от началото</string>
+    <string name="player_streams_remember_on">Запомняне на избора: вкл.</string>
+    <string name="player_streams_remember_off">Запомняне на избора: изкл.</string>
+    <string name="player_streams_sort_quality">Ред: първо най-добро качество</string>
+    <string name="player_streams_sort_library">Ред: както в библиотеката</string>
+    <string name="player_streams_switching">Превключване към %1$s</string>
+    <string name="player_streams_failed">Този поток не може да се възпроизведе. Опитайте друг.</string>
+    <string name="player_streams_failed_badge">Неуспешно</string>
+    <string name="player_streams_minutes">%1$d мин</string>
+    <string name="player_streams_search_again">Търси отново</string>
 </resources>

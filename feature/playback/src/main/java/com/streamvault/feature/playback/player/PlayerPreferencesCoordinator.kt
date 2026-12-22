@@ -138,6 +138,10 @@ class PlayerPreferencesCoordinator @Inject constructor(
         preferencesRepository.setPlayerIgnoreVideoColorInfo(enabled)
     }
 
+    internal suspend fun setPreferredVodVariant(providerId: Long, logicalGroupId: String, rawItemId: Long) {
+        preferencesRepository.setPreferredVodVariant(providerId, logicalGroupId, rawItemId)
+    }
+
     internal val playerIgnoreDolbyVision get() = preferencesRepository.playerIgnoreDolbyVision
 
     internal suspend fun setPlayerIgnoreDolbyVision(enabled: Boolean) {

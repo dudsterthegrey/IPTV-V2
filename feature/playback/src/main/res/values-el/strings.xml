@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Διόρθωση χρωμάτων: ενεργή</string>
     <string name="player_dolby_vision_on">Dolby Vision: ενεργό</string>
     <string name="player_dolby_vision_off">Dolby Vision: ανενεργό</string>
+    <string name="player_streams_title">Ροές</string>
+    <string name="player_streams_next_value">Επόμενη ροή: %1$s</string>
+    <string name="player_streams_choose">Όλες οι ροές και επιλογές</string>
+    <string name="player_streams_current">Παίζει τώρα</string>
+    <string name="player_streams_current_value">Παίζει τώρα: %1$s</string>
+    <string name="player_streams_loading">Αναζήτηση άλλων ροών…</string>
+    <string name="player_streams_none">Δεν βρέθηκαν άλλες ροές για αυτόν τον τίτλο</string>
+    <string name="player_streams_count">Ροές που βρέθηκαν: %1$d</string>
+    <string name="player_streams_resume_on">Έναρξη: από το τρέχον σημείο</string>
+    <string name="player_streams_resume_off">Έναρξη: από την αρχή</string>
+    <string name="player_streams_remember_on">Απομνημόνευση επιλογής: ενεργή</string>
+    <string name="player_streams_remember_off">Απομνημόνευση επιλογής: ανενεργή</string>
+    <string name="player_streams_sort_quality">Σειρά: πρώτα η καλύτερη ποιότητα</string>
+    <string name="player_streams_sort_library">Σειρά: όπως στη βιβλιοθήκη</string>
+    <string name="player_streams_switching">Μετάβαση σε %1$s</string>
+    <string name="player_streams_failed">Αυτή η ροή δεν μπόρεσε να αναπαραχθεί. Δοκιμάστε άλλη.</string>
+    <string name="player_streams_failed_badge">Απέτυχε</string>
+    <string name="player_streams_minutes">%1$d λεπ.</string>
+    <string name="player_streams_search_again">Νέα αναζήτηση</string>
 </resources>

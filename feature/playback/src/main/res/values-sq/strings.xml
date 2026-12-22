@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Rregullimi i ngjyrave: aktiv</string>
     <string name="player_dolby_vision_on">Dolby Vision: aktiv</string>
     <string name="player_dolby_vision_off">Dolby Vision: joaktiv</string>
+    <string name="player_streams_title">Transmetimet</string>
+    <string name="player_streams_next_value">Transmetimi tjetër: %1$s</string>
+    <string name="player_streams_choose">Të gjitha transmetimet dhe opsionet</string>
+    <string name="player_streams_current">Po luhet</string>
+    <string name="player_streams_current_value">Po luhet: %1$s</string>
+    <string name="player_streams_loading">Po kërkohen transmetime të tjera…</string>
+    <string name="player_streams_none">Nuk u gjetën transmetime të tjera për këtë titull</string>
+    <string name="player_streams_count">Transmetime të gjetura: %1$d</string>
+    <string name="player_streams_resume_on">Fillimi: nga vendi aktual</string>
+    <string name="player_streams_resume_off">Fillimi: nga fillimi</string>
+    <string name="player_streams_remember_on">Mbaj mend zgjedhjen: aktiv</string>
+    <string name="player_streams_remember_off">Mbaj mend zgjedhjen: joaktiv</string>
+    <string name="player_streams_sort_quality">Renditja: cilësia më e mirë së pari</string>
+    <string name="player_streams_sort_library">Renditja: si në bibliotekë</string>
+    <string name="player_streams_switching">Po kalohet te %1$s</string>
+    <string name="player_streams_failed">Ai transmetim nuk u luajt dot. Provo një tjetër.</string>
+    <string name="player_streams_failed_badge">Dështoi</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Kërko përsëri</string>
 </resources>

@@ -1,5 +1,6 @@
 package com.streamvault.feature.playback.player
 
+import kotlinx.coroutines.flow.first
 import com.streamvault.domain.model.ContentType
 import com.streamvault.domain.model.Episode
 import com.streamvault.domain.model.Movie
@@ -92,6 +93,12 @@ class PlayerContentResolver @Inject constructor(
         currentSeries = source.series,
         currentEpisode = source.episode
     ).let { resolution -> resolution.copy(streamInfo = resolution.streamInfo?.copy(title = logicalTitle)) }
+
+    internal suspend fun searchMovies(providerId: Long, query: String): List<Movie> =
+        movieRepository.searchMovies(providerId, query).first()
+
+    internal suspend fun searchSeries(providerId: Long, query: String): List<Series> =
+        seriesRepository.searchSeries(providerId, query).first()
 
     internal suspend fun getEpisodeById(episodeId: Long): Episode? =
         seriesRepository.getEpisodeById(episodeId)

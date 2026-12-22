@@ -35,6 +35,9 @@ interface PlayerPreferences : SettingsPreferences {
 
     suspend fun setPlayerIgnoreDolbyVision(enabled: Boolean) = Unit
 
+    /** Pins which copy of a grouped movie or series plays from the library. */
+    suspend fun setPreferredVodVariant(providerId: Long, logicalGroupId: String, rawItemId: Long) = Unit
+
     val liveVariantObservations: Flow<Map<Long, LiveChannelObservedQuality>>
 
     val vodVariantObservations: Flow<Map<Long, VodVariantObservation>>

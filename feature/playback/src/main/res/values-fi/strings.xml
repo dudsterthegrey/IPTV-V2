@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Värikorjaus: päällä</string>
     <string name="player_dolby_vision_on">Dolby Vision: päällä</string>
     <string name="player_dolby_vision_off">Dolby Vision: pois</string>
+    <string name="player_streams_title">Striimit</string>
+    <string name="player_streams_next_value">Seuraava striimi: %1$s</string>
+    <string name="player_streams_choose">Kaikki striimit ja asetukset</string>
+    <string name="player_streams_current">Toistetaan nyt</string>
+    <string name="player_streams_current_value">Toistetaan nyt: %1$s</string>
+    <string name="player_streams_loading">Etsitään muita striimejä…</string>
+    <string name="player_streams_none">Tälle nimikkeelle ei löytynyt muita striimejä</string>
+    <string name="player_streams_count">Löydetyt striimit: %1$d</string>
+    <string name="player_streams_resume_on">Aloitus: nykyisestä kohdasta</string>
+    <string name="player_streams_resume_off">Aloitus: alusta</string>
+    <string name="player_streams_remember_on">Muista valinta: päällä</string>
+    <string name="player_streams_remember_off">Muista valinta: pois</string>
+    <string name="player_streams_sort_quality">Järjestys: paras laatu ensin</string>
+    <string name="player_streams_sort_library">Järjestys: kuten kirjastossa</string>
+    <string name="player_streams_switching">Vaihdetaan: %1$s</string>
+    <string name="player_streams_failed">Striimiä ei voitu toistaa. Kokeile toista.</string>
+    <string name="player_streams_failed_badge">Epäonnistui</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Hae uudelleen</string>
 </resources>

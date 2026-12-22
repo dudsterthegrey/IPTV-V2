@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Correzione colore: attivata</string>
     <string name="player_dolby_vision_on">Dolby Vision: attivo</string>
     <string name="player_dolby_vision_off">Dolby Vision: disattivato</string>
+    <string name="player_streams_title">Flussi</string>
+    <string name="player_streams_next_value">Flusso successivo: %1$s</string>
+    <string name="player_streams_choose">Tutti i flussi e le opzioni</string>
+    <string name="player_streams_current">In riproduzione</string>
+    <string name="player_streams_current_value">In riproduzione: %1$s</string>
+    <string name="player_streams_loading">Ricerca di altri flussi…</string>
+    <string name="player_streams_none">Nessun altro flusso trovato per questo titolo</string>
+    <string name="player_streams_count">Flussi trovati: %1$d</string>
+    <string name="player_streams_resume_on">Inizio: dal punto attuale</string>
+    <string name="player_streams_resume_off">Inizio: dall’inizio</string>
+    <string name="player_streams_remember_on">Ricorda la scelta: attivo</string>
+    <string name="player_streams_remember_off">Ricorda la scelta: disattivato</string>
+    <string name="player_streams_sort_quality">Ordine: prima la qualità migliore</string>
+    <string name="player_streams_sort_library">Ordine: come nella libreria</string>
+    <string name="player_streams_switching">Passaggio a %1$s</string>
+    <string name="player_streams_failed">Impossibile riprodurre quel flusso. Provane un altro.</string>
+    <string name="player_streams_failed_badge">Non riuscito</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Cerca di nuovo</string>
 </resources>

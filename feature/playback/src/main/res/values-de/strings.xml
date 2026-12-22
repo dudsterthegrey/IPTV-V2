@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Farbkorrektur: an</string>
     <string name="player_dolby_vision_on">Dolby Vision: an</string>
     <string name="player_dolby_vision_off">Dolby Vision: aus</string>
+    <string name="player_streams_title">Streams</string>
+    <string name="player_streams_next_value">Nächster Stream: %1$s</string>
+    <string name="player_streams_choose">Alle Streams und Optionen</string>
+    <string name="player_streams_current">Läuft gerade</string>
+    <string name="player_streams_current_value">Läuft gerade: %1$s</string>
+    <string name="player_streams_loading">Suche nach weiteren Streams…</string>
+    <string name="player_streams_none">Keine weiteren Streams für diesen Titel gefunden</string>
+    <string name="player_streams_count">Gefundene Streams: %1$d</string>
+    <string name="player_streams_resume_on">Start: an der aktuellen Stelle</string>
+    <string name="player_streams_resume_off">Start: von Anfang an</string>
+    <string name="player_streams_remember_on">Auswahl merken: an</string>
+    <string name="player_streams_remember_off">Auswahl merken: aus</string>
+    <string name="player_streams_sort_quality">Reihenfolge: beste Qualität zuerst</string>
+    <string name="player_streams_sort_library">Reihenfolge: wie in der Mediathek</string>
+    <string name="player_streams_switching">Wechsel zu %1$s</string>
+    <string name="player_streams_failed">Dieser Stream konnte nicht abgespielt werden. Versuche einen anderen.</string>
+    <string name="player_streams_failed_badge">Fehlgeschlagen</string>
+    <string name="player_streams_minutes">%1$d Min.</string>
+    <string name="player_streams_search_again">Erneut suchen</string>
 </resources>

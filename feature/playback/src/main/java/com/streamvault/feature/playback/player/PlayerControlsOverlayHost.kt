@@ -69,6 +69,8 @@ internal fun PlayerControlsOverlayHost(
     onOpenVideoTracks: () -> Unit,
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit = {},
+    onOpenStreams: () -> Unit = {},
+    onOpenStreamSelection: () -> Unit = {},
     onOpenStopPlaybackTimer: () -> Unit,
     onOpenIdleStandbyTimer: () -> Unit,
     onOpenAudioVideoSync: () -> Unit,
@@ -177,6 +179,8 @@ internal fun PlayerControlsOverlayHost(
             onPlayNextEpisode = {
                 nextEpisode?.let(viewModel::playEpisodeFromNavigation)
             },
+            showStreamsAction = viewModel.supportsStreamChoice(),
+            onOpenStreams = onOpenStreams,
             onMarkIntroEnd = {
                 if (viewModel.markIntroEnd()) {
                     android.widget.Toast.makeText(context, introEndSavedMessage, android.widget.Toast.LENGTH_SHORT).show()
@@ -216,6 +220,8 @@ internal fun PlayerControlsOverlayHost(
                 onOpenPlaybackSpeed = onOpenPlaybackSpeed,
                 onOpenBrightness = onOpenBrightness,
                 brightnessPercent = brightnessPercent,
+                showStreamsAction = viewModel.supportsStreamChoice(),
+                onOpenStreams = onOpenStreamSelection,
                 colorFixEnabled = colorFixEnabled,
                 onToggleColorFix = viewModel::toggleColorFix,
                 dolbyVisionDisabled = dolbyVisionDisabled,

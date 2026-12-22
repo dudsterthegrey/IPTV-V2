@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Oprava barev: zap.</string>
     <string name="player_dolby_vision_on">Dolby Vision: zap.</string>
     <string name="player_dolby_vision_off">Dolby Vision: vyp.</string>
+    <string name="player_streams_title">Streamy</string>
+    <string name="player_streams_next_value">Další stream: %1$s</string>
+    <string name="player_streams_choose">Všechny streamy a možnosti</string>
+    <string name="player_streams_current">Právě hraje</string>
+    <string name="player_streams_current_value">Právě hraje: %1$s</string>
+    <string name="player_streams_loading">Hledání dalších streamů…</string>
+    <string name="player_streams_none">Pro tento titul nebyly nalezeny další streamy</string>
+    <string name="player_streams_count">Nalezené streamy: %1$d</string>
+    <string name="player_streams_resume_on">Začátek: od aktuálního místa</string>
+    <string name="player_streams_resume_off">Začátek: od začátku</string>
+    <string name="player_streams_remember_on">Zapamatovat volbu: zap.</string>
+    <string name="player_streams_remember_off">Zapamatovat volbu: vyp.</string>
+    <string name="player_streams_sort_quality">Pořadí: nejlepší kvalita první</string>
+    <string name="player_streams_sort_library">Pořadí: jako v knihovně</string>
+    <string name="player_streams_switching">Přepínání na %1$s</string>
+    <string name="player_streams_failed">Tento stream nelze přehrát. Zkuste jiný.</string>
+    <string name="player_streams_failed_badge">Selhalo</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Hledat znovu</string>
 </resources>

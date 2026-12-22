@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Виправлення кольорів: увімк.</string>
     <string name="player_dolby_vision_on">Dolby Vision: увімк.</string>
     <string name="player_dolby_vision_off">Dolby Vision: вимк.</string>
+    <string name="player_streams_title">Потоки</string>
+    <string name="player_streams_next_value">Наступний потік: %1$s</string>
+    <string name="player_streams_choose">Усі потоки та параметри</string>
+    <string name="player_streams_current">Зараз грає</string>
+    <string name="player_streams_current_value">Зараз грає: %1$s</string>
+    <string name="player_streams_loading">Пошук інших потоків…</string>
+    <string name="player_streams_none">Інших потоків для цієї назви не знайдено</string>
+    <string name="player_streams_count">Знайдено потоків: %1$d</string>
+    <string name="player_streams_resume_on">Початок: з поточного місця</string>
+    <string name="player_streams_resume_off">Початок: з початку</string>
+    <string name="player_streams_remember_on">Запам’ятати вибір: увімк.</string>
+    <string name="player_streams_remember_off">Запам’ятати вибір: вимк.</string>
+    <string name="player_streams_sort_quality">Порядок: спочатку найкраща якість</string>
+    <string name="player_streams_sort_library">Порядок: як у бібліотеці</string>
+    <string name="player_streams_switching">Перемикання на %1$s</string>
+    <string name="player_streams_failed">Не вдалося відтворити цей потік. Спробуйте інший.</string>
+    <string name="player_streams_failed_badge">Помилка</string>
+    <string name="player_streams_minutes">%1$d хв</string>
+    <string name="player_streams_search_again">Шукати знову</string>
 </resources>

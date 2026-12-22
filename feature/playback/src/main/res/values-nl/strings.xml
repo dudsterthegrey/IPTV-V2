@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Kleurcorrectie: aan</string>
     <string name="player_dolby_vision_on">Dolby Vision: aan</string>
     <string name="player_dolby_vision_off">Dolby Vision: uit</string>
+    <string name="player_streams_title">Streams</string>
+    <string name="player_streams_next_value">Volgende stream: %1$s</string>
+    <string name="player_streams_choose">Alle streams en opties</string>
+    <string name="player_streams_current">Speelt nu</string>
+    <string name="player_streams_current_value">Speelt nu: %1$s</string>
+    <string name="player_streams_loading">Zoeken naar andere streams…</string>
+    <string name="player_streams_none">Geen andere streams gevonden voor deze titel</string>
+    <string name="player_streams_count">Gevonden streams: %1$d</string>
+    <string name="player_streams_resume_on">Start: waar ik nu ben</string>
+    <string name="player_streams_resume_off">Start: vanaf het begin</string>
+    <string name="player_streams_remember_on">Keuze onthouden: aan</string>
+    <string name="player_streams_remember_off">Keuze onthouden: uit</string>
+    <string name="player_streams_sort_quality">Volgorde: beste kwaliteit eerst</string>
+    <string name="player_streams_sort_library">Volgorde: zoals in de bibliotheek</string>
+    <string name="player_streams_switching">Overschakelen naar %1$s</string>
+    <string name="player_streams_failed">Die stream kon niet worden afgespeeld. Probeer een andere.</string>
+    <string name="player_streams_failed_badge">Mislukt</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Opnieuw zoeken</string>
 </resources>

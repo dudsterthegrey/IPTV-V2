@@ -31,4 +31,23 @@
     <string name="player_color_fix_on">Color fix: on</string>
     <string name="player_dolby_vision_on">Dolby Vision: on</string>
     <string name="player_dolby_vision_off">Dolby Vision: off</string>
+    <string name="player_streams_title">Streams</string>
+    <string name="player_streams_next_value">Next stream: %1$s</string>
+    <string name="player_streams_choose">All streams and options</string>
+    <string name="player_streams_current">Now playing</string>
+    <string name="player_streams_current_value">Now playing: %1$s</string>
+    <string name="player_streams_loading">Looking for other streams…</string>
+    <string name="player_streams_none">No other streams found for this title</string>
+    <string name="player_streams_count">Streams found: %1$d</string>
+    <string name="player_streams_resume_on">Start: where I am now</string>
+    <string name="player_streams_resume_off">Start: from the beginning</string>
+    <string name="player_streams_remember_on">Remember choice: on</string>
+    <string name="player_streams_remember_off">Remember choice: off</string>
+    <string name="player_streams_sort_quality">Order: best quality first</string>
+    <string name="player_streams_sort_library">Order: as in library</string>
+    <string name="player_streams_switching">Switching to %1$s</string>
+    <string name="player_streams_failed">That stream could not be played. Try another one.</string>
+    <string name="player_streams_failed_badge">Failed</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Search again</string>
 </resources>

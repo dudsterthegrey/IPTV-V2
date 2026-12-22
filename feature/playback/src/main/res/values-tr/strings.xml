@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Renk düzeltme: açık</string>
     <string name="player_dolby_vision_on">Dolby Vision: açık</string>
     <string name="player_dolby_vision_off">Dolby Vision: kapalı</string>
+    <string name="player_streams_title">Yayınlar</string>
+    <string name="player_streams_next_value">Sonraki yayın: %1$s</string>
+    <string name="player_streams_choose">Tüm yayınlar ve seçenekler</string>
+    <string name="player_streams_current">Şimdi oynatılıyor</string>
+    <string name="player_streams_current_value">Şimdi oynatılıyor: %1$s</string>
+    <string name="player_streams_loading">Başka yayınlar aranıyor…</string>
+    <string name="player_streams_none">Bu başlık için başka yayın bulunamadı</string>
+    <string name="player_streams_count">Bulunan yayınlar: %1$d</string>
+    <string name="player_streams_resume_on">Başlangıç: şu anki yerden</string>
+    <string name="player_streams_resume_off">Başlangıç: baştan</string>
+    <string name="player_streams_remember_on">Seçimi hatırla: açık</string>
+    <string name="player_streams_remember_off">Seçimi hatırla: kapalı</string>
+    <string name="player_streams_sort_quality">Sıra: önce en iyi kalite</string>
+    <string name="player_streams_sort_library">Sıra: kitaplıktaki gibi</string>
+    <string name="player_streams_switching">%1$s yayınına geçiliyor</string>
+    <string name="player_streams_failed">Bu yayın oynatılamadı. Başka birini deneyin.</string>
+    <string name="player_streams_failed_badge">Başarısız</string>
+    <string name="player_streams_minutes">%1$d dk</string>
+    <string name="player_streams_search_again">Yeniden ara</string>
 </resources>

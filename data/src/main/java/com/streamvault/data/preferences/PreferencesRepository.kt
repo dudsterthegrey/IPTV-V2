@@ -2479,7 +2479,7 @@ class PreferencesRepository @Inject constructor(
         decodeVodVariantSelections(preferences[PreferencesKeys.VOD_VARIANT_SELECTIONS])
     }
 
-    suspend fun setPreferredVodVariant(providerId: Long, logicalGroupId: String, rawItemId: Long) {
+    override suspend fun setPreferredVodVariant(providerId: Long, logicalGroupId: String, rawItemId: Long) {
         if (providerId <= 0L || logicalGroupId.isBlank() || rawItemId <= 0L) return
         context.dataStore.edit { preferences ->
             val updated = decodeVodVariantSelections(preferences[PreferencesKeys.VOD_VARIANT_SELECTIONS]).toMutableMap()

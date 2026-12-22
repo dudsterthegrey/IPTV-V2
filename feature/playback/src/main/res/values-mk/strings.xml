@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Поправка на бои: вклучено</string>
     <string name="player_dolby_vision_on">Dolby Vision: вклучено</string>
     <string name="player_dolby_vision_off">Dolby Vision: исклучено</string>
+    <string name="player_streams_title">Стримови</string>
+    <string name="player_streams_next_value">Следен стрим: %1$s</string>
+    <string name="player_streams_choose">Сите стримови и опции</string>
+    <string name="player_streams_current">Сега се репродуцира</string>
+    <string name="player_streams_current_value">Сега се репродуцира: %1$s</string>
+    <string name="player_streams_loading">Барање други стримови…</string>
+    <string name="player_streams_none">Не се пронајдени други стримови за овој наслов</string>
+    <string name="player_streams_count">Пронајдени стримови: %1$d</string>
+    <string name="player_streams_resume_on">Почеток: од тековното место</string>
+    <string name="player_streams_resume_off">Почеток: од почеток</string>
+    <string name="player_streams_remember_on">Запомни избор: вклучено</string>
+    <string name="player_streams_remember_off">Запомни избор: исклучено</string>
+    <string name="player_streams_sort_quality">Редослед: најдобар квалитет прво</string>
+    <string name="player_streams_sort_library">Редослед: како во библиотеката</string>
+    <string name="player_streams_switching">Префрлање на %1$s</string>
+    <string name="player_streams_failed">Тој стрим не може да се репродуцира. Обидете се со друг.</string>
+    <string name="player_streams_failed_badge">Неуспешно</string>
+    <string name="player_streams_minutes">%1$d мин</string>
+    <string name="player_streams_search_again">Барај повторно</string>
 </resources>

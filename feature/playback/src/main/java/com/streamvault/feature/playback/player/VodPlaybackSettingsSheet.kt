@@ -2,6 +2,7 @@ package com.streamvault.feature.playback.player
 
 import androidx.compose.material.icons.filled.HdrOn
 import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.BrightnessMedium
 import androidx.compose.foundation.background
@@ -67,6 +68,8 @@ internal fun VodPlaybackSettingsSheet(
     colorFixEnabled: Boolean = false,
     onToggleColorFix: () -> Unit = {},
     onOpenDiagnostics: () -> Unit = {},
+    showStreamsAction: Boolean = false,
+    onOpenStreams: () -> Unit = {},
     dolbyVisionDisabled: Boolean = false,
     onToggleDolbyVision: () -> Unit = {},
     onOpenStopPlaybackTimer: () -> Unit,
@@ -100,6 +103,9 @@ internal fun VodPlaybackSettingsSheet(
     val actions = buildList {
         // First, so it is one press away when the panel opens.
         add(VodSettingsAction("stop_timer", sleepTimerLabel, onClick = onOpenStopPlaybackTimer))
+        if (showStreamsAction) {
+            add(VodSettingsAction("streams", stringResource(R.string.player_streams_title), onClick = onOpenStreams))
+        }
         add(VodSettingsAction("brightness", stringResource(R.string.player_brightness_value, brightnessPercent), onClick = onOpenBrightness))
         add(
             VodSettingsAction(
@@ -255,6 +261,7 @@ private fun vodSettingsIcon(id: String, isMuted: Boolean): ImageVector = when (i
     "brightness" -> Icons.Default.BrightnessMedium
     "color_fix" -> Icons.Default.Palette
     "diagnostics" -> Icons.Default.Info
+    "streams" -> Icons.Default.SwapHoriz
     "dolby_vision" -> Icons.Default.HdrOn
     "stop_timer" -> Icons.Default.Timer
     "idle_timer" -> Icons.Default.Bedtime

@@ -60,6 +60,9 @@ internal fun PlayerControlsModalHost(
     currentChannel: Channel?,
     showSpeedSelection: Boolean,
     showBrightnessSelection: Boolean = false,
+    showStreamQuick: Boolean = false,
+    showStreamSelection: Boolean = false,
+    onOpenStreamSelection: () -> Unit = {},
     showStopPlaybackTimerDialog: Boolean,
     showIdleStandbyTimerDialog: Boolean,
     canSaveChannel: Boolean,
@@ -263,6 +266,33 @@ internal fun PlayerControlsModalHost(
             onDismiss = onDismissModal,
             onSelectVariant = viewModel::selectLiveVariant
         )
+    }
+    if (!isInPictureInPictureMode && (showStreamQuick || showStreamSelection)) {
+        val streamState by viewModel.streamPickerState.collectAsStateWithLifecycle()
+        if (showStreamQuick) {
+            PlayerStreamQuickDialog(
+                state = streamState,
+                onPlayNext = {
+                    onDismissModal()
+                    viewModel.playNextStream()
+                },
+                onOpenAll = onOpenStreamSelection,
+                onDismiss = onDismissModal
+            )
+        } else {
+            PlayerStreamSelectionDialog(
+                state = streamState,
+                onSelect = { key ->
+                    onDismissModal()
+                    viewModel.selectStreamOption(key)
+                },
+                onToggleResume = viewModel::toggleStreamResume,
+                onToggleRemember = viewModel::toggleStreamRemember,
+                onToggleSort = viewModel::toggleStreamSort,
+                onSearchAgain = { viewModel.loadStreamOptions(force = true) },
+                onDismiss = onDismissModal
+            )
+        }
     }
     if (!isInPictureInPictureMode && showBrightnessSelection) {
         val brightness by viewModel.playerBrightnessPercent()

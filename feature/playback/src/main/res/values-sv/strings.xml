@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Färgkorrigering: på</string>
     <string name="player_dolby_vision_on">Dolby Vision: på</string>
     <string name="player_dolby_vision_off">Dolby Vision: av</string>
+    <string name="player_streams_title">Strömmar</string>
+    <string name="player_streams_next_value">Nästa ström: %1$s</string>
+    <string name="player_streams_choose">Alla strömmar och alternativ</string>
+    <string name="player_streams_current">Spelas nu</string>
+    <string name="player_streams_current_value">Spelas nu: %1$s</string>
+    <string name="player_streams_loading">Letar efter andra strömmar…</string>
+    <string name="player_streams_none">Inga andra strömmar hittades för den här titeln</string>
+    <string name="player_streams_count">Hittade strömmar: %1$d</string>
+    <string name="player_streams_resume_on">Start: där jag är nu</string>
+    <string name="player_streams_resume_off">Start: från början</string>
+    <string name="player_streams_remember_on">Kom ihåg val: på</string>
+    <string name="player_streams_remember_off">Kom ihåg val: av</string>
+    <string name="player_streams_sort_quality">Ordning: bästa kvalitet först</string>
+    <string name="player_streams_sort_library">Ordning: som i biblioteket</string>
+    <string name="player_streams_switching">Byter till %1$s</string>
+    <string name="player_streams_failed">Den strömmen kunde inte spelas. Prova en annan.</string>
+    <string name="player_streams_failed_badge">Misslyckades</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Sök igen</string>
 </resources>

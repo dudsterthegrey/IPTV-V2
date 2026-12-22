@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Ispravak boja: uključeno</string>
     <string name="player_dolby_vision_on">Dolby Vision: uključeno</string>
     <string name="player_dolby_vision_off">Dolby Vision: isključeno</string>
+    <string name="player_streams_title">Streamovi</string>
+    <string name="player_streams_next_value">Sljedeći stream: %1$s</string>
+    <string name="player_streams_choose">Svi streamovi i opcije</string>
+    <string name="player_streams_current">Sada se reproducira</string>
+    <string name="player_streams_current_value">Sada se reproducira: %1$s</string>
+    <string name="player_streams_loading">Traženje drugih streamova…</string>
+    <string name="player_streams_none">Za ovaj naslov nisu pronađeni drugi streamovi</string>
+    <string name="player_streams_count">Pronađeni streamovi: %1$d</string>
+    <string name="player_streams_resume_on">Početak: od trenutnog mjesta</string>
+    <string name="player_streams_resume_off">Početak: od početka</string>
+    <string name="player_streams_remember_on">Zapamti izbor: uključeno</string>
+    <string name="player_streams_remember_off">Zapamti izbor: isključeno</string>
+    <string name="player_streams_sort_quality">Redoslijed: najbolja kvaliteta prva</string>
+    <string name="player_streams_sort_library">Redoslijed: kao u biblioteci</string>
+    <string name="player_streams_switching">Prebacivanje na %1$s</string>
+    <string name="player_streams_failed">Taj stream nije moguće reproducirati. Pokušajte drugi.</string>
+    <string name="player_streams_failed_badge">Neuspjelo</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Traži ponovno</string>
 </resources>

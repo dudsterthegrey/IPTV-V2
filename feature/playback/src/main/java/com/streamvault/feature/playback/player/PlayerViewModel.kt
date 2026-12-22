@@ -432,6 +432,11 @@ class PlayerViewModel @Inject constructor(
     internal var currentSeriesId: Long? = null
     internal var currentRemoteContentId: String? = null
     internal var currentRemoteSeriesId: String? = null
+    /** Other copies of the playing movie or episode, for the Streams menu. */
+    internal val streamPickerStateFlow = MutableStateFlow(PlayerStreamPickerState())
+    val streamPickerState: StateFlow<PlayerStreamPickerState> = streamPickerStateFlow.asStateFlow()
+    internal var streamCatalog: PlayerStreamCatalog? = null
+    internal var streamCatalogJob: kotlinx.coroutines.Job? = null
     private val currentPlaybackQualityScopeFlow = MutableStateFlow<PlaybackQualityPreferenceScope?>(null)
     private val currentPlaybackQualityProviderIdFlow = MutableStateFlow<Long?>(null)
     internal val temporaryPlaybackQualityPreferenceFlow = MutableStateFlow<ScopedPlaybackQualityPreference?>(null)

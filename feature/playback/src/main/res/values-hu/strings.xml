@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Színjavítás: be</string>
     <string name="player_dolby_vision_on">Dolby Vision: be</string>
     <string name="player_dolby_vision_off">Dolby Vision: ki</string>
+    <string name="player_streams_title">Streamek</string>
+    <string name="player_streams_next_value">Következő stream: %1$s</string>
+    <string name="player_streams_choose">Összes stream és beállítás</string>
+    <string name="player_streams_current">Most játszott</string>
+    <string name="player_streams_current_value">Most játszott: %1$s</string>
+    <string name="player_streams_loading">Más streamek keresése…</string>
+    <string name="player_streams_none">Ehhez a címhez nem található más stream</string>
+    <string name="player_streams_count">Talált streamek: %1$d</string>
+    <string name="player_streams_resume_on">Kezdés: a jelenlegi helyről</string>
+    <string name="player_streams_resume_off">Kezdés: az elejéről</string>
+    <string name="player_streams_remember_on">Választás megjegyzése: be</string>
+    <string name="player_streams_remember_off">Választás megjegyzése: ki</string>
+    <string name="player_streams_sort_quality">Sorrend: legjobb minőség elöl</string>
+    <string name="player_streams_sort_library">Sorrend: ahogy a könyvtárban</string>
+    <string name="player_streams_switching">Váltás erre: %1$s</string>
+    <string name="player_streams_failed">Ezt a streamet nem sikerült lejátszani. Próbálj másikat.</string>
+    <string name="player_streams_failed_badge">Sikertelen</string>
+    <string name="player_streams_minutes">%1$d perc</string>
+    <string name="player_streams_search_again">Keresés újra</string>
 </resources>

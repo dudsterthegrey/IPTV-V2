@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Korekta kolorów: wł.</string>
     <string name="player_dolby_vision_on">Dolby Vision: wł.</string>
     <string name="player_dolby_vision_off">Dolby Vision: wył.</string>
+    <string name="player_streams_title">Strumienie</string>
+    <string name="player_streams_next_value">Następny strumień: %1$s</string>
+    <string name="player_streams_choose">Wszystkie strumienie i opcje</string>
+    <string name="player_streams_current">Teraz odtwarzane</string>
+    <string name="player_streams_current_value">Teraz odtwarzane: %1$s</string>
+    <string name="player_streams_loading">Szukanie innych strumieni…</string>
+    <string name="player_streams_none">Nie znaleziono innych strumieni dla tego tytułu</string>
+    <string name="player_streams_count">Znalezione strumienie: %1$d</string>
+    <string name="player_streams_resume_on">Start: od bieżącego miejsca</string>
+    <string name="player_streams_resume_off">Start: od początku</string>
+    <string name="player_streams_remember_on">Zapamiętaj wybór: wł.</string>
+    <string name="player_streams_remember_off">Zapamiętaj wybór: wył.</string>
+    <string name="player_streams_sort_quality">Kolejność: najlepsza jakość najpierw</string>
+    <string name="player_streams_sort_library">Kolejność: jak w bibliotece</string>
+    <string name="player_streams_switching">Przełączanie na %1$s</string>
+    <string name="player_streams_failed">Nie udało się odtworzyć tego strumienia. Spróbuj innego.</string>
+    <string name="player_streams_failed_badge">Niepowodzenie</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Szukaj ponownie</string>
 </resources>

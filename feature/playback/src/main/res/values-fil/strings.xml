@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Ayos ng kulay: on</string>
     <string name="player_dolby_vision_on">Dolby Vision: on</string>
     <string name="player_dolby_vision_off">Dolby Vision: off</string>
+    <string name="player_streams_title">Mga stream</string>
+    <string name="player_streams_next_value">Susunod na stream: %1$s</string>
+    <string name="player_streams_choose">Lahat ng stream at opsyon</string>
+    <string name="player_streams_current">Nagpe-play ngayon</string>
+    <string name="player_streams_current_value">Nagpe-play ngayon: %1$s</string>
+    <string name="player_streams_loading">Naghahanap ng ibang stream…</string>
+    <string name="player_streams_none">Walang ibang stream na nakita para sa pamagat na ito</string>
+    <string name="player_streams_count">Mga nakitang stream: %1$d</string>
+    <string name="player_streams_resume_on">Simula: kung nasaan ako ngayon</string>
+    <string name="player_streams_resume_off">Simula: mula sa umpisa</string>
+    <string name="player_streams_remember_on">Tandaan ang pinili: on</string>
+    <string name="player_streams_remember_off">Tandaan ang pinili: off</string>
+    <string name="player_streams_sort_quality">Ayos: pinakamahusay na kalidad muna</string>
+    <string name="player_streams_sort_library">Ayos: gaya sa library</string>
+    <string name="player_streams_switching">Lumilipat sa %1$s</string>
+    <string name="player_streams_failed">Hindi ma-play ang stream na iyon. Sumubok ng iba.</string>
+    <string name="player_streams_failed_badge">Nabigo</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Maghanap ulit</string>
 </resources>

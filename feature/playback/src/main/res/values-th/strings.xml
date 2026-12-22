@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">แก้สี: เปิด</string>
     <string name="player_dolby_vision_on">Dolby Vision: เปิด</string>
     <string name="player_dolby_vision_off">Dolby Vision: ปิด</string>
+    <string name="player_streams_title">สตรีม</string>
+    <string name="player_streams_next_value">สตรีมถัดไป: %1$s</string>
+    <string name="player_streams_choose">สตรีมทั้งหมดและตัวเลือก</string>
+    <string name="player_streams_current">กำลังเล่น</string>
+    <string name="player_streams_current_value">กำลังเล่น: %1$s</string>
+    <string name="player_streams_loading">กำลังค้นหาสตรีมอื่น…</string>
+    <string name="player_streams_none">ไม่พบสตรีมอื่นสำหรับรายการนี้</string>
+    <string name="player_streams_count">สตรีมที่พบ: %1$d</string>
+    <string name="player_streams_resume_on">เริ่ม: จากตำแหน่งปัจจุบัน</string>
+    <string name="player_streams_resume_off">เริ่ม: จากต้น</string>
+    <string name="player_streams_remember_on">จำตัวเลือก: เปิด</string>
+    <string name="player_streams_remember_off">จำตัวเลือก: ปิด</string>
+    <string name="player_streams_sort_quality">ลำดับ: คุณภาพดีที่สุดก่อน</string>
+    <string name="player_streams_sort_library">ลำดับ: ตามคลัง</string>
+    <string name="player_streams_switching">กำลังเปลี่ยนเป็น %1$s</string>
+    <string name="player_streams_failed">ไม่สามารถเล่นสตรีมนั้นได้ ลองสตรีมอื่น</string>
+    <string name="player_streams_failed_badge">ล้มเหลว</string>
+    <string name="player_streams_minutes">%1$d นาที</string>
+    <string name="player_streams_search_again">ค้นหาอีกครั้ง</string>
 </resources>

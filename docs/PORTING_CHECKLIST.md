@@ -330,6 +330,15 @@ Built and unit-tested, but not yet tried with real shows. Use the TV emulator (`
 - When a movie plays to the end, the player offers to delete what it left on the device: the
   downloaded OpenSubtitles file and any completed offline download (`PlayerFinishedCleanup`).
   Focus starts on Keep. Subtitle files otherwise stay in `filesDir/subtitles/opensubtitles`.
+- Movie settings have Diagnostics (video codec, profile, bit depth, colour) and a Dolby Vision
+  switch. With Dolby Vision off, the player hides Dolby Vision decoders, so profile 8 and 9 files
+  play their HDR10/SDR base layer on the HEVC/AVC decoder (Fire TV Stick 4K Max showed blue faces).
+- Streams (`PlayerStreamOptions`): the swap button after the intro flag, and Settings > Streams,
+  list other copies of the playing movie or episode on the same provider: the library's duplicate
+  group plus title search (same title key, year within one). The quick popup plays the next copy;
+  the full menu shows quality, codec, format and length, with start position, remember choice and
+  order options. Episode copies use the episode-recovery source state, so progress stays with the
+  episode the viewer opened.
 - [ ] Optional: point the in-app updater (`APP_UPDATES_ENABLED`) at your own release feed
 
 ## Rules for every port

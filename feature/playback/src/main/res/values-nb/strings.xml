@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Fargekorrigering: på</string>
     <string name="player_dolby_vision_on">Dolby Vision: på</string>
     <string name="player_dolby_vision_off">Dolby Vision: av</string>
+    <string name="player_streams_title">Strømmer</string>
+    <string name="player_streams_next_value">Neste strøm: %1$s</string>
+    <string name="player_streams_choose">Alle strømmer og valg</string>
+    <string name="player_streams_current">Spilles nå</string>
+    <string name="player_streams_current_value">Spilles nå: %1$s</string>
+    <string name="player_streams_loading">Ser etter andre strømmer…</string>
+    <string name="player_streams_none">Fant ingen andre strømmer for denne tittelen</string>
+    <string name="player_streams_count">Strømmer funnet: %1$d</string>
+    <string name="player_streams_resume_on">Start: der jeg er nå</string>
+    <string name="player_streams_resume_off">Start: fra begynnelsen</string>
+    <string name="player_streams_remember_on">Husk valg: på</string>
+    <string name="player_streams_remember_off">Husk valg: av</string>
+    <string name="player_streams_sort_quality">Rekkefølge: beste kvalitet først</string>
+    <string name="player_streams_sort_library">Rekkefølge: som i biblioteket</string>
+    <string name="player_streams_switching">Bytter til %1$s</string>
+    <string name="player_streams_failed">Den strømmen kunne ikke spilles. Prøv en annen.</string>
+    <string name="player_streams_failed_badge">Mislyktes</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Søk igjen</string>
 </resources>

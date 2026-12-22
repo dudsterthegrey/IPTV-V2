@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">اصلاح رنگ: روشن</string>
     <string name="player_dolby_vision_on">Dolby Vision: روشن</string>
     <string name="player_dolby_vision_off">Dolby Vision: خاموش</string>
+    <string name="player_streams_title">استریم‌ها</string>
+    <string name="player_streams_next_value">استریم بعدی: %1$s</string>
+    <string name="player_streams_choose">همه استریم‌ها و گزینه‌ها</string>
+    <string name="player_streams_current">در حال پخش</string>
+    <string name="player_streams_current_value">در حال پخش: %1$s</string>
+    <string name="player_streams_loading">در حال جست‌وجوی استریم‌های دیگر…</string>
+    <string name="player_streams_none">استریم دیگری برای این عنوان پیدا نشد</string>
+    <string name="player_streams_count">استریم‌های پیداشده: %1$d</string>
+    <string name="player_streams_resume_on">شروع: از جای فعلی</string>
+    <string name="player_streams_resume_off">شروع: از ابتدا</string>
+    <string name="player_streams_remember_on">به خاطر سپردن انتخاب: روشن</string>
+    <string name="player_streams_remember_off">به خاطر سپردن انتخاب: خاموش</string>
+    <string name="player_streams_sort_quality">ترتیب: اول بهترین کیفیت</string>
+    <string name="player_streams_sort_library">ترتیب: مانند کتابخانه</string>
+    <string name="player_streams_switching">در حال رفتن به %1$s</string>
+    <string name="player_streams_failed">این استریم پخش نشد. استریم دیگری را امتحان کنید.</string>
+    <string name="player_streams_failed_badge">ناموفق</string>
+    <string name="player_streams_minutes">%1$d دقیقه</string>
+    <string name="player_streams_search_again">جست‌وجوی دوباره</string>
 </resources>

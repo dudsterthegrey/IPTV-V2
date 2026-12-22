@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Corecție culori: activată</string>
     <string name="player_dolby_vision_on">Dolby Vision: activat</string>
     <string name="player_dolby_vision_off">Dolby Vision: dezactivat</string>
+    <string name="player_streams_title">Fluxuri</string>
+    <string name="player_streams_next_value">Fluxul următor: %1$s</string>
+    <string name="player_streams_choose">Toate fluxurile și opțiunile</string>
+    <string name="player_streams_current">Se redă acum</string>
+    <string name="player_streams_current_value">Se redă acum: %1$s</string>
+    <string name="player_streams_loading">Se caută alte fluxuri…</string>
+    <string name="player_streams_none">Nu s-au găsit alte fluxuri pentru acest titlu</string>
+    <string name="player_streams_count">Fluxuri găsite: %1$d</string>
+    <string name="player_streams_resume_on">Pornire: de unde sunt acum</string>
+    <string name="player_streams_resume_off">Pornire: de la început</string>
+    <string name="player_streams_remember_on">Memorează alegerea: activat</string>
+    <string name="player_streams_remember_off">Memorează alegerea: dezactivat</string>
+    <string name="player_streams_sort_quality">Ordine: cea mai bună calitate întâi</string>
+    <string name="player_streams_sort_library">Ordine: ca în bibliotecă</string>
+    <string name="player_streams_switching">Se comută la %1$s</string>
+    <string name="player_streams_failed">Acel flux nu a putut fi redat. Încearcă altul.</string>
+    <string name="player_streams_failed_badge">Eșuat</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Caută din nou</string>
 </resources>

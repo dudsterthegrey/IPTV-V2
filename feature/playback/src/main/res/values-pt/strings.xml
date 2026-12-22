@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Correção de cor: ativada</string>
     <string name="player_dolby_vision_on">Dolby Vision: ativado</string>
     <string name="player_dolby_vision_off">Dolby Vision: desativado</string>
+    <string name="player_streams_title">Fontes</string>
+    <string name="player_streams_next_value">Próxima fonte: %1$s</string>
+    <string name="player_streams_choose">Todas as fontes e opções</string>
+    <string name="player_streams_current">Reproduzindo</string>
+    <string name="player_streams_current_value">Reproduzindo: %1$s</string>
+    <string name="player_streams_loading">Procurando outras fontes…</string>
+    <string name="player_streams_none">Nenhuma outra fonte encontrada para este título</string>
+    <string name="player_streams_count">Fontes encontradas: %1$d</string>
+    <string name="player_streams_resume_on">Início: onde estou agora</string>
+    <string name="player_streams_resume_off">Início: do começo</string>
+    <string name="player_streams_remember_on">Lembrar escolha: ativado</string>
+    <string name="player_streams_remember_off">Lembrar escolha: desativado</string>
+    <string name="player_streams_sort_quality">Ordem: melhor qualidade primeiro</string>
+    <string name="player_streams_sort_library">Ordem: como na biblioteca</string>
+    <string name="player_streams_switching">Mudando para %1$s</string>
+    <string name="player_streams_failed">Não foi possível reproduzir essa fonte. Tente outra.</string>
+    <string name="player_streams_failed_badge">Falhou</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Buscar novamente</string>
 </resources>

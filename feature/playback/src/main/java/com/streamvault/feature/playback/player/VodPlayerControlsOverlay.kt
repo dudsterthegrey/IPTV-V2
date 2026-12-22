@@ -19,6 +19,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Flag
+import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.Audiotrack
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ClosedCaption
@@ -74,6 +75,8 @@ internal fun VodPlayerControlsOverlay(
     onPlayPreviousEpisode: () -> Unit = {},
     onPlayNextEpisode: () -> Unit = {},
     onMarkIntroEnd: () -> Unit = {},
+    showStreamsAction: Boolean = false,
+    onOpenStreams: () -> Unit = {},
     onOpenSubtitleTracks: () -> Unit,
     onOpenAudioTracks: () -> Unit,
     onOpenSettings: () -> Unit,
@@ -241,6 +244,14 @@ internal fun VodPlayerControlsOverlay(
                             icon = Icons.Default.Flag,
                             label = stringResource(R.string.player_mark_intro_end),
                             onClick = onMarkIntroEnd
+                        )
+                    }
+                    // Streams sits right after the intro flag: other copies of this title.
+                    if (showStreamsAction) {
+                        VodActionButton(
+                            icon = Icons.Default.SwapHoriz,
+                            label = stringResource(R.string.player_streams_title),
+                            onClick = onOpenStreams
                         )
                     }
                     VodActionButton(

@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Perbaikan warna: aktif</string>
     <string name="player_dolby_vision_on">Dolby Vision: aktif</string>
     <string name="player_dolby_vision_off">Dolby Vision: nonaktif</string>
+    <string name="player_streams_title">Stream</string>
+    <string name="player_streams_next_value">Stream berikutnya: %1$s</string>
+    <string name="player_streams_choose">Semua stream dan opsi</string>
+    <string name="player_streams_current">Sedang diputar</string>
+    <string name="player_streams_current_value">Sedang diputar: %1$s</string>
+    <string name="player_streams_loading">Mencari stream lain…</string>
+    <string name="player_streams_none">Tidak ada stream lain untuk judul ini</string>
+    <string name="player_streams_count">Stream ditemukan: %1$d</string>
+    <string name="player_streams_resume_on">Mulai: dari posisi sekarang</string>
+    <string name="player_streams_resume_off">Mulai: dari awal</string>
+    <string name="player_streams_remember_on">Ingat pilihan: aktif</string>
+    <string name="player_streams_remember_off">Ingat pilihan: nonaktif</string>
+    <string name="player_streams_sort_quality">Urutan: kualitas terbaik dulu</string>
+    <string name="player_streams_sort_library">Urutan: seperti di pustaka</string>
+    <string name="player_streams_switching">Beralih ke %1$s</string>
+    <string name="player_streams_failed">Stream itu tidak dapat diputar. Coba yang lain.</string>
+    <string name="player_streams_failed_badge">Gagal</string>
+    <string name="player_streams_minutes">%1$d mnt</string>
+    <string name="player_streams_search_again">Cari lagi</string>
 </resources>

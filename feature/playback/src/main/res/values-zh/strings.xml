@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">颜色修正：开</string>
     <string name="player_dolby_vision_on">Dolby Vision：开</string>
     <string name="player_dolby_vision_off">Dolby Vision：关</string>
+    <string name="player_streams_title">片源</string>
+    <string name="player_streams_next_value">下一个片源：%1$s</string>
+    <string name="player_streams_choose">所有片源和选项</string>
+    <string name="player_streams_current">正在播放</string>
+    <string name="player_streams_current_value">正在播放：%1$s</string>
+    <string name="player_streams_loading">正在查找其他片源…</string>
+    <string name="player_streams_none">未找到此标题的其他片源</string>
+    <string name="player_streams_count">找到的片源：%1$d</string>
+    <string name="player_streams_resume_on">起始位置：当前位置</string>
+    <string name="player_streams_resume_off">起始位置：从头开始</string>
+    <string name="player_streams_remember_on">记住选择：开</string>
+    <string name="player_streams_remember_off">记住选择：关</string>
+    <string name="player_streams_sort_quality">排序：画质最佳优先</string>
+    <string name="player_streams_sort_library">排序：按媒体库顺序</string>
+    <string name="player_streams_switching">正在切换到 %1$s</string>
+    <string name="player_streams_failed">无法播放该片源，请尝试其他片源。</string>
+    <string name="player_streams_failed_badge">失败</string>
+    <string name="player_streams_minutes">%1$d 分钟</string>
+    <string name="player_streams_search_again">重新搜索</string>
 </resources>

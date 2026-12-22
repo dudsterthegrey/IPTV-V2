@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">תיקון צבעים: פועל</string>
     <string name="player_dolby_vision_on">Dolby Vision: פועל</string>
     <string name="player_dolby_vision_off">Dolby Vision: כבוי</string>
+    <string name="player_streams_title">סטרימים</string>
+    <string name="player_streams_next_value">הסטרים הבא: %1$s</string>
+    <string name="player_streams_choose">כל הסטרימים והאפשרויות</string>
+    <string name="player_streams_current">מתנגן עכשיו</string>
+    <string name="player_streams_current_value">מתנגן עכשיו: %1$s</string>
+    <string name="player_streams_loading">מחפש סטרימים אחרים…</string>
+    <string name="player_streams_none">לא נמצאו סטרימים אחרים לכותר הזה</string>
+    <string name="player_streams_count">סטרימים שנמצאו: %1$d</string>
+    <string name="player_streams_resume_on">התחלה: מהמקום הנוכחי</string>
+    <string name="player_streams_resume_off">התחלה: מההתחלה</string>
+    <string name="player_streams_remember_on">זכירת הבחירה: פועל</string>
+    <string name="player_streams_remember_off">זכירת הבחירה: כבוי</string>
+    <string name="player_streams_sort_quality">סדר: האיכות הטובה ביותר קודם</string>
+    <string name="player_streams_sort_library">סדר: כמו בספרייה</string>
+    <string name="player_streams_switching">עובר אל %1$s</string>
+    <string name="player_streams_failed">לא ניתן היה לנגן את הסטרים. נסה אחר.</string>
+    <string name="player_streams_failed_badge">נכשל</string>
+    <string name="player_streams_minutes">%1$d דק׳</string>
+    <string name="player_streams_search_again">חיפוש מחדש</string>
 </resources>

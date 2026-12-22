@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Sửa màu: bật</string>
     <string name="player_dolby_vision_on">Dolby Vision: bật</string>
     <string name="player_dolby_vision_off">Dolby Vision: tắt</string>
+    <string name="player_streams_title">Luồng phát</string>
+    <string name="player_streams_next_value">Luồng tiếp theo: %1$s</string>
+    <string name="player_streams_choose">Tất cả luồng và tùy chọn</string>
+    <string name="player_streams_current">Đang phát</string>
+    <string name="player_streams_current_value">Đang phát: %1$s</string>
+    <string name="player_streams_loading">Đang tìm luồng khác…</string>
+    <string name="player_streams_none">Không tìm thấy luồng khác cho tiêu đề này</string>
+    <string name="player_streams_count">Luồng tìm thấy: %1$d</string>
+    <string name="player_streams_resume_on">Bắt đầu: từ vị trí hiện tại</string>
+    <string name="player_streams_resume_off">Bắt đầu: từ đầu</string>
+    <string name="player_streams_remember_on">Nhớ lựa chọn: bật</string>
+    <string name="player_streams_remember_off">Nhớ lựa chọn: tắt</string>
+    <string name="player_streams_sort_quality">Thứ tự: chất lượng tốt nhất trước</string>
+    <string name="player_streams_sort_library">Thứ tự: như trong thư viện</string>
+    <string name="player_streams_switching">Đang chuyển sang %1$s</string>
+    <string name="player_streams_failed">Không thể phát luồng đó. Hãy thử luồng khác.</string>
+    <string name="player_streams_failed_badge">Thất bại</string>
+    <string name="player_streams_minutes">%1$d phút</string>
+    <string name="player_streams_search_again">Tìm lại</string>
 </resources>

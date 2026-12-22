@@ -969,6 +969,14 @@ fun PlayerScreen(
             onOpenVideoTracks = { modalState = modalState.open(PlayerModal.TrackSelection(TrackType.VIDEO)) },
             onOpenPlaybackSpeed = { modalState = modalState.open(PlayerModal.SpeedSelection) },
             onOpenBrightness = { modalState = modalState.open(PlayerModal.BrightnessSelection) },
+            onOpenStreams = {
+                viewModel.loadStreamOptions()
+                modalState = modalState.open(PlayerModal.StreamQuick)
+            },
+            onOpenStreamSelection = {
+                viewModel.loadStreamOptions()
+                modalState = modalState.open(PlayerModal.StreamSelection)
+            },
             onOpenStopPlaybackTimer = { modalState = modalState.open(PlayerModal.StopPlaybackTimer) },
             onOpenIdleStandbyTimer = { modalState = modalState.open(PlayerModal.IdleStandbyTimer) },
             onOpenAudioVideoSync = { modalState = modalState.open(PlayerModal.AudioVideoOffset) },
@@ -1140,6 +1148,12 @@ fun PlayerScreen(
             currentChannel = currentChannel,
             showSpeedSelection = modalState.showSpeedDialog,
             showBrightnessSelection = modalState.showBrightnessSelection,
+            showStreamQuick = modalState.showStreamQuick,
+            showStreamSelection = modalState.showStreamSelection,
+            onOpenStreamSelection = {
+                viewModel.loadStreamOptions()
+                modalState = modalState.open(PlayerModal.StreamSelection)
+            },
             showStopPlaybackTimerDialog = modalState.showStopPlaybackTimerDialog,
             showIdleStandbyTimerDialog = modalState.showIdleStandbyTimerDialog,
             canSaveChannel = currentChannel != null,

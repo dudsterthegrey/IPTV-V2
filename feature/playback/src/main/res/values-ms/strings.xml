@@ -22,4 +22,23 @@
     <string name="player_color_fix_on">Pembetulan warna: hidup</string>
     <string name="player_dolby_vision_on">Dolby Vision: hidup</string>
     <string name="player_dolby_vision_off">Dolby Vision: mati</string>
+    <string name="player_streams_title">Strim</string>
+    <string name="player_streams_next_value">Strim seterusnya: %1$s</string>
+    <string name="player_streams_choose">Semua strim dan pilihan</string>
+    <string name="player_streams_current">Sedang dimainkan</string>
+    <string name="player_streams_current_value">Sedang dimainkan: %1$s</string>
+    <string name="player_streams_loading">Mencari strim lain…</string>
+    <string name="player_streams_none">Tiada strim lain ditemui untuk tajuk ini</string>
+    <string name="player_streams_count">Strim ditemui: %1$d</string>
+    <string name="player_streams_resume_on">Mula: dari kedudukan semasa</string>
+    <string name="player_streams_resume_off">Mula: dari awal</string>
+    <string name="player_streams_remember_on">Ingat pilihan: hidup</string>
+    <string name="player_streams_remember_off">Ingat pilihan: mati</string>
+    <string name="player_streams_sort_quality">Susunan: kualiti terbaik dahulu</string>
+    <string name="player_streams_sort_library">Susunan: seperti dalam pustaka</string>
+    <string name="player_streams_switching">Bertukar ke %1$s</string>
+    <string name="player_streams_failed">Strim itu tidak dapat dimainkan. Cuba yang lain.</string>
+    <string name="player_streams_failed_badge">Gagal</string>
+    <string name="player_streams_minutes">%1$d min</string>
+    <string name="player_streams_search_again">Cari semula</string>
 </resources>
