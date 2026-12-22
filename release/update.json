@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.22",
-  "versionCode": 27,
+  "versionName": "2.1.23",
+  "versionCode": 28,
   "downloadUrl": "https://raw.githubusercontent.com/dudsterthegrey/IPTV-V2/main/release/IPTVPlayer-V2-2.0.0.apk",
-  "sha256": "faa6bdb86fc6dc4dc7362014225eee1824c593e95f8a5211e0a3b7ce7ee52dd5",
-  "releaseNotes": "Diagnostics in movie settings with video colour details (2.1.22)",
+  "sha256": "1edfc55fc2bb2099052a81dad9d769ba80a22fd5c158dff99d2b1c0eee264a68",
+  "releaseNotes": "Dolby Vision switch and Streams menu to choose another copy of a movie or episode (2.1.23)",
   "publishedAt": "2026-12-22",
   "downloaderCode": "7935478"
 }
