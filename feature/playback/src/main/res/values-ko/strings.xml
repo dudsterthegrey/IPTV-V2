@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">일부 파일을 삭제하지 못했습니다</string>
     <string name="player_color_fix_off">색상 보정: 끔</string>
     <string name="player_color_fix_on">색상 보정: 켬</string>
+    <string name="player_dolby_vision_on">Dolby Vision: 켬</string>
+    <string name="player_dolby_vision_off">Dolby Vision: 끔</string>
 </resources>

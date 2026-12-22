@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">تعذر حذف بعض الملفات</string>
     <string name="player_color_fix_off">إصلاح الألوان: متوقف</string>
     <string name="player_color_fix_on">إصلاح الألوان: يعمل</string>
+    <string name="player_dolby_vision_on">Dolby Vision: يعمل</string>
+    <string name="player_dolby_vision_off">Dolby Vision: متوقف</string>
 </resources>

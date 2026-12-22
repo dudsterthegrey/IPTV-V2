@@ -26,6 +26,15 @@ interface PlayerPreferences : SettingsPreferences {
 
     suspend fun setPlayerIgnoreVideoColorInfo(enabled: Boolean) = Unit
 
+    /**
+     * Plays Dolby Vision files through the ordinary HEVC/AVC decoder, using the standard HDR or SDR
+     * picture inside them. For devices whose Dolby Vision decoding shows wrong colours.
+     */
+    val playerIgnoreDolbyVision: Flow<Boolean>
+        get() = kotlinx.coroutines.flow.flowOf(false)
+
+    suspend fun setPlayerIgnoreDolbyVision(enabled: Boolean) = Unit
+
     val liveVariantObservations: Flow<Map<Long, LiveChannelObservedQuality>>
 
     val vodVariantObservations: Flow<Map<Long, VodVariantObservation>>

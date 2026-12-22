@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Nie udało się usunąć niektórych plików</string>
     <string name="player_color_fix_off">Korekta kolorów: wył.</string>
     <string name="player_color_fix_on">Korekta kolorów: wł.</string>
+    <string name="player_dolby_vision_on">Dolby Vision: wł.</string>
+    <string name="player_dolby_vision_off">Dolby Vision: wył.</string>
 </resources>

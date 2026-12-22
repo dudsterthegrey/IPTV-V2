@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Nogle filer kunne ikke slettes</string>
     <string name="player_color_fix_off">Farverettelse: fra</string>
     <string name="player_color_fix_on">Farverettelse: til</string>
+    <string name="player_dolby_vision_on">Dolby Vision: til</string>
+    <string name="player_dolby_vision_off">Dolby Vision: fra</string>
 </resources>

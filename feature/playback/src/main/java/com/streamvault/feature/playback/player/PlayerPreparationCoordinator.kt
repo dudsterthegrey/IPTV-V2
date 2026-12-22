@@ -154,6 +154,17 @@ class PlayerPreparationCoordinator @Inject constructor(
                 false
             }
         )
+        engine.setIgnoreDolbyVision(
+            try {
+                playerPreferencesCoordinator.playerIgnoreDolbyVision.first()
+            } catch (cancelled: kotlinx.coroutines.CancellationException) {
+                throw cancelled
+            } catch (_: Exception) {
+                false
+            } catch (_: NullPointerException) {
+                false
+            }
+        )
         engine.prepare(preparedStreamInfo)
         return Result.Success(
             streamInfo = preparedStreamInfo,

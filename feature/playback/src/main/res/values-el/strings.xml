@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Δεν ήταν δυνατή η διαγραφή ορισμένων αρχείων</string>
     <string name="player_color_fix_off">Διόρθωση χρωμάτων: ανενεργή</string>
     <string name="player_color_fix_on">Διόρθωση χρωμάτων: ενεργή</string>
+    <string name="player_dolby_vision_on">Dolby Vision: ενεργό</string>
+    <string name="player_dolby_vision_off">Dolby Vision: ανενεργό</string>
 </resources>

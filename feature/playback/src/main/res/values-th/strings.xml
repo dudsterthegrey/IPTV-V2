@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">ลบบางไฟล์ไม่ได้</string>
     <string name="player_color_fix_off">แก้สี: ปิด</string>
     <string name="player_color_fix_on">แก้สี: เปิด</string>
+    <string name="player_dolby_vision_on">Dolby Vision: เปิด</string>
+    <string name="player_dolby_vision_off">Dolby Vision: ปิด</string>
 </resources>

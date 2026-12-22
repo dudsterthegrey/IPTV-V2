@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">برخی فایل‌ها حذف نشدند</string>
     <string name="player_color_fix_off">اصلاح رنگ: خاموش</string>
     <string name="player_color_fix_on">اصلاح رنگ: روشن</string>
+    <string name="player_dolby_vision_on">Dolby Vision: روشن</string>
+    <string name="player_dolby_vision_off">Dolby Vision: خاموش</string>
 </resources>

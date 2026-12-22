@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Някои файлове не можаха да бъдат изтрити</string>
     <string name="player_color_fix_off">Корекция на цветовете: изкл.</string>
     <string name="player_color_fix_on">Корекция на цветовете: вкл.</string>
+    <string name="player_dolby_vision_on">Dolby Vision: вкл.</string>
+    <string name="player_dolby_vision_off">Dolby Vision: изкл.</string>
 </resources>

@@ -49,3 +49,26 @@ fun PlayerViewModel.toggleColorFix() {
     }
 }
 
+/** Whether Dolby Vision files play through the ordinary decoder instead of Dolby Vision. */
+internal fun PlayerViewModel.playerDolbyVisionDisabled(): Flow<Boolean> =
+    playerPreferencesCoordinator.playerIgnoreDolbyVision
+
+/** Switches Dolby Vision decoding and reopens the stream so the decoder choice applies. */
+fun PlayerViewModel.toggleDolbyVision() {
+    notifyUserActivity()
+    viewModelScope.launch {
+        try {
+            val disabled = !playerPreferencesCoordinator.playerIgnoreDolbyVision.first()
+            playerPreferencesCoordinator.setPlayerIgnoreDolbyVision(disabled)
+            playerEngine.setIgnoreDolbyVision(disabled)
+            if (currentStreamUrl.isNotBlank()) {
+                retryStream(currentStreamUrl, currentChannelFlow.value?.epgChannelId)
+            }
+        } catch (cancelled: CancellationException) {
+            throw cancelled
+        } catch (error: Exception) {
+            android.util.Log.w("PlayerDolbyVision", "Could not switch Dolby Vision: ${error.javaClass.simpleName}")
+        }
+    }
+}
+

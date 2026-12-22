@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Beberapa file tidak dapat dihapus</string>
     <string name="player_color_fix_off">Perbaikan warna: nonaktif</string>
     <string name="player_color_fix_on">Perbaikan warna: aktif</string>
+    <string name="player_dolby_vision_on">Dolby Vision: aktif</string>
+    <string name="player_dolby_vision_off">Dolby Vision: nonaktif</string>
 </resources>

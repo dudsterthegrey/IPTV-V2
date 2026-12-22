@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Vissa filer kunde inte tas bort</string>
     <string name="player_color_fix_off">Färgkorrigering: av</string>
     <string name="player_color_fix_on">Färgkorrigering: på</string>
+    <string name="player_dolby_vision_on">Dolby Vision: på</string>
+    <string name="player_dolby_vision_off">Dolby Vision: av</string>
 </resources>

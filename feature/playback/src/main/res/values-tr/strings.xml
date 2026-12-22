@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Bazı dosyalar silinemedi</string>
     <string name="player_color_fix_off">Renk düzeltme: kapalı</string>
     <string name="player_color_fix_on">Renk düzeltme: açık</string>
+    <string name="player_dolby_vision_on">Dolby Vision: açık</string>
+    <string name="player_dolby_vision_off">Dolby Vision: kapalı</string>
 </resources>

@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Niektoré súbory sa nepodarilo odstrániť</string>
     <string name="player_color_fix_off">Oprava farieb: vyp.</string>
     <string name="player_color_fix_on">Oprava farieb: zap.</string>
+    <string name="player_dolby_vision_on">Dolby Vision: zap.</string>
+    <string name="player_dolby_vision_off">Dolby Vision: vyp.</string>
 </resources>

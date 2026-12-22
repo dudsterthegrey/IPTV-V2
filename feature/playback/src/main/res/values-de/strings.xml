@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Einige Dateien konnten nicht gelöscht werden</string>
     <string name="player_color_fix_off">Farbkorrektur: aus</string>
     <string name="player_color_fix_on">Farbkorrektur: an</string>
+    <string name="player_dolby_vision_on">Dolby Vision: an</string>
+    <string name="player_dolby_vision_off">Dolby Vision: aus</string>
 </resources>

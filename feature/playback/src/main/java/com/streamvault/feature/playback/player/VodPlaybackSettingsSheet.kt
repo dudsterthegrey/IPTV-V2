@@ -1,5 +1,6 @@
 package com.streamvault.feature.playback.player
 
+import androidx.compose.material.icons.filled.HdrOn
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.BrightnessMedium
@@ -66,6 +67,8 @@ internal fun VodPlaybackSettingsSheet(
     colorFixEnabled: Boolean = false,
     onToggleColorFix: () -> Unit = {},
     onOpenDiagnostics: () -> Unit = {},
+    dolbyVisionDisabled: Boolean = false,
+    onToggleDolbyVision: () -> Unit = {},
     onOpenStopPlaybackTimer: () -> Unit,
     onOpenIdleStandbyTimer: () -> Unit,
     onOpenAudioVideoSync: () -> Unit,
@@ -124,6 +127,13 @@ internal fun VodPlaybackSettingsSheet(
                 id = "cast",
                 label = stringResource(if (isCastConnected) R.string.player_stop_casting else R.string.player_cast),
                 onClick = if (isCastConnected) onStopCasting else onCast
+            )
+        )
+        add(
+            VodSettingsAction(
+                "dolby_vision",
+                stringResource(if (dolbyVisionDisabled) R.string.player_dolby_vision_off else R.string.player_dolby_vision_on),
+                onClick = onToggleDolbyVision
             )
         )
         add(VodSettingsAction("diagnostics", stringResource(R.string.player_action_diagnostics), onClick = onOpenDiagnostics))
@@ -245,6 +255,7 @@ private fun vodSettingsIcon(id: String, isMuted: Boolean): ImageVector = when (i
     "brightness" -> Icons.Default.BrightnessMedium
     "color_fix" -> Icons.Default.Palette
     "diagnostics" -> Icons.Default.Info
+    "dolby_vision" -> Icons.Default.HdrOn
     "stop_timer" -> Icons.Default.Timer
     "idle_timer" -> Icons.Default.Bedtime
     "aspect" -> Icons.Default.AspectRatio

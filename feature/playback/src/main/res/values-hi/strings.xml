@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">कुछ फ़ाइलें हटाई नहीं जा सकीं</string>
     <string name="player_color_fix_off">रंग सुधार: बंद</string>
     <string name="player_color_fix_on">रंग सुधार: चालू</string>
+    <string name="player_dolby_vision_on">Dolby Vision: चालू</string>
+    <string name="player_dolby_vision_off">Dolby Vision: बंद</string>
 </resources>

@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Néhány fájlt nem sikerült törölni</string>
     <string name="player_color_fix_off">Színjavítás: ki</string>
     <string name="player_color_fix_on">Színjavítás: be</string>
+    <string name="player_dolby_vision_on">Dolby Vision: be</string>
+    <string name="player_dolby_vision_off">Dolby Vision: ki</string>
 </resources>

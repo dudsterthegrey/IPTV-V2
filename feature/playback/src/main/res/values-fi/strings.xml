@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Joitakin tiedostoja ei voitu poistaa</string>
     <string name="player_color_fix_off">Värikorjaus: pois</string>
     <string name="player_color_fix_on">Värikorjaus: päällä</string>
+    <string name="player_dolby_vision_on">Dolby Vision: päällä</string>
+    <string name="player_dolby_vision_off">Dolby Vision: pois</string>
 </resources>

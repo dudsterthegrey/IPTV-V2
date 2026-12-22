@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">לא ניתן היה למחוק חלק מהקבצים</string>
     <string name="player_color_fix_off">תיקון צבעים: כבוי</string>
     <string name="player_color_fix_on">תיקון צבעים: פועל</string>
+    <string name="player_dolby_vision_on">Dolby Vision: פועל</string>
+    <string name="player_dolby_vision_off">Dolby Vision: כבוי</string>
 </resources>

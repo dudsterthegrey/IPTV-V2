@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">May mga file na hindi nabura</string>
     <string name="player_color_fix_off">Ayos ng kulay: off</string>
     <string name="player_color_fix_on">Ayos ng kulay: on</string>
+    <string name="player_dolby_vision_on">Dolby Vision: on</string>
+    <string name="player_dolby_vision_off">Dolby Vision: off</string>
 </resources>

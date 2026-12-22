@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Неке датотеке нису могле да се обришу</string>
     <string name="player_color_fix_off">Исправка боја: искључено</string>
     <string name="player_color_fix_on">Исправка боја: укључено</string>
+    <string name="player_dolby_vision_on">Dolby Vision: укључено</string>
+    <string name="player_dolby_vision_off">Dolby Vision: искључено</string>
 </resources>

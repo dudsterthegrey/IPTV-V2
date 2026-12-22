@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Neke datoteke nije bilo moguće izbrisati</string>
     <string name="player_color_fix_off">Ispravak boja: isključeno</string>
     <string name="player_color_fix_on">Ispravak boja: uključeno</string>
+    <string name="player_dolby_vision_on">Dolby Vision: uključeno</string>
+    <string name="player_dolby_vision_off">Dolby Vision: isključeno</string>
 </resources>

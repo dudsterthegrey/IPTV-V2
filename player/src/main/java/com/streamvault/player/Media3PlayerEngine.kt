@@ -260,6 +260,8 @@ class Media3PlayerEngine @Inject constructor(
     private var activeExternalSubtitle: ActiveExternalSubtitle? = null
     /** Read when each video decoder is opened; see [setIgnoreVideoColorInfo]. */
     @Volatile private var ignoreVideoColorInfo: Boolean = false
+    /** Read when a video decoder is chosen; see [setIgnoreDolbyVision]. */
+    @Volatile private var ignoreDolbyVision: Boolean = false
     private var lastMediaId: String? = null
     private var currentResolvedStreamType: ResolvedStreamType = ResolvedStreamType.UNKNOWN
     private var currentTimeoutProfile: PlayerTimeoutProfile = PlayerTimeoutProfile.VOD
@@ -1284,6 +1286,10 @@ class Media3PlayerEngine @Inject constructor(
         ignoreVideoColorInfo = ignore
     }
 
+    override fun setIgnoreDolbyVision(ignore: Boolean) {
+        ignoreDolbyVision = ignore
+    }
+
     override fun attachExternalSubtitleOnPrepare(
         streamInfo: StreamInfo,
         subtitleUri: android.net.Uri,
@@ -2000,7 +2006,8 @@ class Media3PlayerEngine @Inject constructor(
         }
         val videoCodecSelector = com.streamvault.player.playback.PlaybackVideoCodecCompatibility(
             delegate = preferredVideoCodecSelector,
-            emulatorWorkaroundEligible = compatibilityProfile.shouldDisableDecoderReuseWorkaround()
+            emulatorWorkaroundEligible = compatibilityProfile.shouldDisableDecoderReuseWorkaround(),
+            ignoreDolbyVision = { ignoreDolbyVision }
         )
 
         val factory = object : DefaultRenderersFactory(context) {

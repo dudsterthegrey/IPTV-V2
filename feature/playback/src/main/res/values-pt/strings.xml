@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Não foi possível eliminar alguns ficheiros</string>
     <string name="player_color_fix_off">Correção de cor: desativada</string>
     <string name="player_color_fix_on">Correção de cor: ativada</string>
+    <string name="player_dolby_vision_on">Dolby Vision: ativado</string>
+    <string name="player_dolby_vision_off">Dolby Vision: desativado</string>
 </resources>

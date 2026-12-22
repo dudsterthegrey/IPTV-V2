@@ -115,6 +115,7 @@ internal fun PlayerControlsOverlayHost(
     val brightnessPercent by viewModel.playerBrightnessPercent()
         .collectAsStateWithLifecycle(initialValue = com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL)
     val colorFixEnabled by viewModel.playerColorFixEnabled().collectAsStateWithLifecycle(initialValue = false)
+    val dolbyVisionDisabled by viewModel.playerDolbyVisionDisabled().collectAsStateWithLifecycle(initialValue = false)
     val currentSeriesSeasons = remember(currentSeries) {
         currentSeries?.seasons.sanitizedForPlayer()
     }
@@ -217,6 +218,8 @@ internal fun PlayerControlsOverlayHost(
                 brightnessPercent = brightnessPercent,
                 colorFixEnabled = colorFixEnabled,
                 onToggleColorFix = viewModel::toggleColorFix,
+                dolbyVisionDisabled = dolbyVisionDisabled,
+                onToggleDolbyVision = viewModel::toggleDolbyVision,
                 onOpenDiagnostics = {
                     onDismissVodSheet()
                     viewModel.toggleDiagnostics()

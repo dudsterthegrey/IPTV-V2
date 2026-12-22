@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Не вдалося видалити деякі файли</string>
     <string name="player_color_fix_off">Виправлення кольорів: вимк.</string>
     <string name="player_color_fix_on">Виправлення кольорів: увімк.</string>
+    <string name="player_dolby_vision_on">Dolby Vision: увімк.</string>
+    <string name="player_dolby_vision_off">Dolby Vision: вимк.</string>
 </resources>

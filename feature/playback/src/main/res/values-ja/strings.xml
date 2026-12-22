@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">一部のファイルを削除できませんでした</string>
     <string name="player_color_fix_off">色の補正: オフ</string>
     <string name="player_color_fix_on">色の補正: オン</string>
+    <string name="player_dolby_vision_on">Dolby Vision: オン</string>
+    <string name="player_dolby_vision_off">Dolby Vision: オフ</string>
 </resources>

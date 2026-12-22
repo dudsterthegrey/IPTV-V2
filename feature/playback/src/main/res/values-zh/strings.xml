@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">部分文件无法删除</string>
     <string name="player_color_fix_off">颜色修正：关</string>
     <string name="player_color_fix_on">颜色修正：开</string>
+    <string name="player_dolby_vision_on">Dolby Vision：开</string>
+    <string name="player_dolby_vision_off">Dolby Vision：关</string>
 </resources>

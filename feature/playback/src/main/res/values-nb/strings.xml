@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Noen filer kunne ikke slettes</string>
     <string name="player_color_fix_off">Fargekorrigering: av</string>
     <string name="player_color_fix_on">Fargekorrigering: på</string>
+    <string name="player_dolby_vision_on">Dolby Vision: på</string>
+    <string name="player_dolby_vision_off">Dolby Vision: av</string>
 </resources>

@@ -29,4 +29,6 @@
     <string name="player_finished_cleanup_failed">Some files could not be deleted</string>
     <string name="player_color_fix_off">Color fix: off</string>
     <string name="player_color_fix_on">Color fix: on</string>
+    <string name="player_dolby_vision_on">Dolby Vision: on</string>
+    <string name="player_dolby_vision_off">Dolby Vision: off</string>
 </resources>

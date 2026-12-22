@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Sommige bestanden konden niet worden verwijderd</string>
     <string name="player_color_fix_off">Kleurcorrectie: uit</string>
     <string name="player_color_fix_on">Kleurcorrectie: aan</string>
+    <string name="player_dolby_vision_on">Dolby Vision: aan</string>
+    <string name="player_dolby_vision_off">Dolby Vision: uit</string>
 </resources>

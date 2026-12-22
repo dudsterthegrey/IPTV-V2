@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Disa skedarë nuk u fshinë dot</string>
     <string name="player_color_fix_off">Rregullimi i ngjyrave: joaktiv</string>
     <string name="player_color_fix_on">Rregullimi i ngjyrave: aktiv</string>
+    <string name="player_dolby_vision_on">Dolby Vision: aktiv</string>
+    <string name="player_dolby_vision_off">Dolby Vision: joaktiv</string>
 </resources>

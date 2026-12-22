@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">部分檔案無法刪除</string>
     <string name="player_color_fix_off">色彩修正：關</string>
     <string name="player_color_fix_on">色彩修正：開</string>
+    <string name="player_dolby_vision_on">Dolby Vision：開</string>
+    <string name="player_dolby_vision_off">Dolby Vision：關</string>
 </resources>

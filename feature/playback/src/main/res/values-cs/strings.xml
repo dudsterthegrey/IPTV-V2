@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Některé soubory nelze smazat</string>
     <string name="player_color_fix_off">Oprava barev: vyp.</string>
     <string name="player_color_fix_on">Oprava barev: zap.</string>
+    <string name="player_dolby_vision_on">Dolby Vision: zap.</string>
+    <string name="player_dolby_vision_off">Dolby Vision: vyp.</string>
 </resources>

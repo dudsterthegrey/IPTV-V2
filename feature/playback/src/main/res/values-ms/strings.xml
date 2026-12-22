@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Sesetengah fail tidak dapat dipadam</string>
     <string name="player_color_fix_off">Pembetulan warna: mati</string>
     <string name="player_color_fix_on">Pembetulan warna: hidup</string>
+    <string name="player_dolby_vision_on">Dolby Vision: hidup</string>
+    <string name="player_dolby_vision_off">Dolby Vision: mati</string>
 </resources>

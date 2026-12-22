@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Không thể xóa một số tệp</string>
     <string name="player_color_fix_off">Sửa màu: tắt</string>
     <string name="player_color_fix_on">Sửa màu: bật</string>
+    <string name="player_dolby_vision_on">Dolby Vision: bật</string>
+    <string name="player_dolby_vision_off">Dolby Vision: tắt</string>
 </resources>

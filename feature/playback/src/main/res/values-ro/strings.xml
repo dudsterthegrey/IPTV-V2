@@ -20,4 +20,6 @@
     <string name="player_finished_cleanup_failed">Unele fișiere nu au putut fi șterse</string>
     <string name="player_color_fix_off">Corecție culori: dezactivată</string>
     <string name="player_color_fix_on">Corecție culori: activată</string>
+    <string name="player_dolby_vision_on">Dolby Vision: activat</string>
+    <string name="player_dolby_vision_off">Dolby Vision: dezactivat</string>
 </resources>
