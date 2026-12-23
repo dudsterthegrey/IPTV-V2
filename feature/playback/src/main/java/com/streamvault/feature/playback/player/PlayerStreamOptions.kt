@@ -65,7 +65,8 @@ internal class PlayerStreamCatalog(
 private val STREAM_QUALITY_TOKENS = Regex(
     """(?i)(?<![\p{L}\p{N}])(?:8k|4320p|uhd|ultra\s*hd|4k|2160[pi]?|2k|qhd|1440p|full\s*hd|fhd|1080[pi]?|720p|576p|540p|480p|360p|hd|hq|sd|dolby\s*vision|dovi|hdr10\+?|hdr|sdr|hevc|h[ ._-]?265|x265|avc|h[ ._-]?264|x264|10\s*bit|web[ ._-]?dl|web[ ._-]?rip|blu[ ._-]?ray|remux|multi|vost(?:fr)?|subbed|dubbed)(?![\p{L}\p{N}])"""
 )
-private val STREAM_BRACKETS = Regex("""\[[^\]]*]|\([^)]*\)|\{[^}]*}""")
+// Android's ICU regex rejects a bare "]" or "}", so both are escaped.
+private val STREAM_BRACKETS = Regex("""\[[^\]]*\]|\([^)]*\)|\{[^}]*\}""")
 private val STREAM_LEADING_TAG = Regex("""^\s*(?:[|\[]?[\p{Lu}\p{N}+]{1,6}[|\]]?\s*[-:|]\s*)+""")
 private val STREAM_YEAR = Regex("""(?<!\d)(19\d{2}|20\d{2})(?!\d)""")
 private val STREAM_NON_ALNUM = Regex("""[^\p{L}\p{N}]+""")
