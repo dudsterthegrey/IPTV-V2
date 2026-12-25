@@ -1025,4 +1025,10 @@
     <string name="settings_cloud_sync_google_expired">Koden er udløbet. Vis en ny for at prøve igen.</string>
     <string name="settings_cloud_sync_error_google_off">Log ind med Google er ikke slået til for denne app endnu.</string>
     <string name="settings_backup_include_passwords">Medtag adgangskoder</string>
+    <string name="settings_player_volume_reset">Nulstil afspillerens lydstyrke</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: 100 %, ingen forstærkning</string>
+    <string name="settings_player_volume_now">Nu %1$d %%, forstærkning +%2$d dB. Vælg for at gå tilbage til 100 %% uden forstærkning.</string>
+    <string name="settings_player_dimmer_reset">Nulstil billeddæmper</string>
+    <string name="settings_player_dimmer_normal">Dæmperen er slået fra</string>
+    <string name="settings_player_dimmer_now">Dæmperniveau %1$d af 4. Vælg for at slå den fra.</string>
 </resources>

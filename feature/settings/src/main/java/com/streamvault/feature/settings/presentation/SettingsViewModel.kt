@@ -1123,6 +1123,29 @@ class SettingsViewModel @Inject constructor(
         viewModelScope.launch { preferencesRepository.setPlayerVolumeBoostDb(next) }
     }
 
+    /** The player's saved volume (percent) and boost, for the reset row. */
+    val playerAppVolumePercent: StateFlow<Int> = preferencesRepository.playerAppVolumePercent
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), 100)
+
+    val playerMuted: StateFlow<Boolean> = preferencesRepository.playerMuted
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), false)
+
+    /** Puts the player's volume back to normal: 100%, no boost, sound on. */
+    fun resetPlayerVolume() {
+        viewModelScope.launch {
+            preferencesRepository.setPlayerAppVolumePercent(100)
+            preferencesRepository.setPlayerVolumeBoostDb(0)
+            preferencesRepository.setPlayerMuted(false)
+        }
+    }
+
+    val playerDimmerLevel: StateFlow<Int> = preferencesRepository.playerDimmerLevel
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), 0)
+
+    fun resetPlayerDimmer() {
+        viewModelScope.launch { preferencesRepository.setPlayerDimmerLevel(0) }
+    }
+
     fun setPlayerAudioOutputPreference(preference: AudioOutputPreference) {
         viewModelScope.launch {
             preferencesRepository.setPlayerAudioOutputPreference(preference)

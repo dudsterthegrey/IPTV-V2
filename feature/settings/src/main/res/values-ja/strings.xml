@@ -1023,4 +1023,10 @@
     <string name="settings_cloud_sync_google_expired">コードの有効期限が切れました。新しいコードを表示してやり直してください。</string>
     <string name="settings_cloud_sync_error_google_off">このアプリではまだ Google サインインが有効になっていません。</string>
     <string name="settings_backup_include_passwords">パスワードを含める</string>
+    <string name="settings_player_volume_reset">プレーヤーの音量をリセット</string>
+    <string name="settings_player_volume_normal" formatted="false">標準: 100%、ブーストなし</string>
+    <string name="settings_player_volume_now">現在 %1$d%%、ブースト +%2$d dB。選択すると 100%%、ブーストなしに戻ります。</string>
+    <string name="settings_player_dimmer_reset">画面の減光をリセット</string>
+    <string name="settings_player_dimmer_normal">減光はオフです</string>
+    <string name="settings_player_dimmer_now">減光レベル %1$d/4。選択するとオフになります。</string>
 </resources>

@@ -522,6 +522,7 @@ class PreferencesRepository @Inject constructor(
         val PLAYER_SURFACE_MODE = stringPreferencesKey("player_surface_mode")
         val PLAYER_PLAYBACK_SPEED = stringPreferencesKey("player_playback_speed")
         val PLAYER_BRIGHTNESS_PERCENT = intPreferencesKey("player_brightness_percent")
+        val PLAYER_DIMMER_LEVEL = intPreferencesKey("player_dimmer_level")
         val PLAYER_IGNORE_VIDEO_COLOR_INFO = booleanPreferencesKey("player_ignore_video_color_info")
         val PLAYER_IGNORE_DOLBY_VISION = booleanPreferencesKey("player_ignore_dolby_vision")
         val PLAYER_EXTERNAL_PLAYBACK_MODE = stringPreferencesKey("player_external_playback_mode")
@@ -862,6 +863,18 @@ class PreferencesRepository @Inject constructor(
     override suspend fun setPlayerIgnoreVideoColorInfo(enabled: Boolean) {
         context.dataStore.edit { preferences ->
             preferences[PreferencesKeys.PLAYER_IGNORE_VIDEO_COLOR_INFO] = enabled
+        }
+    }
+
+    override val playerDimmerLevel: Flow<Int> = context.dataStore.data.map { preferences ->
+        (preferences[PreferencesKeys.PLAYER_DIMMER_LEVEL] ?: 0)
+            .coerceIn(0, com.streamvault.domain.settings.PLAYER_DIMMER_MAX_LEVEL)
+    }
+
+    override suspend fun setPlayerDimmerLevel(level: Int) {
+        context.dataStore.edit { preferences ->
+            preferences[PreferencesKeys.PLAYER_DIMMER_LEVEL] =
+                level.coerceIn(0, com.streamvault.domain.settings.PLAYER_DIMMER_MAX_LEVEL)
         }
     }
 

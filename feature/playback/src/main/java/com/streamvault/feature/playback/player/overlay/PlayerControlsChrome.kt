@@ -147,6 +147,7 @@ fun PlayerControlsOverlay(
     onOpenPlaybackSpeed: () -> Unit = {},
     onOpenBrightness: () -> Unit = {},
     onOpenVolume: () -> Unit = {},
+    onOpenDimmer: () -> Unit = {},
     colorFixEnabled: Boolean = false,
     onToggleColorFix: () -> Unit = {},
     onOpenStopPlaybackTimer: () -> Unit = {},
@@ -248,6 +249,7 @@ fun PlayerControlsOverlay(
                 onOpenPlaybackSpeed = onOpenPlaybackSpeed,
                 onOpenBrightness = onOpenBrightness,
                 onOpenVolume = onOpenVolume,
+                onOpenDimmer = onOpenDimmer,
                 colorFixEnabled = colorFixEnabled,
                 onToggleColorFix = onToggleColorFix,
                 onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
@@ -600,6 +602,7 @@ private fun PlayerBottomBar(
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit,
     onOpenVolume: () -> Unit,
+    onOpenDimmer: () -> Unit,
     colorFixEnabled: Boolean,
     onToggleColorFix: () -> Unit,
     onOpenStopPlaybackTimer: () -> Unit,
@@ -704,6 +707,7 @@ private fun PlayerBottomBar(
                         onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
                         onOpenBrightness = onOpenBrightness,
                         onOpenVolume = onOpenVolume,
+                        onOpenDimmer = onOpenDimmer,
                         colorFixEnabled = colorFixEnabled,
                         onToggleColorFix = onToggleColorFix,
                         onOpenIdleStandbyTimer = onOpenIdleStandbyTimer,
@@ -751,6 +755,7 @@ private fun PlayerBottomBar(
                         onOpenPlaybackSpeed = onOpenPlaybackSpeed,
                         onOpenBrightness = onOpenBrightness,
                         onOpenVolume = onOpenVolume,
+                        onOpenDimmer = onOpenDimmer,
                         colorFixEnabled = colorFixEnabled,
                         onToggleColorFix = onToggleColorFix,
                         onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
@@ -812,6 +817,7 @@ private fun PlayerLiveInfo(
     onOpenVideoTracks: () -> Unit,
     onOpenBrightness: () -> Unit,
     onOpenVolume: () -> Unit,
+    onOpenDimmer: () -> Unit,
     colorFixEnabled: Boolean,
     onToggleColorFix: () -> Unit,
     onOpenStopPlaybackTimer: () -> Unit,
@@ -851,6 +857,7 @@ private fun PlayerLiveInfo(
         ))
         // Right after Mute, so it is reachable without the TV remote.
         add(PlayerActionSpec("volume", stringResource(R.string.player_volume_title), onOpenVolume))
+        add(PlayerActionSpec("dimmer", stringResource(R.string.player_dimmer_title), onOpenDimmer))
         add(PlayerActionSpec(
             "cast",
             stringResource(if (isCastConnected) R.string.player_stop_casting else R.string.player_cast),
@@ -1078,6 +1085,7 @@ private fun PlayerVodInfo(
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit,
     onOpenVolume: () -> Unit,
+    onOpenDimmer: () -> Unit,
     colorFixEnabled: Boolean,
     onToggleColorFix: () -> Unit,
     onOpenStopPlaybackTimer: () -> Unit,
@@ -1143,6 +1151,7 @@ private fun PlayerVodInfo(
         ))
         // Right after Mute, so it is reachable without the TV remote.
         add(PlayerActionSpec("volume", stringResource(R.string.player_volume_title), onOpenVolume))
+        add(PlayerActionSpec("dimmer", stringResource(R.string.player_dimmer_title), onOpenDimmer))
         add(PlayerActionSpec("subtitles", stringResource(R.string.player_subs), onOpenSubtitleTracks))
         if (videoQualityCount > 0) {
             add(PlayerActionSpec("video_quality", stringResource(R.string.player_video_quality), onOpenVideoTracks))

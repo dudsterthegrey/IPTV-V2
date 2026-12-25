@@ -1031,4 +1031,10 @@
     <string name="settings_cloud_sync_google_expired">Kod wygasł. Pokaż nowy, aby spróbować ponownie.</string>
     <string name="settings_cloud_sync_error_google_off">Logowanie przez Google nie jest jeszcze włączone w tej aplikacji.</string>
     <string name="settings_backup_include_passwords">Dołącz hasła</string>
+    <string name="settings_player_volume_reset">Resetuj głośność odtwarzacza</string>
+    <string name="settings_player_volume_normal" formatted="false">Normalna: 100%, bez wzmocnienia</string>
+    <string name="settings_player_volume_now">Teraz %1$d%%, wzmocnienie +%2$d dB. Wybierz, aby wrócić do 100%% bez wzmocnienia.</string>
+    <string name="settings_player_dimmer_reset">Resetuj przyciemnianie obrazu</string>
+    <string name="settings_player_dimmer_normal">Przyciemnianie jest wyłączone</string>
+    <string name="settings_player_dimmer_now">Poziom przyciemniania %1$d z 4. Wybierz, aby je wyłączyć.</string>
 </resources>

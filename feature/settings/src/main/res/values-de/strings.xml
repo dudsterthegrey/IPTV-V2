@@ -1021,4 +1021,10 @@
     <string name="settings_cloud_sync_google_expired">Der Code ist abgelaufen. Zeige einen neuen an, um es erneut zu versuchen.</string>
     <string name="settings_cloud_sync_error_google_off">Die Google-Anmeldung ist für diese App noch nicht aktiviert.</string>
     <string name="settings_backup_include_passwords">Passwörter einschließen</string>
+    <string name="settings_player_volume_reset">Player-Lautstärke zurücksetzen</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: 100 %, keine Verstärkung</string>
+    <string name="settings_player_volume_now">Jetzt %1$d %%, Verstärkung +%2$d dB. Auswählen, um auf 100 %% ohne Verstärkung zurückzusetzen.</string>
+    <string name="settings_player_dimmer_reset">Bild-Dimmer zurücksetzen</string>
+    <string name="settings_player_dimmer_normal">Dimmer ist aus</string>
+    <string name="settings_player_dimmer_now">Dimmer-Stufe %1$d von 4. Auswählen, um ihn auszuschalten.</string>
 </resources>

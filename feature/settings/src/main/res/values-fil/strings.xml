@@ -1023,4 +1023,10 @@
     <string name="settings_cloud_sync_google_expired">Nag-expire na ang code. Magpakita ng bago para subukan ulit.</string>
     <string name="settings_cloud_sync_error_google_off">Hindi pa naka-on ang pag-sign in gamit ang Google para sa app na ito.</string>
     <string name="settings_backup_include_passwords">Isama ang mga password</string>
+    <string name="settings_player_volume_reset">I-reset ang volume ng player</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: 100%, walang boost</string>
+    <string name="settings_player_volume_now">Ngayon %1$d%%, boost +%2$d dB. Piliin para bumalik sa 100%% nang walang boost.</string>
+    <string name="settings_player_dimmer_reset">I-reset ang dimmer ng larawan</string>
+    <string name="settings_player_dimmer_normal">Naka-off ang dimmer</string>
+    <string name="settings_player_dimmer_now">Antas ng dimmer %1$d sa 4. Piliin para i-off ito.</string>
 </resources>

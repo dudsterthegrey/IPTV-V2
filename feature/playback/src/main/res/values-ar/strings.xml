@@ -50,4 +50,12 @@
     <string name="player_volume_mute">كتم</string>
     <string name="player_volume_unmute">إلغاء الكتم</string>
     <string name="player_volume_app_hint" formatted="false">صوت التطبيق، ويبقى محفوظًا لكل فيلم ومسلسل وقناة. فوق 100٪، يعزّز التطبيق الصوت المنخفض.</string>
+    <string name="player_dimmer_title">المعتّم</string>
+    <string name="player_dimmer_hint">يخفّف المشاهد الساطعة مع إبقاء تفاصيل الظلال واضحة. يبقى مفعّلًا لكل بث حتى تغيّره.</string>
+    <string name="player_dimmer_off">إيقاف</string>
+    <string name="player_dimmer_low">منخفض</string>
+    <string name="player_dimmer_medium">متوسط</string>
+    <string name="player_dimmer_high">مرتفع</string>
+    <string name="player_dimmer_max">أقصى</string>
+    <string name="player_dimmer_value">المعتّم: %1$s</string>
 </resources>

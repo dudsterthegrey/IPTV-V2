@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Σίγαση</string>
     <string name="player_volume_unmute">Κατάργηση σίγασης</string>
     <string name="player_volume_app_hint" formatted="false">Η ένταση της εφαρμογής, αποθηκευμένη για κάθε ταινία, σειρά και κανάλι. Πάνω από 100%, η εφαρμογή ενισχύει τον χαμηλό ήχο.</string>
+    <string name="player_dimmer_title">Χαμήλωμα φωτεινότητας</string>
+    <string name="player_dimmer_hint">Μαλακώνει τις φωτεινές σκηνές κρατώντας καθαρές τις λεπτομέρειες στα σκοτεινά. Μένει ενεργό σε κάθε ροή μέχρι να το αλλάξετε.</string>
+    <string name="player_dimmer_off">Ανενεργό</string>
+    <string name="player_dimmer_low">Χαμηλό</string>
+    <string name="player_dimmer_medium">Μεσαίο</string>
+    <string name="player_dimmer_high">Υψηλό</string>
+    <string name="player_dimmer_max">Μέγιστο</string>
+    <string name="player_dimmer_value">Χαμήλωμα φωτεινότητας: %1$s</string>
 </resources>

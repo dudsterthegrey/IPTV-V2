@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Couper le son</string>
     <string name="player_volume_unmute">Rétablir le son</string>
     <string name="player_volume_app_hint" formatted="false">Le volume de l’app, conservé pour chaque film, série et chaîne. Au-delà de 100 %, l’app amplifie les sons faibles.</string>
+    <string name="player_dimmer_title">Atténuateur</string>
+    <string name="player_dimmer_hint">Adoucit les scènes lumineuses tout en gardant les détails sombres nets. Reste actif pour chaque flux jusqu’à ce que vous le changiez.</string>
+    <string name="player_dimmer_off">Désactivé</string>
+    <string name="player_dimmer_low">Faible</string>
+    <string name="player_dimmer_medium">Moyen</string>
+    <string name="player_dimmer_high">Fort</string>
+    <string name="player_dimmer_max">Maximum</string>
+    <string name="player_dimmer_value">Atténuateur : %1$s</string>
 </resources>

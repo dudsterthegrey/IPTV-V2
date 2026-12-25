@@ -518,4 +518,21 @@ interface SettingsPreferences {
     suspend fun setMultiViewRespectProviderConnectionLimit(enabled: Boolean)
 
     suspend fun clearAllRecentData()
+
+    /** The player's own volume, 0-100 percent, for devices whose system volume is fixed. */
+    val playerAppVolumePercent: Flow<Int>
+        get() = kotlinx.coroutines.flow.flowOf(100)
+
+    suspend fun setPlayerAppVolumePercent(percent: Int) = Unit
+    /** The picture dimmer, 0 (off) to [PLAYER_DIMMER_MAX_LEVEL]. */
+    val playerDimmerLevel: Flow<Int>
+        get() = kotlinx.coroutines.flow.flowOf(0)
+
+    suspend fun setPlayerDimmerLevel(level: Int) = Unit
+
+    /** Saved mute state of the player. */
+    val playerMuted: Flow<Boolean>
+        get() = kotlinx.coroutines.flow.flowOf(false)
+
+    suspend fun setPlayerMuted(muted: Boolean) = Unit
 }

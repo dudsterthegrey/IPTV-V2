@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Hiq zërin</string>
     <string name="player_volume_unmute">Kthe zërin</string>
     <string name="player_volume_app_hint" formatted="false">Volumi i aplikacionit, i ruajtur për çdo film, serial dhe kanal. Mbi 100%, aplikacioni përforcon zërin e ulët.</string>
+    <string name="player_dimmer_title">Zbehësi</string>
+    <string name="player_dimmer_hint">Zbut skenat e ndritshme dhe i mban të qarta detajet e errëta. Mbetet aktiv për çdo transmetim derisa ta ndryshoni.</string>
+    <string name="player_dimmer_off">Joaktiv</string>
+    <string name="player_dimmer_low">I ulët</string>
+    <string name="player_dimmer_medium">Mesatar</string>
+    <string name="player_dimmer_high">I lartë</string>
+    <string name="player_dimmer_max">Maksimal</string>
+    <string name="player_dimmer_value">Zbehësi: %1$s</string>
 </resources>

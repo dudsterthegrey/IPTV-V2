@@ -1021,4 +1021,10 @@
     <string name="settings_cloud_sync_google_expired">O código expirou. Mostre um novo para tentar de novo.</string>
     <string name="settings_cloud_sync_error_google_off">O login com Google ainda não está ativado neste app.</string>
     <string name="settings_backup_include_passwords">Incluir senhas</string>
+    <string name="settings_player_volume_reset">Redefinir volume do player</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: 100%, sem reforço</string>
+    <string name="settings_player_volume_now">Agora %1$d%%, reforço +%2$d dB. Selecione para voltar a 100%% sem reforço.</string>
+    <string name="settings_player_dimmer_reset">Redefinir atenuador de imagem</string>
+    <string name="settings_player_dimmer_normal">O atenuador está desligado</string>
+    <string name="settings_player_dimmer_now">Nível do atenuador %1$d de 4. Selecione para desligá-lo.</string>
 </resources>

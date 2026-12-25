@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Slå lyd fra</string>
     <string name="player_volume_unmute">Slå lyd til</string>
     <string name="player_volume_app_hint" formatted="false">Appens lydstyrke, gemt for alle film, serier og kanaler. Over 100 % forstærker appen svag lyd.</string>
+    <string name="player_dimmer_title">Dæmper</string>
+    <string name="player_dimmer_hint">Dæmper lyse scener, men bevarer detaljer i mørke områder. Forbliver slået til for alle streams, indtil du ændrer den.</string>
+    <string name="player_dimmer_off">Fra</string>
+    <string name="player_dimmer_low">Lav</string>
+    <string name="player_dimmer_medium">Middel</string>
+    <string name="player_dimmer_high">Høj</string>
+    <string name="player_dimmer_max">Maksimal</string>
+    <string name="player_dimmer_value">Dæmper: %1$s</string>
 </resources>

@@ -1021,4 +1021,10 @@
     <string name="settings_cloud_sync_google_expired">코드가 만료되었습니다. 새 코드를 표시해 다시 시도하세요.</string>
     <string name="settings_cloud_sync_error_google_off">이 앱에서는 아직 Google 로그인이 켜져 있지 않습니다.</string>
     <string name="settings_backup_include_passwords">비밀번호 포함</string>
+    <string name="settings_player_volume_reset">플레이어 볼륨 초기화</string>
+    <string name="settings_player_volume_normal" formatted="false">기본: 100%, 증폭 없음</string>
+    <string name="settings_player_volume_now">현재 %1$d%%, 증폭 +%2$d dB. 선택하면 증폭 없이 100%%로 돌아갑니다.</string>
+    <string name="settings_player_dimmer_reset">화면 밝기 줄이기 초기화</string>
+    <string name="settings_player_dimmer_normal">밝기 줄이기가 꺼져 있습니다</string>
+    <string name="settings_player_dimmer_now">밝기 줄이기 단계 %1$d/4. 선택하면 꺼집니다.</string>
 </resources>

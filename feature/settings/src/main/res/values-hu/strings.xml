@@ -1025,4 +1025,10 @@
     <string name="settings_cloud_sync_google_expired">A kód lejárt. Jelenítsen meg újat az újrapróbálkozáshoz.</string>
     <string name="settings_cloud_sync_error_google_off">A Google-bejelentkezés még nincs bekapcsolva ehhez az alkalmazáshoz.</string>
     <string name="settings_backup_include_passwords">Jelszavak belefoglalása</string>
+    <string name="settings_player_volume_reset">Lejátszó hangerejének visszaállítása</string>
+    <string name="settings_player_volume_normal" formatted="false">Normál: 100%, erősítés nélkül</string>
+    <string name="settings_player_volume_now">Most %1$d%%, erősítés +%2$d dB. Válaszd ki a 100%% értékre, erősítés nélkül való visszaállításhoz.</string>
+    <string name="settings_player_dimmer_reset">Képtompító visszaállítása</string>
+    <string name="settings_player_dimmer_normal">A fénytompító ki van kapcsolva</string>
+    <string name="settings_player_dimmer_now">Fénytompító szintje: %1$d / 4. Válaszd ki a kikapcsoláshoz.</string>
 </resources>

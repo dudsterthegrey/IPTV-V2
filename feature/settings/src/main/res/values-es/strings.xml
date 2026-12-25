@@ -1021,4 +1021,10 @@
     <string name="settings_cloud_sync_google_expired">El código caducó. Muestra uno nuevo para volver a intentarlo.</string>
     <string name="settings_cloud_sync_error_google_off">El inicio de sesión con Google aún no está activado para esta app.</string>
     <string name="settings_backup_include_passwords">Incluir contraseñas</string>
+    <string name="settings_player_volume_reset">Restablecer volumen del reproductor</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: 100 %, sin refuerzo</string>
+    <string name="settings_player_volume_now">Ahora %1$d %%, refuerzo +%2$d dB. Selecciona para volver a 100 %% sin refuerzo.</string>
+    <string name="settings_player_dimmer_reset">Restablecer atenuador de imagen</string>
+    <string name="settings_player_dimmer_normal">El atenuador está desactivado</string>
+    <string name="settings_player_dimmer_now">Nivel de atenuador %1$d de 4. Selecciona para desactivarlo.</string>
 </resources>

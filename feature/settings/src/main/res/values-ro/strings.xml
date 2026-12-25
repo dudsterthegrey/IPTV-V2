@@ -1028,4 +1028,10 @@
     <string name="settings_cloud_sync_google_expired">Codul a expirat. Afișați unul nou pentru a încerca din nou.</string>
     <string name="settings_cloud_sync_error_google_off">Conectarea cu Google nu este încă activată pentru această aplicație.</string>
     <string name="settings_backup_include_passwords">Include parolele</string>
+    <string name="settings_player_volume_reset">Resetează volumul playerului</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: 100%, fără amplificare</string>
+    <string name="settings_player_volume_now">Acum %1$d%%, amplificare +%2$d dB. Selectează pentru a reveni la 100%% fără amplificare.</string>
+    <string name="settings_player_dimmer_reset">Resetează atenuatorul imaginii</string>
+    <string name="settings_player_dimmer_normal">Atenuatorul este oprit</string>
+    <string name="settings_player_dimmer_now">Nivel atenuator %1$d din 4. Selectează pentru a-l opri.</string>
 </resources>

@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Вимкнути звук</string>
     <string name="player_volume_unmute">Увімкнути звук</string>
     <string name="player_volume_app_hint" formatted="false">Гучність застосунку зберігається для кожного фільму, серіалу й каналу. Понад 100% застосунок підсилює тихий звук.</string>
+    <string name="player_dimmer_title">Затемнення</string>
+    <string name="player_dimmer_hint">Пом’якшує яскраві сцени, зберігаючи чіткість деталей у тіні. Лишається увімкненим для всіх трансляцій, доки ви його не зміните.</string>
+    <string name="player_dimmer_off">Вимк.</string>
+    <string name="player_dimmer_low">Слабке</string>
+    <string name="player_dimmer_medium">Середнє</string>
+    <string name="player_dimmer_high">Сильне</string>
+    <string name="player_dimmer_max">Максимальне</string>
+    <string name="player_dimmer_value">Затемнення: %1$s</string>
 </resources>

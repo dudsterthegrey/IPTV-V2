@@ -1025,4 +1025,10 @@
     <string name="settings_cloud_sync_google_expired">Le code a expiré. Affichez-en un nouveau pour réessayer.</string>
     <string name="settings_cloud_sync_error_google_off">La connexion Google n\'est pas encore activée pour cette appli.</string>
     <string name="settings_backup_include_passwords">Inclure les mots de passe</string>
+    <string name="settings_player_volume_reset">Réinitialiser le volume du lecteur</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal : 100 %, sans amplification</string>
+    <string name="settings_player_volume_now">Actuellement %1$d %%, amplification +%2$d dB. Sélectionnez pour revenir à 100 %% sans amplification.</string>
+    <string name="settings_player_dimmer_reset">Réinitialiser l’atténuateur d’image</string>
+    <string name="settings_player_dimmer_normal">L’atténuateur est désactivé</string>
+    <string name="settings_player_dimmer_now">Niveau d’atténuation %1$d sur 4. Sélectionnez pour le désactiver.</string>
 </resources>

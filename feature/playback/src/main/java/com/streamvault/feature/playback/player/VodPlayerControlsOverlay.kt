@@ -21,6 +21,7 @@ import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Flag
 import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.VolumeUp
+import androidx.compose.material.icons.filled.Brightness4
 import androidx.compose.material.icons.filled.Audiotrack
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ClosedCaption
@@ -78,6 +79,7 @@ internal fun VodPlayerControlsOverlay(
     onMarkIntroEnd: () -> Unit = {},
     showStreamsAction: Boolean = false,
     onOpenVolume: () -> Unit = {},
+    onOpenDimmer: () -> Unit = {},
     onOpenStreams: () -> Unit = {},
     onOpenSubtitleTracks: () -> Unit,
     onOpenAudioTracks: () -> Unit,
@@ -222,6 +224,11 @@ internal fun VodPlayerControlsOverlay(
                         icon = Icons.Default.VolumeUp,
                         label = stringResource(R.string.player_volume_title),
                         onClick = onOpenVolume
+                    )
+                    VodActionButton(
+                        icon = Icons.Default.Brightness4,
+                        label = stringResource(R.string.player_dimmer_title),
+                        onClick = onOpenDimmer
                     )
                     if (overlayState.showChapterAction) {
                         VodActionButton(

@@ -1021,4 +1021,10 @@
     <string name="settings_cloud_sync_google_expired">二维码已过期。请显示新的二维码重试。</string>
     <string name="settings_cloud_sync_error_google_off">此应用尚未开启 Google 登录。</string>
     <string name="settings_backup_include_passwords">包含密码</string>
+    <string name="settings_player_volume_reset">重置播放器音量</string>
+    <string name="settings_player_volume_normal" formatted="false">正常：100%，无增强</string>
+    <string name="settings_player_volume_now">当前 %1$d%%，增强 +%2$d dB。选择即可恢复为 100%% 且无增强。</string>
+    <string name="settings_player_dimmer_reset">重置画面调暗</string>
+    <string name="settings_player_dimmer_normal">调暗已关闭</string>
+    <string name="settings_player_dimmer_now">调暗等级 %1$d/4。选择即可关闭。</string>
 </resources>

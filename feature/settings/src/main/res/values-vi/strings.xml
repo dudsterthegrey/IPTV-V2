@@ -1022,4 +1022,10 @@
     <string name="settings_cloud_sync_google_expired">Mã đã hết hạn. Hiện mã mới để thử lại.</string>
     <string name="settings_cloud_sync_error_google_off">Ứng dụng này chưa bật đăng nhập bằng Google.</string>
     <string name="settings_backup_include_passwords">Bao gồm mật khẩu</string>
+    <string name="settings_player_volume_reset">Đặt lại âm lượng trình phát</string>
+    <string name="settings_player_volume_normal" formatted="false">Bình thường: 100%, không tăng âm</string>
+    <string name="settings_player_volume_now">Hiện tại %1$d%%, tăng +%2$d dB. Chọn để quay về 100%% không tăng âm.</string>
+    <string name="settings_player_dimmer_reset">Đặt lại giảm sáng hình ảnh</string>
+    <string name="settings_player_dimmer_normal">Giảm sáng đang tắt</string>
+    <string name="settings_player_dimmer_now">Mức giảm sáng %1$d trên 4. Chọn để tắt.</string>
 </resources>

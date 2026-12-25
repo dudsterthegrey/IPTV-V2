@@ -134,6 +134,7 @@ class PlayerPreferencesCoordinator @Inject constructor(
     }
 
     internal val playerBrightnessPercent get() = preferencesRepository.playerBrightnessPercent
+    internal val playerDimmerLevel get() = preferencesRepository.playerDimmerLevel
 
     internal val playerIgnoreVideoColorInfo get() = preferencesRepository.playerIgnoreVideoColorInfo
 
@@ -149,6 +150,10 @@ class PlayerPreferencesCoordinator @Inject constructor(
 
     internal suspend fun setPlayerIgnoreDolbyVision(enabled: Boolean) {
         preferencesRepository.setPlayerIgnoreDolbyVision(enabled)
+    }
+
+    internal suspend fun setPlayerDimmerLevel(level: Int) {
+        preferencesRepository.setPlayerDimmerLevel(level)
     }
 
     internal suspend fun setPlayerBrightnessPercent(percent: Int) {

@@ -50,4 +50,12 @@
     <string name="player_volume_mute">I-mute</string>
     <string name="player_volume_unmute">I-unmute</string>
     <string name="player_volume_app_hint" formatted="false">Ang volume ng app, naka-save para sa bawat pelikula, palabas at channel. Lampas sa 100%, pinalalakas ng app ang mahinang tunog.</string>
+    <string name="player_dimmer_title">Dimmer</string>
+    <string name="player_dimmer_hint">Pinalalambot ang maliliwanag na eksena habang malinaw pa rin ang madidilim na detalye. Nananatiling naka-on sa bawat stream hanggang baguhin mo.</string>
+    <string name="player_dimmer_off">Naka-off</string>
+    <string name="player_dimmer_low">Mababa</string>
+    <string name="player_dimmer_medium">Katamtaman</string>
+    <string name="player_dimmer_high">Mataas</string>
+    <string name="player_dimmer_max">Pinakamataas</string>
+    <string name="player_dimmer_value">Dimmer: %1$s</string>
 </resources>

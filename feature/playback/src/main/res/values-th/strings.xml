@@ -50,4 +50,12 @@
     <string name="player_volume_mute">ปิดเสียง</string>
     <string name="player_volume_unmute">เปิดเสียง</string>
     <string name="player_volume_app_hint" formatted="false">ระดับเสียงของแอป ซึ่งจำไว้สำหรับทุกภาพยนตร์ รายการ และช่อง เมื่อเกิน 100% แอปจะขยายเสียงที่เบา</string>
+    <string name="player_dimmer_title">ลดแสง</string>
+    <string name="player_dimmer_hint">ลดความจ้าของฉากสว่าง โดยยังคงรายละเอียดในส่วนมืดไว้ชัดเจน เปิดใช้ต่อทุกสตรีมจนกว่าคุณจะเปลี่ยน</string>
+    <string name="player_dimmer_off">ปิด</string>
+    <string name="player_dimmer_low">ต่ำ</string>
+    <string name="player_dimmer_medium">ปานกลาง</string>
+    <string name="player_dimmer_high">สูง</string>
+    <string name="player_dimmer_max">สูงสุด</string>
+    <string name="player_dimmer_value">ลดแสง: %1$s</string>
 </resources>

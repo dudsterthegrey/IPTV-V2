@@ -1020,4 +1020,10 @@
     <string name="settings_cloud_sync_google_expired">QR 碼已過期。請顯示新的 QR 碼再試一次。</string>
     <string name="settings_cloud_sync_error_google_off">此應用程式尚未開啟 Google 登入。</string>
     <string name="settings_backup_include_passwords">包含密碼</string>
+    <string name="settings_player_volume_reset">重設播放器音量</string>
+    <string name="settings_player_volume_normal" formatted="false">正常：100%，無增強</string>
+    <string name="settings_player_volume_now">目前 %1$d%%，增強 +%2$d dB。選擇即可恢復為 100%% 且無增強。</string>
+    <string name="settings_player_dimmer_reset">重設畫面調暗</string>
+    <string name="settings_player_dimmer_normal">調暗已關閉</string>
+    <string name="settings_player_dimmer_now">調暗等級 %1$d/4。選擇即可關閉。</string>
 </resources>

@@ -50,4 +50,12 @@
     <string name="player_volume_mute">השתקה</string>
     <string name="player_volume_unmute">ביטול השתקה</string>
     <string name="player_volume_app_hint" formatted="false">עוצמת הקול של האפליקציה, נשמרת לכל סרט, סדרה וערוץ. מעל 100%, האפליקציה מגבירה צליל שקט.</string>
+    <string name="player_dimmer_title">עמעום</string>
+    <string name="player_dimmer_hint">מרכך סצנות בהירות ושומר על פרטים כהים ברורים. נשאר פעיל לכל שידור עד שתשנה אותו.</string>
+    <string name="player_dimmer_off">כבוי</string>
+    <string name="player_dimmer_low">נמוך</string>
+    <string name="player_dimmer_medium">בינוני</string>
+    <string name="player_dimmer_high">גבוה</string>
+    <string name="player_dimmer_max">מרבי</string>
+    <string name="player_dimmer_value">עמעום: %1$s</string>
 </resources>

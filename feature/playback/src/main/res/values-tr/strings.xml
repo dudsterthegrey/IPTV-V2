@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Sessize al</string>
     <string name="player_volume_unmute">Sesi aç (sessizden)</string>
     <string name="player_volume_app_hint" formatted="false">Uygulamanın ses düzeyi; her film, dizi ve kanal için saklanır. %100’ün üstünde uygulama kısık sesi güçlendirir.</string>
+    <string name="player_dimmer_title">Karartıcı</string>
+    <string name="player_dimmer_hint">Parlak sahneleri yumuşatır, karanlık ayrıntıları net tutar. Siz değiştirene kadar her yayında açık kalır.</string>
+    <string name="player_dimmer_off">Kapalı</string>
+    <string name="player_dimmer_low">Düşük</string>
+    <string name="player_dimmer_medium">Orta</string>
+    <string name="player_dimmer_high">Yüksek</string>
+    <string name="player_dimmer_max">En yüksek</string>
+    <string name="player_dimmer_value">Karartıcı: %1$s</string>
 </resources>

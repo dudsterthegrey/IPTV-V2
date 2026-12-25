@@ -1025,4 +1025,10 @@
     <string name="settings_cloud_sync_google_expired">Kode kedaluwarsa. Tampilkan yang baru untuk mencoba lagi.</string>
     <string name="settings_cloud_sync_error_google_off">Masuk dengan Google belum diaktifkan untuk aplikasi ini.</string>
     <string name="settings_backup_include_passwords">Sertakan kata sandi</string>
+    <string name="settings_player_volume_reset">Atur ulang volume pemutar</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: 100%, tanpa penguatan</string>
+    <string name="settings_player_volume_now">Sekarang %1$d%%, penguatan +%2$d dB. Pilih untuk kembali ke 100%% tanpa penguatan.</string>
+    <string name="settings_player_dimmer_reset">Atur ulang peredup gambar</string>
+    <string name="settings_player_dimmer_normal">Peredup mati</string>
+    <string name="settings_player_dimmer_now">Level peredup %1$d dari 4. Pilih untuk mematikannya.</string>
 </resources>

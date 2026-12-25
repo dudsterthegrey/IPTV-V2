@@ -1037,4 +1037,10 @@
     <string name="settings_cloud_sync_google_expired">انتهت صلاحية الرمز. اعرض رمزًا جديدًا للمحاولة مرة أخرى.</string>
     <string name="settings_cloud_sync_error_google_off">لم يتم تفعيل تسجيل الدخول باستخدام Google لهذا التطبيق بعد.</string>
     <string name="settings_backup_include_passwords">تضمين كلمات المرور</string>
+    <string name="settings_player_volume_reset">إعادة ضبط صوت المشغّل</string>
+    <string name="settings_player_volume_normal" formatted="false">عادي: 100%، بلا تعزيز</string>
+    <string name="settings_player_volume_now">الآن %1$d%%، تعزيز +%2$d dB. اختر للعودة إلى 100%% بلا تعزيز.</string>
+    <string name="settings_player_dimmer_reset">إعادة ضبط معتّم الصورة</string>
+    <string name="settings_player_dimmer_normal">المعتّم متوقف</string>
+    <string name="settings_player_dimmer_now">مستوى المعتّم %1$d من 4. اختر لإيقافه.</string>
 </resources>

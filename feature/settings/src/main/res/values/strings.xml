@@ -1100,4 +1100,10 @@
     <string name="settings_cloud_sync_google_expired">The code expired. Show a new one to try again.</string>
     <string name="settings_cloud_sync_error_google_off">Google sign-in isn\'t turned on for this app yet.</string>
     <string name="settings_backup_include_passwords">Include passwords</string>
+    <string name="settings_player_volume_reset">Reset player volume</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: 100%, no boost</string>
+    <string name="settings_player_volume_now">Now %1$d%%, boost +%2$d dB. Select to return to 100%% with no boost.</string>
+    <string name="settings_player_dimmer_reset">Reset picture dimmer</string>
+    <string name="settings_player_dimmer_normal">Dimmer is off</string>
+    <string name="settings_player_dimmer_now">Dimmer level %1$d of 4. Select to turn it off.</string>
 </resources>

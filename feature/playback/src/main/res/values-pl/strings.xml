@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Wycisz</string>
     <string name="player_volume_unmute">Wyłącz wyciszenie</string>
     <string name="player_volume_app_hint" formatted="false">Głośność aplikacji, zapamiętana dla każdego filmu, serialu i kanału. Powyżej 100% aplikacja wzmacnia cichy dźwięk.</string>
+    <string name="player_dimmer_title">Przyciemnianie</string>
+    <string name="player_dimmer_hint">Łagodzi jasne sceny, zachowując wyraźne szczegóły w ciemnych partiach. Pozostaje włączone dla każdego strumienia, dopóki go nie zmienisz.</string>
+    <string name="player_dimmer_off">Wył.</string>
+    <string name="player_dimmer_low">Niskie</string>
+    <string name="player_dimmer_medium">Średnie</string>
+    <string name="player_dimmer_high">Wysokie</string>
+    <string name="player_dimmer_max">Maksymalne</string>
+    <string name="player_dimmer_value">Przyciemnianie: %1$s</string>
 </resources>

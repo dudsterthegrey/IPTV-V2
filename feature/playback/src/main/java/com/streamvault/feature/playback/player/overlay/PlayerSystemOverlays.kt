@@ -1067,6 +1067,94 @@ fun PlayerBrightnessDialog(
 }
 
 @Composable
+fun PlayerDimmerDialog(
+    visible: Boolean,
+    levels: List<Int>,
+    selectedLevel: Int,
+    onDismiss: () -> Unit,
+    onSelectLevel: (Int) -> Unit
+) {
+    if (!visible) return
+
+    val selectedFocusRequester = remember { FocusRequester() }
+    val focusTarget = levels.firstOrNull { it == selectedLevel } ?: levels.first()
+
+    LaunchedEffect(visible) {
+        selectedFocusRequester.requestFocusSafely(
+            tag = "PlayerDimmerDialog",
+            target = "Selected dimmer level"
+        )
+    }
+
+    Dialog(
+        onDismissRequest = onDismiss,
+        properties = DialogProperties(usePlatformDefaultWidth = false)
+    ) {
+        // No dimming behind this dialog, so the dimmer can be judged while choosing.
+        val dialogWindow = (androidx.compose.ui.platform.LocalView.current.parent as?
+            androidx.compose.ui.window.DialogWindowProvider)?.window
+        LaunchedEffect(dialogWindow) { dialogWindow?.setDimAmount(0f) }
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .clickable(onClick = onDismiss),
+            contentAlignment = Alignment.CenterEnd
+        ) {
+            Column(
+                modifier = Modifier
+                    .padding(end = 48.dp)
+                    .widthIn(min = 280.dp, max = 360.dp)
+                    .background(SurfaceElevated, RoundedCornerShape(12.dp))
+                    .padding(24.dp)
+                    .onPreviewKeyEvent { event ->
+                        if (event.nativeKeyEvent.action != KeyEvent.ACTION_DOWN) return@onPreviewKeyEvent false
+                        when (event.nativeKeyEvent.keyCode) {
+                            KeyEvent.KEYCODE_DPAD_UP,
+                            KeyEvent.KEYCODE_DPAD_DOWN,
+                            KeyEvent.KEYCODE_DPAD_LEFT,
+                            KeyEvent.KEYCODE_DPAD_RIGHT,
+                            KeyEvent.KEYCODE_DPAD_CENTER,
+                            KeyEvent.KEYCODE_ENTER,
+                            KeyEvent.KEYCODE_NUMPAD_ENTER,
+                            KeyEvent.KEYCODE_BACK -> false
+                            else -> true
+                        }
+                    }
+            ) {
+                Text(
+                    text = stringResource(R.string.player_dimmer_title),
+                    style = MaterialTheme.typography.titleLarge,
+                    color = Color.White,
+                    modifier = Modifier.padding(bottom = 6.dp)
+                )
+                Text(
+                    text = stringResource(R.string.player_dimmer_hint),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = Color.White.copy(alpha = 0.7f),
+                    modifier = Modifier.padding(bottom = 14.dp)
+                )
+
+                LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    items(levels, key = { it }) { level ->
+                        TrackSelectionItem(
+                            name = stringResource(com.streamvault.feature.playback.player.dimmerLevelLabelRes(level)),
+                            isSelected = level == selectedLevel,
+                            // Selecting previews immediately; the dialog stays open to compare.
+                            onClick = { onSelectLevel(level) },
+                            modifier = if (level == focusTarget) {
+                                Modifier.focusRequester(selectedFocusRequester)
+                            } else {
+                                Modifier
+                            }
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
 fun PlayerSleepTimerDialog(
     visible: Boolean,
     title: String,

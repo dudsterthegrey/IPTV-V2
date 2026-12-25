@@ -12,6 +12,7 @@ import com.streamvault.feature.playback.player.overlay.ChannelVariantSelectionDi
 import com.streamvault.feature.playback.player.overlay.PlayerAudioVideoOffsetDialog
 import com.streamvault.feature.playback.player.overlay.PlayerEpisodeSelectionDialog
 import com.streamvault.feature.playback.player.overlay.PlayerBrightnessDialog
+import com.streamvault.feature.playback.player.overlay.PlayerDimmerDialog
 import com.streamvault.feature.playback.player.overlay.PlayerSleepTimerDialog
 import com.streamvault.feature.playback.player.overlay.PlayerSpeedSelectionDialog
 import com.streamvault.feature.playback.player.overlay.PlayerSubtitleOffsetDialog
@@ -62,6 +63,7 @@ internal fun PlayerControlsModalHost(
     showBrightnessSelection: Boolean = false,
     showStreamQuick: Boolean = false,
     showVolumeSelection: Boolean = false,
+    showDimmerSelection: Boolean = false,
     showStreamSelection: Boolean = false,
     onOpenStreamSelection: () -> Unit = {},
     showStopPlaybackTimerDialog: Boolean,
@@ -266,6 +268,16 @@ internal fun PlayerControlsModalHost(
             channel = currentChannel,
             onDismiss = onDismissModal,
             onSelectVariant = viewModel::selectLiveVariant
+        )
+    }
+    if (!isInPictureInPictureMode && showDimmerSelection) {
+        val dimmerLevel by viewModel.playerDimmerLevel().collectAsStateWithLifecycle(initialValue = 0)
+        PlayerDimmerDialog(
+            visible = true,
+            levels = PLAYER_DIMMER_LEVELS,
+            selectedLevel = dimmerLevel,
+            onDismiss = onDismissModal,
+            onSelectLevel = viewModel::setPlayerDimmerLevel
         )
     }
     if (!isInPictureInPictureMode && showVolumeSelection) {

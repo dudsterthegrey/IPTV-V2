@@ -1025,4 +1025,10 @@
     <string name="settings_cloud_sync_google_expired">De code is verlopen. Toon een nieuwe om het opnieuw te proberen.</string>
     <string name="settings_cloud_sync_error_google_off">Inloggen met Google staat nog niet aan voor deze app.</string>
     <string name="settings_backup_include_passwords">Wachtwoorden opnemen</string>
+    <string name="settings_player_volume_reset">Spelervolume resetten</string>
+    <string name="settings_player_volume_normal" formatted="false">Normaal: 100%, geen versterking</string>
+    <string name="settings_player_volume_now">Nu %1$d%%, versterking +%2$d dB. Selecteer om terug te gaan naar 100%% zonder versterking.</string>
+    <string name="settings_player_dimmer_reset">Beelddimmer resetten</string>
+    <string name="settings_player_dimmer_normal">Dimmer staat uit</string>
+    <string name="settings_player_dimmer_now">Dimmerniveau %1$d van 4. Selecteer om hem uit te zetten.</string>
 </resources>

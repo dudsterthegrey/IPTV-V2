@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Исклучи звук</string>
     <string name="player_volume_unmute">Вклучи звук</string>
     <string name="player_volume_app_hint" formatted="false">Јачината на звукот на апликацијата, зачувана за секој филм, серија и канал. Над 100% апликацијата го засилува тивкиот звук.</string>
+    <string name="player_dimmer_title">Затемнувач</string>
+    <string name="player_dimmer_hint">Ги ублажува светлите сцени, а деталите во темнината остануваат јасни. Останува вклучен за секој пренос додека не го смените.</string>
+    <string name="player_dimmer_off">Исклучено</string>
+    <string name="player_dimmer_low">Ниско</string>
+    <string name="player_dimmer_medium">Средно</string>
+    <string name="player_dimmer_high">Високо</string>
+    <string name="player_dimmer_max">Максимално</string>
+    <string name="player_dimmer_value">Затемнувач: %1$s</string>
 </resources>

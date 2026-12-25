@@ -6,6 +6,7 @@ import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.BrightnessMedium
 import androidx.compose.material.icons.filled.VolumeUp
+import androidx.compose.material.icons.filled.Brightness4
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -66,6 +67,8 @@ internal fun VodPlaybackSettingsSheet(
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit = {},
     onOpenVolume: () -> Unit = {},
+    onOpenDimmer: () -> Unit = {},
+    dimmerLevel: Int = 0,
     volumeLabel: String = "",
     brightnessPercent: Int = com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL,
     colorFixEnabled: Boolean = false,
@@ -115,6 +118,13 @@ internal fun VodPlaybackSettingsSheet(
                 "volume",
                 volumeLabel.ifBlank { stringResource(R.string.player_volume_title) },
                 onClick = onOpenVolume
+            )
+        )
+        add(
+            VodSettingsAction(
+                "dimmer",
+                stringResource(R.string.player_dimmer_value, stringResource(dimmerLevelLabelRes(dimmerLevel))),
+                onClick = onOpenDimmer
             )
         )
         add(
@@ -270,6 +280,7 @@ private fun vodSettingsIcon(id: String, isMuted: Boolean): ImageVector = when (i
     "speed" -> Icons.Default.Speed
     "brightness" -> Icons.Default.BrightnessMedium
     "volume" -> Icons.Default.VolumeUp
+    "dimmer" -> Icons.Default.Brightness4
     "color_fix" -> Icons.Default.Palette
     "diagnostics" -> Icons.Default.Info
     "streams" -> Icons.Default.SwapHoriz

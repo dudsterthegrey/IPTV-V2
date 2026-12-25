@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Bisukan</string>
     <string name="player_volume_unmute">Bunyikan</string>
     <string name="player_volume_app_hint" formatted="false">Volume aplikasi, tersimpan untuk setiap film, acara, dan saluran. Di atas 100%, aplikasi menguatkan suara pelan.</string>
+    <string name="player_dimmer_title">Peredup</string>
+    <string name="player_dimmer_hint">Melembutkan adegan terang sambil menjaga detail gelap tetap jelas. Tetap aktif untuk setiap siaran sampai Anda mengubahnya.</string>
+    <string name="player_dimmer_off">Mati</string>
+    <string name="player_dimmer_low">Rendah</string>
+    <string name="player_dimmer_medium">Sedang</string>
+    <string name="player_dimmer_high">Tinggi</string>
+    <string name="player_dimmer_max">Maksimum</string>
+    <string name="player_dimmer_value">Peredup: %1$s</string>
 </resources>

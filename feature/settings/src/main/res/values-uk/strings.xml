@@ -1031,4 +1031,10 @@
     <string name="settings_cloud_sync_google_expired">Термін дії коду минув. Покажіть новий, щоб спробувати ще раз.</string>
     <string name="settings_cloud_sync_error_google_off">Вхід через Google для цього застосунку ще не ввімкнено.</string>
     <string name="settings_backup_include_passwords">Включити паролі</string>
+    <string name="settings_player_volume_reset">Скинути гучність плеєра</string>
+    <string name="settings_player_volume_normal" formatted="false">Звичайна: 100%, без підсилення</string>
+    <string name="settings_player_volume_now">Зараз %1$d%%, підсилення +%2$d дБ. Виберіть, щоб повернути 100%% без підсилення.</string>
+    <string name="settings_player_dimmer_reset">Скинути затемнення зображення</string>
+    <string name="settings_player_dimmer_normal">Затемнення вимкнено</string>
+    <string name="settings_player_dimmer_now">Рівень затемнення %1$d з 4. Виберіть, щоб вимкнути.</string>
 </resources>

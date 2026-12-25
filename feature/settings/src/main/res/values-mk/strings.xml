@@ -1023,4 +1023,10 @@
     <string name="settings_cloud_sync_google_expired">Кодот истече. Прикажете нов за повторен обид.</string>
     <string name="settings_cloud_sync_error_google_off">Најавата со Google сè уште не е вклучена за оваа апликација.</string>
     <string name="settings_backup_include_passwords">Вклучи лозинки</string>
+    <string name="settings_player_volume_reset">Ресетирај ја јачината на плеерот</string>
+    <string name="settings_player_volume_normal" formatted="false">Нормално: 100%, без засилување</string>
+    <string name="settings_player_volume_now">Сега %1$d%%, засилување +%2$d dB. Изберете за враќање на 100%% без засилување.</string>
+    <string name="settings_player_dimmer_reset">Ресетирај го затемнувачот на сликата</string>
+    <string name="settings_player_dimmer_normal">Затемнувачот е исклучен</string>
+    <string name="settings_player_dimmer_now">Ниво на затемнување %1$d од 4. Изберете за да го исклучите.</string>
 </resources>

@@ -459,6 +459,17 @@ public fun LazyListScope.settingsPlaybackSection(
                     modifier = if (targetItemId == "vod.http_protocol") targetFocusModifier else Modifier,)
             }
             if (page == null || page == SettingsPage.GENERAL) {
+                val playerDimmerLevel by viewModel.playerDimmerLevel.collectAsStateWithLifecycle()
+                ClickableSettingsRow(
+                    label = stringResource(R.string.settings_player_dimmer_reset),
+                    value = if (playerDimmerLevel == 0) {
+                        stringResource(R.string.settings_player_dimmer_normal)
+                    } else {
+                        stringResource(R.string.settings_player_dimmer_now, playerDimmerLevel)
+                    },
+                    onClick = viewModel::resetPlayerDimmer
+                ,
+                    modifier = if (targetItemId == "playback.dimmer_reset") targetFocusModifier else Modifier,)
                 SwitchSettingsRow(
                     label = stringResource(R.string.settings_refresh_rate_matching),
                     value = stringResource(R.string.settings_refresh_rate_matching_description),
@@ -709,6 +720,18 @@ public fun LazyListScope.settingsPlaybackSection(
                     onClick = viewModel::cyclePlayerVolumeBoost
                 ,
                     modifier = if (targetItemId == "playback.volume_boost") targetFocusModifier else Modifier,)
+                val playerVolumePercent by viewModel.playerAppVolumePercent.collectAsStateWithLifecycle()
+                val playerMuted by viewModel.playerMuted.collectAsStateWithLifecycle()
+                ClickableSettingsRow(
+                    label = stringResource(R.string.settings_player_volume_reset),
+                    value = if (playerVolumePercent >= 100 && volumeBoostDb == 0 && !playerMuted) {
+                        stringResource(R.string.settings_player_volume_normal)
+                    } else {
+                        stringResource(R.string.settings_player_volume_now, playerVolumePercent, volumeBoostDb)
+                    },
+                    onClick = viewModel::resetPlayerVolume
+                ,
+                    modifier = if (targetItemId == "playback.volume_reset") targetFocusModifier else Modifier,)
                 SwitchSettingsRow(
                     label = stringResource(R.string.settings_audio_video_sync_enabled),
                     value = stringResource(R.string.settings_audio_video_sync_enabled_subtitle),

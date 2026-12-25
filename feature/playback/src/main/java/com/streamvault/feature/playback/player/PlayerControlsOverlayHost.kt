@@ -70,6 +70,7 @@ internal fun PlayerControlsOverlayHost(
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit = {},
     onOpenVolume: () -> Unit = {},
+    onOpenDimmer: () -> Unit = {},
     onOpenStreams: () -> Unit = {},
     onOpenStreamSelection: () -> Unit = {},
     onOpenStopPlaybackTimer: () -> Unit,
@@ -120,6 +121,7 @@ internal fun PlayerControlsOverlayHost(
     val colorFixEnabled by viewModel.playerColorFixEnabled().collectAsStateWithLifecycle(initialValue = false)
     val dolbyVisionDisabled by viewModel.playerDolbyVisionDisabled().collectAsStateWithLifecycle(initialValue = false)
     val volumeState by viewModel.volumeState.collectAsStateWithLifecycle()
+    val dimmerLevel by viewModel.playerDimmerLevel().collectAsStateWithLifecycle(initialValue = 0)
     val currentSeriesSeasons = remember(currentSeries) {
         currentSeries?.seasons.sanitizedForPlayer()
     }
@@ -184,6 +186,7 @@ internal fun PlayerControlsOverlayHost(
             showStreamsAction = viewModel.supportsStreamChoice(),
             onOpenStreams = onOpenStreams,
             onOpenVolume = onOpenVolume,
+            onOpenDimmer = onOpenDimmer,
             onMarkIntroEnd = {
                 if (viewModel.markIntroEnd()) {
                     android.widget.Toast.makeText(context, introEndSavedMessage, android.widget.Toast.LENGTH_SHORT).show()
@@ -223,8 +226,10 @@ internal fun PlayerControlsOverlayHost(
                 onOpenPlaybackSpeed = onOpenPlaybackSpeed,
                 onOpenBrightness = onOpenBrightness,
                 onOpenVolume = onOpenVolume,
+                onOpenDimmer = onOpenDimmer,
                 brightnessPercent = brightnessPercent,
                 volumeLabel = playerVolumeLabel(volumeState),
+                dimmerLevel = dimmerLevel,
                 showStreamsAction = viewModel.supportsStreamChoice(),
                 onOpenStreams = onOpenStreamSelection,
                 colorFixEnabled = colorFixEnabled,
@@ -300,6 +305,7 @@ internal fun PlayerControlsOverlayHost(
             onOpenPlaybackSpeed = onOpenPlaybackSpeed,
             onOpenBrightness = onOpenBrightness,
             onOpenVolume = onOpenVolume,
+            onOpenDimmer = onOpenDimmer,
             colorFixEnabled = colorFixEnabled,
             onToggleColorFix = viewModel::toggleColorFix,
             onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,

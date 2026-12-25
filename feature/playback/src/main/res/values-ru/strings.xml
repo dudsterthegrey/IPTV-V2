@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Выключить звук</string>
     <string name="player_volume_unmute">Включить звук</string>
     <string name="player_volume_app_hint" formatted="false">Громкость приложения сохраняется для каждого фильма, сериала и канала. Выше 100% приложение усиливает тихий звук.</string>
+    <string name="player_dimmer_title">Затемнение</string>
+    <string name="player_dimmer_hint">Смягчает яркие сцены, сохраняя чёткость деталей в тени. Остаётся включённым для всех трансляций, пока вы его не измените.</string>
+    <string name="player_dimmer_off">Выкл.</string>
+    <string name="player_dimmer_low">Слабое</string>
+    <string name="player_dimmer_medium">Среднее</string>
+    <string name="player_dimmer_high">Сильное</string>
+    <string name="player_dimmer_max">Максимальное</string>
+    <string name="player_dimmer_value">Затемнение: %1$s</string>
 </resources>

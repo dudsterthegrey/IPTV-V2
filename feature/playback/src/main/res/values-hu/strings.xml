@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Némítás</string>
     <string name="player_volume_unmute">Némítás feloldása</string>
     <string name="player_volume_app_hint" formatted="false">Az alkalmazás hangereje, amely minden filmnél, sorozatnál és csatornánál megmarad. 100% felett az alkalmazás felerősíti a halk hangot.</string>
+    <string name="player_dimmer_title">Fénytompító</string>
+    <string name="player_dimmer_hint">Tompítja a világos jeleneteket, a sötét részletek tiszták maradnak. Minden adásnál bekapcsolva marad, amíg meg nem változtatod.</string>
+    <string name="player_dimmer_off">Ki</string>
+    <string name="player_dimmer_low">Alacsony</string>
+    <string name="player_dimmer_medium">Közepes</string>
+    <string name="player_dimmer_high">Magas</string>
+    <string name="player_dimmer_max">Maximális</string>
+    <string name="player_dimmer_value">Fénytompító: %1$s</string>
 </resources>

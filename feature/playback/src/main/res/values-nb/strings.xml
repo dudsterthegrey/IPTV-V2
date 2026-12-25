@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Demp</string>
     <string name="player_volume_unmute">Slå på lyd</string>
     <string name="player_volume_app_hint" formatted="false">Appens volum, lagret for hver film, serie og kanal. Over 100 % forsterker appen svak lyd.</string>
+    <string name="player_dimmer_title">Demper</string>
+    <string name="player_dimmer_hint">Demper lyse scener og beholder detaljer i mørke partier. Forblir på for alle strømmer til du endrer den.</string>
+    <string name="player_dimmer_off">Av</string>
+    <string name="player_dimmer_low">Lav</string>
+    <string name="player_dimmer_medium">Middels</string>
+    <string name="player_dimmer_high">Høy</string>
+    <string name="player_dimmer_max">Maksimal</string>
+    <string name="player_dimmer_value">Demper: %1$s</string>
 </resources>

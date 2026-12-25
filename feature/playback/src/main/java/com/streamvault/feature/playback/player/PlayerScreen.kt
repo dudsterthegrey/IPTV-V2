@@ -820,6 +820,17 @@ fun PlayerScreen(
             )
         }
 
+        // Dimmer: a dark grey layer that lowers glare but keeps dark detail (see PlayerDimmerActions).
+        val dimmerLevel by viewModel.playerDimmerLevel().collectAsStateWithLifecycle(initialValue = 0)
+        if (dimmerLevel > 0) {
+            val grey = PLAYER_DIMMER_LAYER_GREY
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .background(Color(grey, grey, grey, dimmerLayerAlpha(dimmerLevel)))
+            )
+        }
+
         if (backButtonPlacement == PlayerBackButtonPlacement.STANDALONE) {
             PlayerBackButton(
                 onClick = onBack,
@@ -969,6 +980,7 @@ fun PlayerScreen(
             onOpenVideoTracks = { modalState = modalState.open(PlayerModal.TrackSelection(TrackType.VIDEO)) },
             onOpenPlaybackSpeed = { modalState = modalState.open(PlayerModal.SpeedSelection) },
             onOpenBrightness = { modalState = modalState.open(PlayerModal.BrightnessSelection) },
+            onOpenDimmer = { modalState = modalState.open(PlayerModal.DimmerSelection) },
             onOpenVolume = {
                 viewModel.refreshVolumeState()
                 modalState = modalState.open(PlayerModal.VolumeSelection)
@@ -1157,6 +1169,7 @@ fun PlayerScreen(
             showBrightnessSelection = modalState.showBrightnessSelection,
             showStreamQuick = modalState.showStreamQuick,
             showVolumeSelection = modalState.showVolumeSelection,
+            showDimmerSelection = modalState.showDimmerSelection,
             showStreamSelection = modalState.showStreamSelection,
             onOpenStreamSelection = {
                 viewModel.loadStreamOptions()

@@ -62,6 +62,12 @@ internal object PreferenceBackupRegistry {
         "download_tree_uri",
         // Depends on this TV's speakers.
         "player_volume_boost_db",
+        "player_app_volume_percent",
+        // Depend on this TV's screen and decoders.
+        "player_brightness_percent",
+        "player_dimmer_level",
+        "player_ignore_video_color_info",
+        "player_ignore_dolby_vision",
     )
     private val runtimeStorageKeys = setOf(
         "parental_v2_migrated", "parental_pin", "live_variant_observations", "vod_variant_observations",

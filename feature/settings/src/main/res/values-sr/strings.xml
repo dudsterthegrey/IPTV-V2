@@ -1026,4 +1026,10 @@
     <string name="settings_cloud_sync_google_expired">Кôд је истекао. Прикажите нови да бисте покушали поново.</string>
     <string name="settings_cloud_sync_error_google_off">Пријава преко Google-а још није укључена за ову апликацију.</string>
     <string name="settings_backup_include_passwords">Укључи лозинке</string>
+    <string name="settings_player_volume_reset">Ресетуј јачину звука плејера</string>
+    <string name="settings_player_volume_normal" formatted="false">Нормално: 100%, без појачања</string>
+    <string name="settings_player_volume_now">Сада %1$d%%, појачање +%2$d dB. Изаберите за повратак на 100%% без појачања.</string>
+    <string name="settings_player_dimmer_reset">Ресетуј пригушивач слике</string>
+    <string name="settings_player_dimmer_normal">Пригушивач је искључен</string>
+    <string name="settings_player_dimmer_now">Ниво пригушивача %1$d од 4. Изаберите да га искључите.</string>
 </resources>

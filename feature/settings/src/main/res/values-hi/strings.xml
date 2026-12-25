@@ -1023,4 +1023,10 @@
     <string name="settings_cloud_sync_google_expired">कोड की समय-सीमा खत्म हो गई। फिर से कोशिश करने के लिए नया कोड दिखाएँ।</string>
     <string name="settings_cloud_sync_error_google_off">इस ऐप के लिए Google साइन-इन अभी चालू नहीं है।</string>
     <string name="settings_backup_include_passwords">पासवर्ड शामिल करें</string>
+    <string name="settings_player_volume_reset">प्लेयर वॉल्यूम रीसेट करें</string>
+    <string name="settings_player_volume_normal" formatted="false">सामान्य: 100%, कोई बूस्ट नहीं</string>
+    <string name="settings_player_volume_now">अभी %1$d%%, बूस्ट +%2$d dB। बिना बूस्ट के 100%% पर लौटने के लिए चुनें।</string>
+    <string name="settings_player_dimmer_reset">पिक्चर डिमर रीसेट करें</string>
+    <string name="settings_player_dimmer_normal">डिमर बंद है</string>
+    <string name="settings_player_dimmer_now">डिमर स्तर 4 में से %1$d। बंद करने के लिए चुनें।</string>
 </resources>

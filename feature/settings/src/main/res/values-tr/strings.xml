@@ -1025,4 +1025,10 @@
     <string name="settings_cloud_sync_google_expired">Kodun süresi doldu. Tekrar denemek için yenisini gösterin.</string>
     <string name="settings_cloud_sync_error_google_off">Bu uygulama için Google ile oturum açma henüz açık değil.</string>
     <string name="settings_backup_include_passwords">Şifreleri dahil et</string>
+    <string name="settings_player_volume_reset">Oynatıcı ses düzeyini sıfırla</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: %100, güçlendirme yok</string>
+    <string name="settings_player_volume_now">Şu an %%%1$d, güçlendirme +%2$d dB. Güçlendirmesiz %%100 değerine dönmek için seçin.</string>
+    <string name="settings_player_dimmer_reset">Görüntü karartıcıyı sıfırla</string>
+    <string name="settings_player_dimmer_normal">Karartıcı kapalı</string>
+    <string name="settings_player_dimmer_now">Karartıcı düzeyi %1$d / 4. Kapatmak için seçin.</string>
 </resources>

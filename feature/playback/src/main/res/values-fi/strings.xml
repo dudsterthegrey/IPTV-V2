@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Mykistä</string>
     <string name="player_volume_unmute">Poista mykistys</string>
     <string name="player_volume_app_hint" formatted="false">Sovelluksen äänenvoimakkuus, joka säilyy jokaisessa elokuvassa, sarjassa ja kanavassa. Yli 100 %:n sovellus vahvistaa hiljaista ääntä.</string>
+    <string name="player_dimmer_title">Himmennin</string>
+    <string name="player_dimmer_hint">Pehmentää kirkkaita kohtauksia ja pitää tummat yksityiskohdat selkeinä. Pysyy päällä jokaisessa lähetyksessä, kunnes muutat sitä.</string>
+    <string name="player_dimmer_off">Pois</string>
+    <string name="player_dimmer_low">Matala</string>
+    <string name="player_dimmer_medium">Keskitaso</string>
+    <string name="player_dimmer_high">Korkea</string>
+    <string name="player_dimmer_max">Suurin</string>
+    <string name="player_dimmer_value">Himmennin: %1$s</string>
 </resources>

@@ -1025,4 +1025,10 @@
     <string name="settings_cloud_sync_google_expired">Ο κωδικός έληξε. Εμφανίστε νέο για να δοκιμάσετε ξανά.</string>
     <string name="settings_cloud_sync_error_google_off">Η σύνδεση με Google δεν έχει ενεργοποιηθεί ακόμη για αυτή την εφαρμογή.</string>
     <string name="settings_backup_include_passwords">Συμπερίληψη κωδικών πρόσβασης</string>
+    <string name="settings_player_volume_reset">Επαναφορά έντασης αναπαραγωγής</string>
+    <string name="settings_player_volume_normal" formatted="false">Κανονική: 100%, χωρίς ενίσχυση</string>
+    <string name="settings_player_volume_now">Τώρα %1$d%%, ενίσχυση +%2$d dB. Επιλέξτε για επιστροφή σε 100%% χωρίς ενίσχυση.</string>
+    <string name="settings_player_dimmer_reset">Επαναφορά χαμηλώματος εικόνας</string>
+    <string name="settings_player_dimmer_normal">Το χαμήλωμα είναι ανενεργό</string>
+    <string name="settings_player_dimmer_now">Επίπεδο χαμηλώματος %1$d από 4. Επιλέξτε για απενεργοποίηση.</string>
 </resources>

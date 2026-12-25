@@ -59,4 +59,12 @@
     <string name="player_volume_mute">Mute</string>
     <string name="player_volume_unmute">Unmute</string>
     <string name="player_volume_app_hint" formatted="false">The app’s volume, kept for every movie, show and channel. Above 100%, the app boosts quiet sound.</string>
+    <string name="player_dimmer_title">Dimmer</string>
+    <string name="player_dimmer_hint">Softens bright scenes while keeping dark detail clear. Stays on for every stream until you change it.</string>
+    <string name="player_dimmer_off">Off</string>
+    <string name="player_dimmer_low">Low</string>
+    <string name="player_dimmer_medium">Medium</string>
+    <string name="player_dimmer_high">High</string>
+    <string name="player_dimmer_max">Maximum</string>
+    <string name="player_dimmer_value">Dimmer: %1$s</string>
 </resources>

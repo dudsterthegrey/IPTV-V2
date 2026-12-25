@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Redam</string>
     <string name="player_volume_unmute">Nyahredam</string>
     <string name="player_volume_app_hint" formatted="false">Kelantangan aplikasi, disimpan untuk setiap filem, rancangan dan saluran. Melebihi 100%, aplikasi menguatkan bunyi perlahan.</string>
+    <string name="player_dimmer_title">Pemalap</string>
+    <string name="player_dimmer_hint">Melembutkan adegan terang sambil mengekalkan butiran gelap yang jelas. Kekal aktif untuk setiap strim sehingga anda menukarnya.</string>
+    <string name="player_dimmer_off">Mati</string>
+    <string name="player_dimmer_low">Rendah</string>
+    <string name="player_dimmer_medium">Sederhana</string>
+    <string name="player_dimmer_high">Tinggi</string>
+    <string name="player_dimmer_max">Maksimum</string>
+    <string name="player_dimmer_value">Pemalap: %1$s</string>
 </resources>

@@ -345,6 +345,13 @@ Built and unit-tested, but not yet tried with real shows. Use the TV emulator (`
   stream on prepare. Past 100% it adds the loudness boost (3, 6, 10 dB); down removes boost first.
   It does not move the system volume: HDMI boxes pin it at maximum while reporting it adjustable,
   so lowering it did nothing (2.1.25).
+- Dimmer (`PlayerDimmerActions`, `PlayerDimmerDialog`): a button after Volume in the movie and
+  episode bar, Settings > Dimmer, and a Dimmer action after Volume in the live controls. Levels
+  Off, Low, Medium, High, Maximum (`player_dimmer_level`, saved for every stream). It draws a dark
+  grey layer rather than black, so highlights drop while blacks rise slightly and shadow detail
+  stays visible. Main Settings has "Reset player volume" (Audio: 100%, no boost, sound on) and
+  "Reset picture dimmer" (General). Brightness, dimmer, colour fix, Dolby Vision and app volume
+  are device-bound in `PreferenceBackupRegistry`, so backups don't carry them to another TV.
 - [ ] Optional: point the in-app updater (`APP_UPDATES_ENABLED`) at your own release feed
 
 ## Rules for every port

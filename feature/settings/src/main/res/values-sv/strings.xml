@@ -1025,4 +1025,10 @@
     <string name="settings_cloud_sync_google_expired">Koden har gått ut. Visa en ny för att försöka igen.</string>
     <string name="settings_cloud_sync_error_google_off">Inloggning med Google är inte aktiverad för den här appen än.</string>
     <string name="settings_backup_include_passwords">Inkludera lösenord</string>
+    <string name="settings_player_volume_reset">Återställ spelarens volym</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: 100 %, ingen förstärkning</string>
+    <string name="settings_player_volume_now">Nu %1$d %%, förstärkning +%2$d dB. Välj för att gå tillbaka till 100 %% utan förstärkning.</string>
+    <string name="settings_player_dimmer_reset">Återställ bilddimmer</string>
+    <string name="settings_player_dimmer_normal">Dimmern är av</string>
+    <string name="settings_player_dimmer_now">Dimmernivå %1$d av 4. Välj för att stänga av den.</string>
 </resources>

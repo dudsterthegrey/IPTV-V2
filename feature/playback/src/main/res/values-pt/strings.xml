@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Silenciar</string>
     <string name="player_volume_unmute">Ativar som</string>
     <string name="player_volume_app_hint" formatted="false">O volume do app, salvo para cada filme, série e canal. Acima de 100%, o app reforça sons baixos.</string>
+    <string name="player_dimmer_title">Atenuador</string>
+    <string name="player_dimmer_hint">Suaviza cenas claras mantendo nítidos os detalhes escuros. Fica ativo em todas as transmissões até você mudar.</string>
+    <string name="player_dimmer_off">Desligado</string>
+    <string name="player_dimmer_low">Baixo</string>
+    <string name="player_dimmer_medium">Médio</string>
+    <string name="player_dimmer_high">Alto</string>
+    <string name="player_dimmer_max">Máximo</string>
+    <string name="player_dimmer_value">Atenuador: %1$s</string>
 </resources>

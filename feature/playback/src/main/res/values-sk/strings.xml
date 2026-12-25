@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Stlmiť</string>
     <string name="player_volume_unmute">Zrušiť stlmenie</string>
     <string name="player_volume_app_hint" formatted="false">Hlasitosť aplikácie, uložená pre každý film, seriál aj kanál. Nad 100 % aplikácia zosilní tichý zvuk.</string>
+    <string name="player_dimmer_title">Stlmenie jasu</string>
+    <string name="player_dimmer_hint">Zjemní jasné scény a zachová detaily v tmavých častiach. Zostane zapnuté pre každý stream, kým ho nezmeníte.</string>
+    <string name="player_dimmer_off">Vypnuté</string>
+    <string name="player_dimmer_low">Nízke</string>
+    <string name="player_dimmer_medium">Stredné</string>
+    <string name="player_dimmer_high">Vysoké</string>
+    <string name="player_dimmer_max">Maximálne</string>
+    <string name="player_dimmer_value">Stlmenie jasu: %1$s</string>
 </resources>

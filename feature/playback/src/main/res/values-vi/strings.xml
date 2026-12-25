@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Tắt tiếng</string>
     <string name="player_volume_unmute">Bật tiếng</string>
     <string name="player_volume_app_hint" formatted="false">Âm lượng của ứng dụng, được giữ cho mọi phim, chương trình và kênh. Trên 100%, ứng dụng sẽ khuếch đại âm thanh nhỏ.</string>
+    <string name="player_dimmer_title">Giảm sáng</string>
+    <string name="player_dimmer_hint">Làm dịu cảnh sáng nhưng vẫn giữ rõ chi tiết vùng tối. Luôn bật cho mọi luồng cho đến khi bạn thay đổi.</string>
+    <string name="player_dimmer_off">Tắt</string>
+    <string name="player_dimmer_low">Thấp</string>
+    <string name="player_dimmer_medium">Vừa</string>
+    <string name="player_dimmer_high">Cao</string>
+    <string name="player_dimmer_max">Tối đa</string>
+    <string name="player_dimmer_value">Giảm sáng: %1$s</string>
 </resources>

@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Dempen</string>
     <string name="player_volume_unmute">Dempen opheffen</string>
     <string name="player_volume_app_hint" formatted="false">Het volume van de app, bewaard voor elke film, serie en zender. Boven 100% versterkt de app zacht geluid.</string>
+    <string name="player_dimmer_title">Dimmer</string>
+    <string name="player_dimmer_hint">Verzacht heldere scènes en houdt donkere details duidelijk. Blijft aan voor elke stream totdat je het wijzigt.</string>
+    <string name="player_dimmer_off">Uit</string>
+    <string name="player_dimmer_low">Laag</string>
+    <string name="player_dimmer_medium">Gemiddeld</string>
+    <string name="player_dimmer_high">Hoog</string>
+    <string name="player_dimmer_max">Maximaal</string>
+    <string name="player_dimmer_value">Dimmer: %1$s</string>
 </resources>

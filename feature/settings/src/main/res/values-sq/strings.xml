@@ -1023,4 +1023,10 @@
     <string name="settings_cloud_sync_google_expired">Kodi skadoi. Shfaqni një të ri për të provuar përsëri.</string>
     <string name="settings_cloud_sync_error_google_off">Hyrja me Google nuk është aktivizuar ende për këtë aplikacion.</string>
     <string name="settings_backup_include_passwords">Përfshi fjalëkalimet</string>
+    <string name="settings_player_volume_reset">Rivendos volumin e luajtësit</string>
+    <string name="settings_player_volume_normal" formatted="false">Normal: 100%, pa përforcim</string>
+    <string name="settings_player_volume_now">Tani %1$d%%, përforcim +%2$d dB. Zgjidh për t’u kthyer në 100%% pa përforcim.</string>
+    <string name="settings_player_dimmer_reset">Rivendos zbehësin e figurës</string>
+    <string name="settings_player_dimmer_normal">Zbehësi është joaktiv</string>
+    <string name="settings_player_dimmer_now">Niveli i zbehësit %1$d nga 4. Zgjidh për ta çaktivizuar.</string>
 </resources>

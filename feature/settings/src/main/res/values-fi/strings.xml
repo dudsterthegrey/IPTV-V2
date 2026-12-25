@@ -1025,4 +1025,10 @@
     <string name="settings_cloud_sync_google_expired">Koodi vanheni. Näytä uusi koodi ja yritä uudelleen.</string>
     <string name="settings_cloud_sync_error_google_off">Google-kirjautumista ei ole vielä otettu käyttöön tässä sovelluksessa.</string>
     <string name="settings_backup_include_passwords">Sisällytä salasanat</string>
+    <string name="settings_player_volume_reset">Palauta soittimen äänenvoimakkuus</string>
+    <string name="settings_player_volume_normal" formatted="false">Normaali: 100 %, ei vahvistusta</string>
+    <string name="settings_player_volume_now">Nyt %1$d %%, vahvistus +%2$d dB. Valitse palataksesi tasoon 100 %% ilman vahvistusta.</string>
+    <string name="settings_player_dimmer_reset">Palauta kuvan himmennin</string>
+    <string name="settings_player_dimmer_normal">Himmennin on pois</string>
+    <string name="settings_player_dimmer_now">Himmentimen taso %1$d/4. Valitse poistaaksesi sen käytöstä.</string>
 </resources>

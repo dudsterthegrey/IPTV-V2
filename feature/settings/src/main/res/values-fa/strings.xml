@@ -1023,4 +1023,10 @@
     <string name="settings_cloud_sync_google_expired">کد منقضی شد. برای تلاش دوباره کد جدیدی نمایش دهید.</string>
     <string name="settings_cloud_sync_error_google_off">ورود با Google هنوز برای این برنامه فعال نشده است.</string>
     <string name="settings_backup_include_passwords">شامل کردن رمزهای عبور</string>
+    <string name="settings_player_volume_reset">بازنشانی صدای پخش‌کننده</string>
+    <string name="settings_player_volume_normal" formatted="false">عادی: 100%، بدون تقویت</string>
+    <string name="settings_player_volume_now">اکنون %1$d%%، تقویت +%2$d dB. برای بازگشت به 100%% بدون تقویت انتخاب کنید.</string>
+    <string name="settings_player_dimmer_reset">بازنشانی کم‌نور کنندهٔ تصویر</string>
+    <string name="settings_player_dimmer_normal">کم‌نور کننده خاموش است</string>
+    <string name="settings_player_dimmer_now">سطح کم‌نور کننده %1$d از ۴. برای خاموش کردن انتخاب کنید.</string>
 </resources>

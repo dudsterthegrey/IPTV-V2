@@ -1020,4 +1020,10 @@
     <string name="settings_cloud_sync_google_expired">Kod telah tamat tempoh. Tunjukkan yang baharu untuk mencuba lagi.</string>
     <string name="settings_cloud_sync_error_google_off">Log masuk Google belum dihidupkan untuk apl ini.</string>
     <string name="settings_backup_include_passwords">Sertakan kata laluan</string>
+    <string name="settings_player_volume_reset">Tetapkan semula kelantangan pemain</string>
+    <string name="settings_player_volume_normal" formatted="false">Biasa: 100%, tiada rangsangan</string>
+    <string name="settings_player_volume_now">Kini %1$d%%, rangsangan +%2$d dB. Pilih untuk kembali ke 100%% tanpa rangsangan.</string>
+    <string name="settings_player_dimmer_reset">Tetapkan semula pemalap gambar</string>
+    <string name="settings_player_dimmer_normal">Pemalap dimatikan</string>
+    <string name="settings_player_dimmer_now">Tahap pemalap %1$d daripada 4. Pilih untuk mematikannya.</string>
 </resources>

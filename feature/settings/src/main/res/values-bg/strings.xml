@@ -1023,4 +1023,10 @@
     <string name="settings_cloud_sync_google_expired">Кодът изтече. Покажете нов, за да опитате отново.</string>
     <string name="settings_cloud_sync_error_google_off">Входът с Google все още не е включен за това приложение.</string>
     <string name="settings_backup_include_passwords">Включване на пароли</string>
+    <string name="settings_player_volume_reset">Нулиране на звука на плейъра</string>
+    <string name="settings_player_volume_normal" formatted="false">Нормално: 100%, без усилване</string>
+    <string name="settings_player_volume_now">Сега %1$d%%, усилване +%2$d dB. Изберете за връщане към 100%% без усилване.</string>
+    <string name="settings_player_dimmer_reset">Нулиране на затъмняването</string>
+    <string name="settings_player_dimmer_normal">Затъмняването е изключено</string>
+    <string name="settings_player_dimmer_now">Ниво на затъмняване %1$d от 4. Изберете, за да го изключите.</string>
 </resources>

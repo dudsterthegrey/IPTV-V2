@@ -1031,4 +1031,10 @@
     <string name="settings_cloud_sync_google_expired">Platnost kódu vypršela. Zobrazte nový a zkuste to znovu.</string>
     <string name="settings_cloud_sync_error_google_off">Přihlášení přes Google zatím není pro tuto aplikaci zapnuté.</string>
     <string name="settings_backup_include_passwords">Zahrnout hesla</string>
+    <string name="settings_player_volume_reset">Obnovit hlasitost přehrávače</string>
+    <string name="settings_player_volume_normal" formatted="false">Normální: 100 %, bez zesílení</string>
+    <string name="settings_player_volume_now">Nyní %1$d %%, zesílení +%2$d dB. Vyberte pro návrat na 100 %% bez zesílení.</string>
+    <string name="settings_player_dimmer_reset">Obnovit ztlumení jasu</string>
+    <string name="settings_player_dimmer_normal">Ztlumení jasu je vypnuto</string>
+    <string name="settings_player_dimmer_now">Úroveň ztlumení %1$d ze 4. Vyberte pro vypnutí.</string>
 </resources>

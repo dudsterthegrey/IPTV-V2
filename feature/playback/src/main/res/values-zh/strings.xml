@@ -50,4 +50,12 @@
     <string name="player_volume_mute">静音</string>
     <string name="player_volume_unmute">取消静音</string>
     <string name="player_volume_app_hint" formatted="false">应用音量，所有电影、剧集和频道都会沿用。超过 100% 后，应用会增强较小的声音。</string>
+    <string name="player_dimmer_title">调暗</string>
+    <string name="player_dimmer_hint">柔化明亮画面，同时保持暗部细节清晰。在你更改之前，所有播放都会保持开启。</string>
+    <string name="player_dimmer_off">关闭</string>
+    <string name="player_dimmer_low">低</string>
+    <string name="player_dimmer_medium">中</string>
+    <string name="player_dimmer_high">高</string>
+    <string name="player_dimmer_max">最大</string>
+    <string name="player_dimmer_value">调暗：%1$s</string>
 </resources>

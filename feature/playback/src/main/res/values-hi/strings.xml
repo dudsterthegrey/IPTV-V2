@@ -50,4 +50,12 @@
     <string name="player_volume_mute">म्यूट करें</string>
     <string name="player_volume_unmute">अनम्यूट करें</string>
     <string name="player_volume_app_hint" formatted="false">ऐप का वॉल्यूम, जो हर फ़िल्म, शो और चैनल के लिए सहेजा रहता है। 100% से ऊपर, ऐप धीमी आवाज़ को बढ़ाता है।</string>
+    <string name="player_dimmer_title">डिमर</string>
+    <string name="player_dimmer_hint">चमकीले दृश्यों को नरम करता है और अंधेरे हिस्सों का विवरण साफ़ रखता है। जब तक आप इसे न बदलें, हर स्ट्रीम के लिए चालू रहता है।</string>
+    <string name="player_dimmer_off">बंद</string>
+    <string name="player_dimmer_low">कम</string>
+    <string name="player_dimmer_medium">मध्यम</string>
+    <string name="player_dimmer_high">ज़्यादा</string>
+    <string name="player_dimmer_max">अधिकतम</string>
+    <string name="player_dimmer_value">डिमर: %1$s</string>
 </resources>

@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Stummschalten</string>
     <string name="player_volume_unmute">Ton an</string>
     <string name="player_volume_app_hint" formatted="false">Die Lautstärke der App, gespeichert für jeden Film, jede Serie und jeden Sender. Über 100 % verstärkt die App leisen Ton.</string>
+    <string name="player_dimmer_title">Dimmer</string>
+    <string name="player_dimmer_hint">Mildert helle Szenen und lässt dunkle Details klar. Bleibt für jeden Stream aktiv, bis du ihn änderst.</string>
+    <string name="player_dimmer_off">Aus</string>
+    <string name="player_dimmer_low">Niedrig</string>
+    <string name="player_dimmer_medium">Mittel</string>
+    <string name="player_dimmer_high">Hoch</string>
+    <string name="player_dimmer_max">Maximal</string>
+    <string name="player_dimmer_value">Dimmer: %1$s</string>
 </resources>

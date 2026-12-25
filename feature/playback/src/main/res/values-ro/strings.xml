@@ -50,4 +50,12 @@
     <string name="player_volume_mute">Dezactivează sunetul</string>
     <string name="player_volume_unmute">Activează sunetul</string>
     <string name="player_volume_app_hint" formatted="false">Volumul aplicației, păstrat pentru fiecare film, serial și canal. Peste 100%, aplicația amplifică sunetele slabe.</string>
+    <string name="player_dimmer_title">Atenuator</string>
+    <string name="player_dimmer_hint">Îndulcește scenele luminoase și păstrează clare detaliile întunecate. Rămâne activ pentru fiecare flux până îl schimbi.</string>
+    <string name="player_dimmer_off">Oprit</string>
+    <string name="player_dimmer_low">Scăzut</string>
+    <string name="player_dimmer_medium">Mediu</string>
+    <string name="player_dimmer_high">Ridicat</string>
+    <string name="player_dimmer_max">Maxim</string>
+    <string name="player_dimmer_value">Atenuator: %1$s</string>
 </resources>

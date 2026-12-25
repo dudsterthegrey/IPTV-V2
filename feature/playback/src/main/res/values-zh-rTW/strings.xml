@@ -50,4 +50,12 @@
     <string name="player_volume_mute">靜音</string>
     <string name="player_volume_unmute">取消靜音</string>
     <string name="player_volume_app_hint" formatted="false">應用程式音量，所有電影、節目和頻道都會沿用。超過 100% 後，應用程式會增強較小的聲音。</string>
+    <string name="player_dimmer_title">調暗</string>
+    <string name="player_dimmer_hint">柔化明亮畫面，同時保持暗部細節清晰。在你變更之前，所有播放都會維持開啟。</string>
+    <string name="player_dimmer_off">關閉</string>
+    <string name="player_dimmer_low">低</string>
+    <string name="player_dimmer_medium">中</string>
+    <string name="player_dimmer_high">高</string>
+    <string name="player_dimmer_max">最大</string>
+    <string name="player_dimmer_value">調暗：%1$s</string>
 </resources>

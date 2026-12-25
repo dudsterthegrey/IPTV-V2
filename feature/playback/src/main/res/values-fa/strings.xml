@@ -50,4 +50,12 @@
     <string name="player_volume_mute">بی‌صدا</string>
     <string name="player_volume_unmute">باصدا</string>
     <string name="player_volume_app_hint" formatted="false">صدای برنامه که برای هر فیلم، سریال و کانال حفظ می‌شود. بالاتر از ۱۰۰٪، برنامه صدای آرام را تقویت می‌کند.</string>
+    <string name="player_dimmer_title">کم‌نور کننده</string>
+    <string name="player_dimmer_hint">صحنه‌های روشن را ملایم‌تر می‌کند و جزئیات تاریک را واضح نگه می‌دارد. تا وقتی تغییرش ندهید برای همهٔ پخش‌ها فعال می‌ماند.</string>
+    <string name="player_dimmer_off">خاموش</string>
+    <string name="player_dimmer_low">کم</string>
+    <string name="player_dimmer_medium">متوسط</string>
+    <string name="player_dimmer_high">زیاد</string>
+    <string name="player_dimmer_max">حداکثر</string>
+    <string name="player_dimmer_value">کم‌نور کننده: %1$s</string>
 </resources>

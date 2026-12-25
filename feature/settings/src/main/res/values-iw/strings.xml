@@ -1028,4 +1028,10 @@
     <string name="settings_cloud_sync_google_expired">פג תוקף הקוד. הציגו קוד חדש כדי לנסות שוב.</string>
     <string name="settings_cloud_sync_error_google_off">התחברות עם Google עדיין לא הופעלה לאפליקציה הזו.</string>
     <string name="settings_backup_include_passwords">כלול סיסמאות</string>
+    <string name="settings_player_volume_reset">איפוס עוצמת הקול בנגן</string>
+    <string name="settings_player_volume_normal" formatted="false">רגיל: 100%, ללא הגברה</string>
+    <string name="settings_player_volume_now">כעת %1$d%%, הגברה +%2$d dB. בחר כדי לחזור ל-100%% ללא הגברה.</string>
+    <string name="settings_player_dimmer_reset">איפוס עמעום התמונה</string>
+    <string name="settings_player_dimmer_normal">העמעום כבוי</string>
+    <string name="settings_player_dimmer_now">רמת עמעום %1$d מתוך 4. בחר כדי לכבות.</string>
 </resources>
