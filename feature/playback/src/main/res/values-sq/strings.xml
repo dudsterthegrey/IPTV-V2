@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Dështoi</string>
     <string name="player_streams_minutes">%1$d min</string>
     <string name="player_streams_search_again">Kërko përsëri</string>
+    <string name="player_volume_title">Volumi</string>
+    <string name="player_volume_value">Volumi: %1$d%%</string>
+    <string name="player_volume_boost_value">Volumi: %1$d%% + përforcim %2$d dB</string>
+    <string name="player_volume_muted">Volumi: pa zë</string>
+    <string name="player_volume_up">Rrit volumin</string>
+    <string name="player_volume_down">Ul volumin</string>
+    <string name="player_volume_mute">Hiq zërin</string>
+    <string name="player_volume_unmute">Kthe zërin</string>
+    <string name="player_volume_device_hint" formatted="false">Ndryshon volumin e kësaj pajisjeje. Mbi maksimumin, aplikacioni përforcon zërin e ulët.</string>
+    <string name="player_volume_app_hint" formatted="false">Volumi i kësaj pajisjeje kontrollohet nga televizori, prandaj kjo ndryshon volumin e aplikacionit. Mbi 100%, aplikacioni përforcon zërin e ulët.</string>
 </resources>

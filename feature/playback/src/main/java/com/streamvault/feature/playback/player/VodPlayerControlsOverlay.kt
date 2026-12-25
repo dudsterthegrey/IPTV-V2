@@ -20,6 +20,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Flag
 import androidx.compose.material.icons.filled.SwapHoriz
+import androidx.compose.material.icons.filled.VolumeUp
 import androidx.compose.material.icons.filled.Audiotrack
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ClosedCaption
@@ -76,6 +77,7 @@ internal fun VodPlayerControlsOverlay(
     onPlayNextEpisode: () -> Unit = {},
     onMarkIntroEnd: () -> Unit = {},
     showStreamsAction: Boolean = false,
+    onOpenVolume: () -> Unit = {},
     onOpenStreams: () -> Unit = {},
     onOpenSubtitleTracks: () -> Unit,
     onOpenAudioTracks: () -> Unit,
@@ -215,6 +217,12 @@ internal fun VodPlayerControlsOverlay(
                             Icon(imageVector = Icons.Default.Settings, contentDescription = null)
                         }
                     }
+                    // Volume next to Settings, for viewers without the TV remote.
+                    VodActionButton(
+                        icon = Icons.Default.VolumeUp,
+                        label = stringResource(R.string.player_volume_title),
+                        onClick = onOpenVolume
+                    )
                     if (overlayState.showChapterAction) {
                         VodActionButton(
                             icon = Icons.Default.MenuBook,

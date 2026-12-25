@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Başarısız</string>
     <string name="player_streams_minutes">%1$d dk</string>
     <string name="player_streams_search_again">Yeniden ara</string>
+    <string name="player_volume_title">Ses düzeyi</string>
+    <string name="player_volume_value">Ses düzeyi: %%%1$d</string>
+    <string name="player_volume_boost_value">Ses düzeyi: %%%1$d + %2$d dB güçlendirme</string>
+    <string name="player_volume_muted">Ses düzeyi: sessiz</string>
+    <string name="player_volume_up">Sesi aç</string>
+    <string name="player_volume_down">Sesi kıs</string>
+    <string name="player_volume_mute">Sessize al</string>
+    <string name="player_volume_unmute">Sesi aç (sessizden)</string>
+    <string name="player_volume_device_hint" formatted="false">Bu cihazın ses düzeyini değiştirir. En yüksek düzeyin üstünde uygulama kısık sesi güçlendirir.</string>
+    <string name="player_volume_app_hint" formatted="false">Bu cihazın ses düzeyini TV yönetir, bu yüzden uygulamanın ses düzeyi değişir. %100’ün üstünde uygulama kısık sesi güçlendirir.</string>
 </resources>

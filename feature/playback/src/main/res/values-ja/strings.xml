@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">失敗</string>
     <string name="player_streams_minutes">%1$d分</string>
     <string name="player_streams_search_again">再検索</string>
+    <string name="player_volume_title">音量</string>
+    <string name="player_volume_value">音量: %1$d%%</string>
+    <string name="player_volume_boost_value">音量: %1$d%% + %2$d dB ブースト</string>
+    <string name="player_volume_muted">音量: ミュート</string>
+    <string name="player_volume_up">音量を上げる</string>
+    <string name="player_volume_down">音量を下げる</string>
+    <string name="player_volume_mute">ミュート</string>
+    <string name="player_volume_unmute">ミュート解除</string>
+    <string name="player_volume_device_hint" formatted="false">このデバイスの音量を変更します。最大を超えると、アプリが小さい音を増幅します。</string>
+    <string name="player_volume_app_hint" formatted="false">このデバイスの音量はテレビで制御されるため、アプリの音量を変更します。100%を超えると、アプリが小さい音を増幅します。</string>
 </resources>

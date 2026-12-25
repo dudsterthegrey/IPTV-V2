@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Sikertelen</string>
     <string name="player_streams_minutes">%1$d perc</string>
     <string name="player_streams_search_again">Keresés újra</string>
+    <string name="player_volume_title">Hangerő</string>
+    <string name="player_volume_value">Hangerő: %1$d%%</string>
+    <string name="player_volume_boost_value">Hangerő: %1$d%% + %2$d dB erősítés</string>
+    <string name="player_volume_muted">Hangerő: némítva</string>
+    <string name="player_volume_up">Hangerő fel</string>
+    <string name="player_volume_down">Hangerő le</string>
+    <string name="player_volume_mute">Némítás</string>
+    <string name="player_volume_unmute">Némítás feloldása</string>
+    <string name="player_volume_device_hint" formatted="false">Az eszköz hangerejét módosítja. A maximum felett az alkalmazás felerősíti a halk hangot.</string>
+    <string name="player_volume_app_hint" formatted="false">Az eszköz hangerejét a tévé szabályozza, ezért ez az alkalmazás hangerejét módosítja. 100% felett az alkalmazás felerősíti a halk hangot.</string>
 </resources>

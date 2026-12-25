@@ -517,6 +517,7 @@ class PreferencesRepository @Inject constructor(
         val LEGACY_PLAYER_MOVIE_HTTP_PROTOCOL_MODE = stringPreferencesKey("player_movie_http_protocol_mode")
         val PLAYER_AUDIO_OUTPUT_PREFERENCE = stringPreferencesKey("player_audio_output_preference")
         val PLAYER_VOLUME_BOOST_DB = intPreferencesKey("player_volume_boost_db")
+        val PLAYER_APP_VOLUME_PERCENT = intPreferencesKey("player_app_volume_percent")
         val PLAYER_COMPATIBILITY_MEMORY_ENABLED = booleanPreferencesKey("player_compatibility_memory_enabled")
         val PLAYER_SURFACE_MODE = stringPreferencesKey("player_surface_mode")
         val PLAYER_PLAYBACK_SPEED = stringPreferencesKey("player_playback_speed")
@@ -813,6 +814,16 @@ class PreferencesRepository @Inject constructor(
 
     private fun seriesIntroEndKey(providerId: Long, seriesId: Long) =
         longPreferencesKey("series_intro_end_ms_${providerId}_$seriesId")
+
+    override val playerAppVolumePercent: Flow<Int> = context.dataStore.data.map { preferences ->
+        (preferences[PreferencesKeys.PLAYER_APP_VOLUME_PERCENT] ?: 100).coerceIn(0, 100)
+    }
+
+    override suspend fun setPlayerAppVolumePercent(percent: Int) {
+        context.dataStore.edit { preferences ->
+            preferences[PreferencesKeys.PLAYER_APP_VOLUME_PERCENT] = percent.coerceIn(0, 100)
+        }
+    }
 
     override val playerVolumeBoostDb: Flow<Int> = context.dataStore.data.map { preferences ->
         (preferences[PreferencesKeys.PLAYER_VOLUME_BOOST_DB] ?: 0).coerceIn(0, 15)

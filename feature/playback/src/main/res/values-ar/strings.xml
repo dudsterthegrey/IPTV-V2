@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">فشل</string>
     <string name="player_streams_minutes">%1$d د</string>
     <string name="player_streams_search_again">ابحث مجددًا</string>
+    <string name="player_volume_title">مستوى الصوت</string>
+    <string name="player_volume_value">مستوى الصوت: %1$d%%</string>
+    <string name="player_volume_boost_value">مستوى الصوت: %1$d%% + تعزيز %2$d dB</string>
+    <string name="player_volume_muted">مستوى الصوت: مكتوم</string>
+    <string name="player_volume_up">رفع الصوت</string>
+    <string name="player_volume_down">خفض الصوت</string>
+    <string name="player_volume_mute">كتم</string>
+    <string name="player_volume_unmute">إلغاء الكتم</string>
+    <string name="player_volume_device_hint" formatted="false">يغيّر مستوى صوت هذا الجهاز. فوق الحد الأقصى، يعزّز التطبيق الصوت المنخفض.</string>
+    <string name="player_volume_app_hint" formatted="false">يتحكم التلفاز بصوت هذا الجهاز، لذا يغيّر هذا صوت التطبيق. فوق 100٪، يعزّز التطبيق الصوت المنخفض.</string>
 </resources>

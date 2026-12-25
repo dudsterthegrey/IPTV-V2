@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Eșuat</string>
     <string name="player_streams_minutes">%1$d min</string>
     <string name="player_streams_search_again">Caută din nou</string>
+    <string name="player_volume_title">Volum</string>
+    <string name="player_volume_value">Volum: %1$d%%</string>
+    <string name="player_volume_boost_value">Volum: %1$d%% + amplificare %2$d dB</string>
+    <string name="player_volume_muted">Volum: dezactivat</string>
+    <string name="player_volume_up">Mărește volumul</string>
+    <string name="player_volume_down">Micșorează volumul</string>
+    <string name="player_volume_mute">Dezactivează sunetul</string>
+    <string name="player_volume_unmute">Activează sunetul</string>
+    <string name="player_volume_device_hint" formatted="false">Schimbă volumul acestui dispozitiv. Peste maxim, aplicația amplifică sunetele slabe.</string>
+    <string name="player_volume_app_hint" formatted="false">Volumul acestui dispozitiv este controlat de televizor, așa că aceasta schimbă volumul aplicației. Peste 100%, aplicația amplifică sunetele slabe.</string>
 </resources>

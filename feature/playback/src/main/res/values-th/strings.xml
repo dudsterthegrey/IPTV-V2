@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">ล้มเหลว</string>
     <string name="player_streams_minutes">%1$d นาที</string>
     <string name="player_streams_search_again">ค้นหาอีกครั้ง</string>
+    <string name="player_volume_title">ระดับเสียง</string>
+    <string name="player_volume_value">ระดับเสียง: %1$d%%</string>
+    <string name="player_volume_boost_value">ระดับเสียง: %1$d%% + เพิ่ม %2$d dB</string>
+    <string name="player_volume_muted">ระดับเสียง: ปิดเสียง</string>
+    <string name="player_volume_up">เพิ่มเสียง</string>
+    <string name="player_volume_down">ลดเสียง</string>
+    <string name="player_volume_mute">ปิดเสียง</string>
+    <string name="player_volume_unmute">เปิดเสียง</string>
+    <string name="player_volume_device_hint" formatted="false">เปลี่ยนระดับเสียงของอุปกรณ์นี้ เมื่อเกินระดับสูงสุด แอปจะขยายเสียงที่เบา</string>
+    <string name="player_volume_app_hint" formatted="false">ระดับเสียงของอุปกรณ์นี้ควบคุมโดยทีวี จึงเปลี่ยนระดับเสียงของแอปแทน เมื่อเกิน 100% แอปจะขยายเสียงที่เบา</string>
 </resources>

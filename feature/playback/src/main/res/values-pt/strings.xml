@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Falhou</string>
     <string name="player_streams_minutes">%1$d min</string>
     <string name="player_streams_search_again">Buscar novamente</string>
+    <string name="player_volume_title">Volume</string>
+    <string name="player_volume_value">Volume: %1$d%%</string>
+    <string name="player_volume_boost_value">Volume: %1$d%% + reforço de %2$d dB</string>
+    <string name="player_volume_muted">Volume: sem som</string>
+    <string name="player_volume_up">Aumentar volume</string>
+    <string name="player_volume_down">Diminuir volume</string>
+    <string name="player_volume_mute">Silenciar</string>
+    <string name="player_volume_unmute">Ativar som</string>
+    <string name="player_volume_device_hint" formatted="false">Muda o volume deste dispositivo. Acima do máximo, o app reforça sons baixos.</string>
+    <string name="player_volume_app_hint" formatted="false">O volume deste dispositivo é controlado pela TV, então isto muda o volume do app. Acima de 100%, o app reforça sons baixos.</string>
 </resources>

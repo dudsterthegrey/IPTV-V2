@@ -146,6 +146,7 @@ fun PlayerControlsOverlay(
     onOpenVideoTracks: () -> Unit,
     onOpenPlaybackSpeed: () -> Unit = {},
     onOpenBrightness: () -> Unit = {},
+    onOpenVolume: () -> Unit = {},
     colorFixEnabled: Boolean = false,
     onToggleColorFix: () -> Unit = {},
     onOpenStopPlaybackTimer: () -> Unit = {},
@@ -246,6 +247,7 @@ fun PlayerControlsOverlay(
                 onOpenVideoTracks = onOpenVideoTracks,
                 onOpenPlaybackSpeed = onOpenPlaybackSpeed,
                 onOpenBrightness = onOpenBrightness,
+                onOpenVolume = onOpenVolume,
                 colorFixEnabled = colorFixEnabled,
                 onToggleColorFix = onToggleColorFix,
                 onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
@@ -597,6 +599,7 @@ private fun PlayerBottomBar(
     onOpenVideoTracks: () -> Unit,
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit,
+    onOpenVolume: () -> Unit,
     colorFixEnabled: Boolean,
     onToggleColorFix: () -> Unit,
     onOpenStopPlaybackTimer: () -> Unit,
@@ -700,6 +703,7 @@ private fun PlayerBottomBar(
                         onOpenVideoTracks = onOpenVideoTracks,
                         onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
                         onOpenBrightness = onOpenBrightness,
+                        onOpenVolume = onOpenVolume,
                         colorFixEnabled = colorFixEnabled,
                         onToggleColorFix = onToggleColorFix,
                         onOpenIdleStandbyTimer = onOpenIdleStandbyTimer,
@@ -746,6 +750,7 @@ private fun PlayerBottomBar(
                         onOpenVideoTracks = onOpenVideoTracks,
                         onOpenPlaybackSpeed = onOpenPlaybackSpeed,
                         onOpenBrightness = onOpenBrightness,
+                        onOpenVolume = onOpenVolume,
                         colorFixEnabled = colorFixEnabled,
                         onToggleColorFix = onToggleColorFix,
                         onOpenStopPlaybackTimer = onOpenStopPlaybackTimer,
@@ -806,6 +811,7 @@ private fun PlayerLiveInfo(
     onOpenAudioTracks: () -> Unit,
     onOpenVideoTracks: () -> Unit,
     onOpenBrightness: () -> Unit,
+    onOpenVolume: () -> Unit,
     colorFixEnabled: Boolean,
     onToggleColorFix: () -> Unit,
     onOpenStopPlaybackTimer: () -> Unit,
@@ -873,6 +879,7 @@ private fun PlayerLiveInfo(
             onOpenIdleStandbyTimer
         ))
         add(PlayerActionSpec("brightness", stringResource(R.string.player_brightness_title), onOpenBrightness))
+        add(PlayerActionSpec("volume", stringResource(R.string.player_volume_title), onOpenVolume))
         add(PlayerActionSpec(
             "color_fix",
             stringResource(if (colorFixEnabled) R.string.player_color_fix_on else R.string.player_color_fix_off),
@@ -1069,6 +1076,7 @@ private fun PlayerVodInfo(
     onOpenVideoTracks: () -> Unit,
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit,
+    onOpenVolume: () -> Unit,
     colorFixEnabled: Boolean,
     onToggleColorFix: () -> Unit,
     onOpenStopPlaybackTimer: () -> Unit,
@@ -1154,6 +1162,7 @@ private fun PlayerVodInfo(
             )
         )
         add(PlayerActionSpec("brightness", stringResource(R.string.player_brightness_title), onOpenBrightness))
+        add(PlayerActionSpec("volume", stringResource(R.string.player_volume_title), onOpenVolume))
         add(PlayerActionSpec(
             "color_fix",
             stringResource(if (colorFixEnabled) R.string.player_color_fix_on else R.string.player_color_fix_off),

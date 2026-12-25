@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">נכשל</string>
     <string name="player_streams_minutes">%1$d דק׳</string>
     <string name="player_streams_search_again">חיפוש מחדש</string>
+    <string name="player_volume_title">עוצמת קול</string>
+    <string name="player_volume_value">עוצמת קול: %1$d%%</string>
+    <string name="player_volume_boost_value">עוצמת קול: %1$d%% + הגברה של %2$d dB</string>
+    <string name="player_volume_muted">עוצמת קול: מושתק</string>
+    <string name="player_volume_up">הגברת עוצמה</string>
+    <string name="player_volume_down">הנמכת עוצמה</string>
+    <string name="player_volume_mute">השתקה</string>
+    <string name="player_volume_unmute">ביטול השתקה</string>
+    <string name="player_volume_device_hint" formatted="false">משנה את עוצמת הקול של המכשיר. מעל המקסימום, האפליקציה מגבירה צליל שקט.</string>
+    <string name="player_volume_app_hint" formatted="false">עוצמת הקול של המכשיר נשלטת על ידי הטלוויזיה, ולכן זה משנה את עוצמת הקול של האפליקציה. מעל 100%, האפליקציה מגבירה צליל שקט.</string>
 </resources>

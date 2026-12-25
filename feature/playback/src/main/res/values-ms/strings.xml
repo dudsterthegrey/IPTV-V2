@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Gagal</string>
     <string name="player_streams_minutes">%1$d min</string>
     <string name="player_streams_search_again">Cari semula</string>
+    <string name="player_volume_title">Kelantangan</string>
+    <string name="player_volume_value">Kelantangan: %1$d%%</string>
+    <string name="player_volume_boost_value">Kelantangan: %1$d%% + rangsangan %2$d dB</string>
+    <string name="player_volume_muted">Kelantangan: diredamkan</string>
+    <string name="player_volume_up">Kuatkan</string>
+    <string name="player_volume_down">Perlahankan</string>
+    <string name="player_volume_mute">Redam</string>
+    <string name="player_volume_unmute">Nyahredam</string>
+    <string name="player_volume_device_hint" formatted="false">Menukar kelantangan peranti ini. Melebihi maksimum, aplikasi menguatkan bunyi perlahan.</string>
+    <string name="player_volume_app_hint" formatted="false">Kelantangan peranti ini dikawal oleh TV, jadi ini menukar kelantangan aplikasi. Melebihi 100%, aplikasi menguatkan bunyi perlahan.</string>
 </resources>

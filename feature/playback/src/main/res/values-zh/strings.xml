@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">失败</string>
     <string name="player_streams_minutes">%1$d 分钟</string>
     <string name="player_streams_search_again">重新搜索</string>
+    <string name="player_volume_title">音量</string>
+    <string name="player_volume_value">音量：%1$d%%</string>
+    <string name="player_volume_boost_value">音量：%1$d%% + %2$d dB 增强</string>
+    <string name="player_volume_muted">音量：已静音</string>
+    <string name="player_volume_up">调高音量</string>
+    <string name="player_volume_down">调低音量</string>
+    <string name="player_volume_mute">静音</string>
+    <string name="player_volume_unmute">取消静音</string>
+    <string name="player_volume_device_hint" formatted="false">更改此设备的音量。超过最大值后，应用会增强较小的声音。</string>
+    <string name="player_volume_app_hint" formatted="false">此设备的音量由电视控制，因此这里更改的是应用音量。超过 100% 后，应用会增强较小的声音。</string>
 </resources>

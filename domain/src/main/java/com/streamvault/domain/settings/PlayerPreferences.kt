@@ -35,6 +35,12 @@ interface PlayerPreferences : SettingsPreferences {
 
     suspend fun setPlayerIgnoreDolbyVision(enabled: Boolean) = Unit
 
+    /** The player's own volume, 0-100 percent, for devices whose system volume is fixed. */
+    val playerAppVolumePercent: Flow<Int>
+        get() = kotlinx.coroutines.flow.flowOf(100)
+
+    suspend fun setPlayerAppVolumePercent(percent: Int) = Unit
+
     /** Pins which copy of a grouped movie or series plays from the library. */
     suspend fun setPreferredVodVariant(providerId: Long, logicalGroupId: String, rawItemId: Long) = Unit
 

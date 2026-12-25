@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Misslyckades</string>
     <string name="player_streams_minutes">%1$d min</string>
     <string name="player_streams_search_again">Sök igen</string>
+    <string name="player_volume_title">Volym</string>
+    <string name="player_volume_value">Volym: %1$d %%</string>
+    <string name="player_volume_boost_value">Volym: %1$d %% + %2$d dB förstärkning</string>
+    <string name="player_volume_muted">Volym: ljud av</string>
+    <string name="player_volume_up">Höj volymen</string>
+    <string name="player_volume_down">Sänk volymen</string>
+    <string name="player_volume_mute">Stäng av ljud</string>
+    <string name="player_volume_unmute">Slå på ljud</string>
+    <string name="player_volume_device_hint" formatted="false">Ändrar volymen på den här enheten. Över max förstärker appen svagt ljud.</string>
+    <string name="player_volume_app_hint" formatted="false">Volymen på den här enheten styrs av tv:n, så detta ändrar appens volym. Över 100 % förstärker appen svagt ljud.</string>
 </resources>

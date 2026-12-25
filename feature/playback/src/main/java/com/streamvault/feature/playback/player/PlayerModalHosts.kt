@@ -61,6 +61,7 @@ internal fun PlayerControlsModalHost(
     showSpeedSelection: Boolean,
     showBrightnessSelection: Boolean = false,
     showStreamQuick: Boolean = false,
+    showVolumeSelection: Boolean = false,
     showStreamSelection: Boolean = false,
     onOpenStreamSelection: () -> Unit = {},
     showStopPlaybackTimerDialog: Boolean,
@@ -265,6 +266,17 @@ internal fun PlayerControlsModalHost(
             channel = currentChannel,
             onDismiss = onDismissModal,
             onSelectVariant = viewModel::selectLiveVariant
+        )
+    }
+    if (!isInPictureInPictureMode && showVolumeSelection) {
+        val volumeState by viewModel.volumeState.collectAsStateWithLifecycle()
+        LaunchedEffect(Unit) { viewModel.refreshVolumeState() }
+        PlayerVolumeDialog(
+            state = volumeState,
+            onVolumeUp = viewModel::volumeUp,
+            onVolumeDown = viewModel::volumeDown,
+            onToggleMute = viewModel::toggleMuteFromVolumePanel,
+            onDismiss = onDismissModal
         )
     }
     if (!isInPictureInPictureMode && (showStreamQuick || showStreamSelection)) {

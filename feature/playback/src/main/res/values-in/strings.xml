@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Gagal</string>
     <string name="player_streams_minutes">%1$d mnt</string>
     <string name="player_streams_search_again">Cari lagi</string>
+    <string name="player_volume_title">Volume</string>
+    <string name="player_volume_value">Volume: %1$d%%</string>
+    <string name="player_volume_boost_value">Volume: %1$d%% + penguatan %2$d dB</string>
+    <string name="player_volume_muted">Volume: dibisukan</string>
+    <string name="player_volume_up">Naikkan volume</string>
+    <string name="player_volume_down">Turunkan volume</string>
+    <string name="player_volume_mute">Bisukan</string>
+    <string name="player_volume_unmute">Bunyikan</string>
+    <string name="player_volume_device_hint" formatted="false">Mengubah volume perangkat ini. Di atas maksimum, aplikasi menguatkan suara pelan.</string>
+    <string name="player_volume_app_hint" formatted="false">Volume perangkat ini diatur oleh TV, jadi ini mengubah volume aplikasi. Di atas 100%, aplikasi menguatkan suara pelan.</string>
 </resources>

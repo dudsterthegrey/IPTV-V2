@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">ناموفق</string>
     <string name="player_streams_minutes">%1$d دقیقه</string>
     <string name="player_streams_search_again">جست‌وجوی دوباره</string>
+    <string name="player_volume_title">صدا</string>
+    <string name="player_volume_value">صدا: %1$d%%</string>
+    <string name="player_volume_boost_value">صدا: %1$d%% + تقویت %2$d dB</string>
+    <string name="player_volume_muted">صدا: بی‌صدا</string>
+    <string name="player_volume_up">افزایش صدا</string>
+    <string name="player_volume_down">کاهش صدا</string>
+    <string name="player_volume_mute">بی‌صدا</string>
+    <string name="player_volume_unmute">باصدا</string>
+    <string name="player_volume_device_hint" formatted="false">صدای این دستگاه را تغییر می‌دهد. بالاتر از حداکثر، برنامه صدای آرام را تقویت می‌کند.</string>
+    <string name="player_volume_app_hint" formatted="false">صدای این دستگاه را تلویزیون کنترل می‌کند، پس این گزینه صدای برنامه را تغییر می‌دهد. بالاتر از ۱۰۰٪، برنامه صدای آرام را تقویت می‌کند.</string>
 </resources>

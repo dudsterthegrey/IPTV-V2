@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Epäonnistui</string>
     <string name="player_streams_minutes">%1$d min</string>
     <string name="player_streams_search_again">Hae uudelleen</string>
+    <string name="player_volume_title">Äänenvoimakkuus</string>
+    <string name="player_volume_value">Äänenvoimakkuus: %1$d %%</string>
+    <string name="player_volume_boost_value">Äänenvoimakkuus: %1$d %% + %2$d dB:n vahvistus</string>
+    <string name="player_volume_muted">Äänenvoimakkuus: mykistetty</string>
+    <string name="player_volume_up">Lisää äänenvoimakkuutta</string>
+    <string name="player_volume_down">Vähennä äänenvoimakkuutta</string>
+    <string name="player_volume_mute">Mykistä</string>
+    <string name="player_volume_unmute">Poista mykistys</string>
+    <string name="player_volume_device_hint" formatted="false">Muuttaa tämän laitteen äänenvoimakkuutta. Maksimin yli sovellus vahvistaa hiljaista ääntä.</string>
+    <string name="player_volume_app_hint" formatted="false">Tämän laitteen äänenvoimakkuutta säätää televisio, joten tämä muuttaa sovelluksen äänenvoimakkuutta. Yli 100 %:n sovellus vahvistaa hiljaista ääntä.</string>
 </resources>

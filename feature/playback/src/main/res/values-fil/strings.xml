@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Nabigo</string>
     <string name="player_streams_minutes">%1$d min</string>
     <string name="player_streams_search_again">Maghanap ulit</string>
+    <string name="player_volume_title">Volume</string>
+    <string name="player_volume_value">Volume: %1$d%%</string>
+    <string name="player_volume_boost_value">Volume: %1$d%% + %2$d dB na boost</string>
+    <string name="player_volume_muted">Volume: naka-mute</string>
+    <string name="player_volume_up">Lakasan</string>
+    <string name="player_volume_down">Hinaan</string>
+    <string name="player_volume_mute">I-mute</string>
+    <string name="player_volume_unmute">I-unmute</string>
+    <string name="player_volume_device_hint" formatted="false">Binabago ang volume ng device na ito. Lampas sa maximum, pinalalakas ng app ang mahinang tunog.</string>
+    <string name="player_volume_app_hint" formatted="false">Ang TV ang kumokontrol sa volume ng device na ito, kaya ang volume ng app ang nababago. Lampas sa 100%, pinalalakas ng app ang mahinang tunog.</string>
 </resources>

@@ -34,6 +34,9 @@ class PlayerPreferencesCoordinator @Inject constructor(
     internal val playerAudioDecoderMode get() = preferencesRepository.playerAudioDecoderMode
     internal val playerAudioOutputPreference get() = preferencesRepository.playerAudioOutputPreference
     internal val playerVolumeBoostDb get() = preferencesRepository.playerVolumeBoostDb
+    internal suspend fun setPlayerVolumeBoostDb(db: Int) = preferencesRepository.setPlayerVolumeBoostDb(db)
+    internal val playerAppVolumePercent get() = preferencesRepository.playerAppVolumePercent
+    internal suspend fun setPlayerAppVolumePercent(percent: Int) = preferencesRepository.setPlayerAppVolumePercent(percent)
     internal fun observeSeriesIntroEndMs(providerId: Long, seriesId: Long) =
         preferencesRepository.observeSeriesIntroEndMs(providerId, seriesId)
     internal suspend fun setSeriesIntroEndMs(providerId: Long, seriesId: Long, introEndMs: Long?) =

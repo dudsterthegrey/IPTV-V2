@@ -432,6 +432,9 @@ class PlayerViewModel @Inject constructor(
     internal var currentSeriesId: Long? = null
     internal var currentRemoteContentId: String? = null
     internal var currentRemoteSeriesId: String? = null
+    /** What the Volume panel shows; refreshed when it opens and after each change. */
+    internal val volumeStateFlow = MutableStateFlow(PlayerVolumeState())
+    val volumeState: StateFlow<PlayerVolumeState> = volumeStateFlow.asStateFlow()
     /** Other copies of the playing movie or episode, for the Streams menu. */
     internal val streamPickerStateFlow = MutableStateFlow(PlayerStreamPickerState())
     val streamPickerState: StateFlow<PlayerStreamPickerState> = streamPickerStateFlow.asStateFlow()
@@ -953,6 +956,14 @@ class PlayerViewModel @Inject constructor(
                 .combine(activePlayerEngineFlow) { preference, engine -> engine to preference }
                 .collect { (engine, preference) ->
                     engine.setAudioOutputPreference(preference)
+                }
+        }
+        viewModelScope.launch {
+            playerPreferencesCoordinator.playerAppVolumePercent
+                .combine(activePlayerEngineFlow) { percent, engine -> engine to percent }
+                .collect { (engine, percent) ->
+                    // Only the app's own level; mute is applied separately and is kept.
+                    if (!engine.isMuted.value) engine.setVolume(percent / 100f)
                 }
         }
         viewModelScope.launch {

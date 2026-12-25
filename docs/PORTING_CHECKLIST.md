@@ -339,6 +339,10 @@ Built and unit-tested, but not yet tried with real shows. Use the TV emulator (`
   the full menu shows quality, codec, format and length, with start position, remember choice and
   order options. Episode copies use the episode-recovery source state, so progress stays with the
   episode the viewer opened.
+- Volume (`PlayerVolumeActions`, `PlayerVolumeDialog`): a button next to Settings in the movie bar,
+  Settings > Volume, and a Volume action in the live controls. It moves the device's media volume
+  when Android allows it, otherwise the app's own level (`player_app_volume_percent`, steps of
+  10%). Past the top it adds the existing loudness boost (3, 6, 10 dB); down removes boost first.
 - [ ] Optional: point the in-app updater (`APP_UPDATES_ENABLED`) at your own release feed
 
 ## Rules for every port

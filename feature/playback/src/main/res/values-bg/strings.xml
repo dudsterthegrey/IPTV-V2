@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Неуспешно</string>
     <string name="player_streams_minutes">%1$d мин</string>
     <string name="player_streams_search_again">Търси отново</string>
+    <string name="player_volume_title">Сила на звука</string>
+    <string name="player_volume_value">Сила на звука: %1$d%%</string>
+    <string name="player_volume_boost_value">Сила на звука: %1$d%% + усилване %2$d dB</string>
+    <string name="player_volume_muted">Сила на звука: заглушено</string>
+    <string name="player_volume_up">Усилване на звука</string>
+    <string name="player_volume_down">Намаляване на звука</string>
+    <string name="player_volume_mute">Заглушаване</string>
+    <string name="player_volume_unmute">Включване на звука</string>
+    <string name="player_volume_device_hint" formatted="false">Променя силата на звука на това устройство. Над максимума приложението усилва тихия звук.</string>
+    <string name="player_volume_app_hint" formatted="false">Силата на звука на това устройство се управлява от телевизора, затова това променя звука на приложението. Над 100% приложението усилва тихия звук.</string>
 </resources>

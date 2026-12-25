@@ -969,6 +969,10 @@ fun PlayerScreen(
             onOpenVideoTracks = { modalState = modalState.open(PlayerModal.TrackSelection(TrackType.VIDEO)) },
             onOpenPlaybackSpeed = { modalState = modalState.open(PlayerModal.SpeedSelection) },
             onOpenBrightness = { modalState = modalState.open(PlayerModal.BrightnessSelection) },
+            onOpenVolume = {
+                viewModel.refreshVolumeState()
+                modalState = modalState.open(PlayerModal.VolumeSelection)
+            },
             onOpenStreams = {
                 viewModel.loadStreamOptions()
                 modalState = modalState.open(PlayerModal.StreamQuick)
@@ -983,7 +987,10 @@ fun PlayerScreen(
             onOpenEpisodes = { modalState = modalState.open(PlayerModal.EpisodePicker) },
             onOpenContentSearch = { modalState = modalState.open(PlayerModal.ContentSearch) },
             onOpenChapters = { modalState = modalState.open(PlayerModal.ChapterSelection) },
-            onOpenPlaybackSettings = { modalState = modalState.open(PlayerModal.PlaybackSettings) },
+            onOpenPlaybackSettings = {
+                viewModel.refreshVolumeState()
+                modalState = modalState.open(PlayerModal.PlaybackSettings)
+            },
             showChapterSheet = modalState.showChapterSelection,
             showPlaybackSettingsSheet = modalState.showPlaybackSettings,
             onDismissVodSheet = { modalState = modalState.dismiss() },
@@ -1149,6 +1156,7 @@ fun PlayerScreen(
             showSpeedSelection = modalState.showSpeedDialog,
             showBrightnessSelection = modalState.showBrightnessSelection,
             showStreamQuick = modalState.showStreamQuick,
+            showVolumeSelection = modalState.showVolumeSelection,
             showStreamSelection = modalState.showStreamSelection,
             onOpenStreamSelection = {
                 viewModel.loadStreamOptions()

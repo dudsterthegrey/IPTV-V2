@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Ошибка</string>
     <string name="player_streams_minutes">%1$d мин</string>
     <string name="player_streams_search_again">Искать снова</string>
+    <string name="player_volume_title">Громкость</string>
+    <string name="player_volume_value">Громкость: %1$d%%</string>
+    <string name="player_volume_boost_value">Громкость: %1$d%% + усиление %2$d дБ</string>
+    <string name="player_volume_muted">Громкость: без звука</string>
+    <string name="player_volume_up">Громче</string>
+    <string name="player_volume_down">Тише</string>
+    <string name="player_volume_mute">Выключить звук</string>
+    <string name="player_volume_unmute">Включить звук</string>
+    <string name="player_volume_device_hint" formatted="false">Меняет громкость этого устройства. Выше максимума приложение усиливает тихий звук.</string>
+    <string name="player_volume_app_hint" formatted="false">Громкостью этого устройства управляет телевизор, поэтому меняется громкость приложения. Выше 100% приложение усиливает тихий звук.</string>
 </resources>

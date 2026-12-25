@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Fehlgeschlagen</string>
     <string name="player_streams_minutes">%1$d Min.</string>
     <string name="player_streams_search_again">Erneut suchen</string>
+    <string name="player_volume_title">Lautstärke</string>
+    <string name="player_volume_value">Lautstärke: %1$d %%</string>
+    <string name="player_volume_boost_value">Lautstärke: %1$d %% + %2$d dB Verstärkung</string>
+    <string name="player_volume_muted">Lautstärke: stumm</string>
+    <string name="player_volume_up">Lauter</string>
+    <string name="player_volume_down">Leiser</string>
+    <string name="player_volume_mute">Stummschalten</string>
+    <string name="player_volume_unmute">Ton an</string>
+    <string name="player_volume_device_hint" formatted="false">Ändert die Lautstärke dieses Geräts. Über dem Maximum verstärkt die App leisen Ton.</string>
+    <string name="player_volume_app_hint" formatted="false">Die Lautstärke dieses Geräts regelt der Fernseher, daher ändert dies die Lautstärke der App. Über 100 % verstärkt die App leisen Ton.</string>
 </resources>

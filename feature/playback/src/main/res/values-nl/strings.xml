@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Mislukt</string>
     <string name="player_streams_minutes">%1$d min</string>
     <string name="player_streams_search_again">Opnieuw zoeken</string>
+    <string name="player_volume_title">Volume</string>
+    <string name="player_volume_value">Volume: %1$d%%</string>
+    <string name="player_volume_boost_value">Volume: %1$d%% + %2$d dB versterking</string>
+    <string name="player_volume_muted">Volume: gedempt</string>
+    <string name="player_volume_up">Volume omhoog</string>
+    <string name="player_volume_down">Volume omlaag</string>
+    <string name="player_volume_mute">Dempen</string>
+    <string name="player_volume_unmute">Dempen opheffen</string>
+    <string name="player_volume_device_hint" formatted="false">Wijzigt het volume van dit apparaat. Boven het maximum versterkt de app zacht geluid.</string>
+    <string name="player_volume_app_hint" formatted="false">Het volume van dit apparaat wordt door de tv geregeld, dus dit wijzigt het volume van de app. Boven 100% versterkt de app zacht geluid.</string>
 </resources>

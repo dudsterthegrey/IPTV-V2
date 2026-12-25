@@ -5,6 +5,7 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.BrightnessMedium
+import androidx.compose.material.icons.filled.VolumeUp
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -64,6 +65,8 @@ internal fun VodPlaybackSettingsSheet(
     onOpenVideoTracks: () -> Unit,
     onOpenPlaybackSpeed: () -> Unit,
     onOpenBrightness: () -> Unit = {},
+    onOpenVolume: () -> Unit = {},
+    volumeLabel: String = "",
     brightnessPercent: Int = com.streamvault.domain.settings.PLAYER_BRIGHTNESS_FULL,
     colorFixEnabled: Boolean = false,
     onToggleColorFix: () -> Unit = {},
@@ -107,6 +110,13 @@ internal fun VodPlaybackSettingsSheet(
             add(VodSettingsAction("streams", stringResource(R.string.player_streams_title), onClick = onOpenStreams))
         }
         add(VodSettingsAction("brightness", stringResource(R.string.player_brightness_value, brightnessPercent), onClick = onOpenBrightness))
+        add(
+            VodSettingsAction(
+                "volume",
+                volumeLabel.ifBlank { stringResource(R.string.player_volume_title) },
+                onClick = onOpenVolume
+            )
+        )
         add(
             VodSettingsAction(
                 "color_fix",
@@ -259,6 +269,7 @@ private fun vodSettingsIcon(id: String, isMuted: Boolean): ImageVector = when (i
     "quality" -> Icons.Default.HighQuality
     "speed" -> Icons.Default.Speed
     "brightness" -> Icons.Default.BrightnessMedium
+    "volume" -> Icons.Default.VolumeUp
     "color_fix" -> Icons.Default.Palette
     "diagnostics" -> Icons.Default.Info
     "streams" -> Icons.Default.SwapHoriz

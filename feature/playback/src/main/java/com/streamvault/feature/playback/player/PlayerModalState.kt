@@ -20,6 +20,7 @@ internal sealed interface PlayerModal {
     data object ContentSearch : PlayerModal
     data object StreamQuick : PlayerModal
     data object StreamSelection : PlayerModal
+    data object VolumeSelection : PlayerModal
 }
 /**
  * UI-owned modal state for the player screen.
@@ -84,6 +85,9 @@ internal data class PlayerModalState(
 
     val showStreamSelection: Boolean
         get() = active is PlayerModal.StreamSelection
+
+    val showVolumeSelection: Boolean
+        get() = active is PlayerModal.VolumeSelection
 
     val hasVisibleModal: Boolean
         get() = active != null

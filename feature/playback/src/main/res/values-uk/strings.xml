@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Помилка</string>
     <string name="player_streams_minutes">%1$d хв</string>
     <string name="player_streams_search_again">Шукати знову</string>
+    <string name="player_volume_title">Гучність</string>
+    <string name="player_volume_value">Гучність: %1$d%%</string>
+    <string name="player_volume_boost_value">Гучність: %1$d%% + підсилення %2$d дБ</string>
+    <string name="player_volume_muted">Гучність: без звуку</string>
+    <string name="player_volume_up">Гучніше</string>
+    <string name="player_volume_down">Тихіше</string>
+    <string name="player_volume_mute">Вимкнути звук</string>
+    <string name="player_volume_unmute">Увімкнути звук</string>
+    <string name="player_volume_device_hint" formatted="false">Змінює гучність цього пристрою. Понад максимум застосунок підсилює тихий звук.</string>
+    <string name="player_volume_app_hint" formatted="false">Гучністю цього пристрою керує телевізор, тому змінюється гучність застосунку. Понад 100% застосунок підсилює тихий звук.</string>
 </resources>

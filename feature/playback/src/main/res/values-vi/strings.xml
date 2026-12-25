@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Thất bại</string>
     <string name="player_streams_minutes">%1$d phút</string>
     <string name="player_streams_search_again">Tìm lại</string>
+    <string name="player_volume_title">Âm lượng</string>
+    <string name="player_volume_value">Âm lượng: %1$d%%</string>
+    <string name="player_volume_boost_value">Âm lượng: %1$d%% + tăng %2$d dB</string>
+    <string name="player_volume_muted">Âm lượng: tắt tiếng</string>
+    <string name="player_volume_up">Tăng âm lượng</string>
+    <string name="player_volume_down">Giảm âm lượng</string>
+    <string name="player_volume_mute">Tắt tiếng</string>
+    <string name="player_volume_unmute">Bật tiếng</string>
+    <string name="player_volume_device_hint" formatted="false">Thay đổi âm lượng của thiết bị này. Vượt mức tối đa, ứng dụng sẽ khuếch đại âm thanh nhỏ.</string>
+    <string name="player_volume_app_hint" formatted="false">Âm lượng của thiết bị này do TV điều khiển, nên mục này thay đổi âm lượng của ứng dụng. Trên 100%, ứng dụng sẽ khuếch đại âm thanh nhỏ.</string>
 </resources>

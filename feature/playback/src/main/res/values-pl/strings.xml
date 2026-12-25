@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">Niepowodzenie</string>
     <string name="player_streams_minutes">%1$d min</string>
     <string name="player_streams_search_again">Szukaj ponownie</string>
+    <string name="player_volume_title">Głośność</string>
+    <string name="player_volume_value">Głośność: %1$d%%</string>
+    <string name="player_volume_boost_value">Głośność: %1$d%% + wzmocnienie %2$d dB</string>
+    <string name="player_volume_muted">Głośność: wyciszono</string>
+    <string name="player_volume_up">Głośniej</string>
+    <string name="player_volume_down">Ciszej</string>
+    <string name="player_volume_mute">Wycisz</string>
+    <string name="player_volume_unmute">Wyłącz wyciszenie</string>
+    <string name="player_volume_device_hint" formatted="false">Zmienia głośność tego urządzenia. Powyżej maksimum aplikacja wzmacnia cichy dźwięk.</string>
+    <string name="player_volume_app_hint" formatted="false">Głośnością tego urządzenia steruje telewizor, więc zmienia się głośność aplikacji. Powyżej 100% aplikacja wzmacnia cichy dźwięk.</string>
 </resources>

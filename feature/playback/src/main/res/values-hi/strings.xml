@@ -41,4 +41,14 @@
     <string name="player_streams_failed_badge">विफल</string>
     <string name="player_streams_minutes">%1$d मिनट</string>
     <string name="player_streams_search_again">फिर से खोजें</string>
+    <string name="player_volume_title">वॉल्यूम</string>
+    <string name="player_volume_value">वॉल्यूम: %1$d%%</string>
+    <string name="player_volume_boost_value">वॉल्यूम: %1$d%% + %2$d dB बूस्ट</string>
+    <string name="player_volume_muted">वॉल्यूम: म्यूट</string>
+    <string name="player_volume_up">वॉल्यूम बढ़ाएँ</string>
+    <string name="player_volume_down">वॉल्यूम घटाएँ</string>
+    <string name="player_volume_mute">म्यूट करें</string>
+    <string name="player_volume_unmute">अनम्यूट करें</string>
+    <string name="player_volume_device_hint" formatted="false">इस डिवाइस का वॉल्यूम बदलता है। अधिकतम से ऊपर, ऐप धीमी आवाज़ को बढ़ाता है।</string>
+    <string name="player_volume_app_hint" formatted="false">इस डिवाइस का वॉल्यूम टीवी नियंत्रित करता है, इसलिए यह ऐप का वॉल्यूम बदलता है। 100% से ऊपर, ऐप धीमी आवाज़ को बढ़ाता है।</string>
 </resources>
