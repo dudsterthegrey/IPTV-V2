@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.25",
-  "versionCode": 30,
+  "versionName": "2.1.26",
+  "versionCode": 31,
   "downloadUrl": "https://raw.githubusercontent.com/dudsterthegrey/IPTV-V2/main/release/IPTVPlayer-V2-2.0.0.apk",
-  "sha256": "a4e201f550eac34ab32edf7e8dfe41218df2a71d1b59e3107398a5f2f34c3707",
-  "releaseNotes": "Volume control in the player bar and playback settings (2.1.25)",
+  "sha256": "5f116f5a7a0fb4794bc7a94ffb2c3c964a324482614a28e83ed34761cd20e09b",
+  "releaseNotes": "Volume down fixed and the chosen volume kept for every stream (2.1.26)",
   "publishedAt": "2026-12-25",
   "downloaderCode": "7935478"
 }
