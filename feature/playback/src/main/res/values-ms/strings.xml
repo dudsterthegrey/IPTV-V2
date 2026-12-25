@@ -49,6 +49,5 @@
     <string name="player_volume_down">Perlahankan</string>
     <string name="player_volume_mute">Redam</string>
     <string name="player_volume_unmute">Nyahredam</string>
-    <string name="player_volume_device_hint" formatted="false">Menukar kelantangan peranti ini. Melebihi maksimum, aplikasi menguatkan bunyi perlahan.</string>
-    <string name="player_volume_app_hint" formatted="false">Kelantangan peranti ini dikawal oleh TV, jadi ini menukar kelantangan aplikasi. Melebihi 100%, aplikasi menguatkan bunyi perlahan.</string>
+    <string name="player_volume_app_hint" formatted="false">Kelantangan aplikasi, disimpan untuk setiap filem, rancangan dan saluran. Melebihi 100%, aplikasi menguatkan bunyi perlahan.</string>
 </resources>

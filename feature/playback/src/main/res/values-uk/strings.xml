@@ -49,6 +49,5 @@
     <string name="player_volume_down">Тихіше</string>
     <string name="player_volume_mute">Вимкнути звук</string>
     <string name="player_volume_unmute">Увімкнути звук</string>
-    <string name="player_volume_device_hint" formatted="false">Змінює гучність цього пристрою. Понад максимум застосунок підсилює тихий звук.</string>
-    <string name="player_volume_app_hint" formatted="false">Гучністю цього пристрою керує телевізор, тому змінюється гучність застосунку. Понад 100% застосунок підсилює тихий звук.</string>
+    <string name="player_volume_app_hint" formatted="false">Гучність застосунку зберігається для кожного фільму, серіалу й каналу. Понад 100% застосунок підсилює тихий звук.</string>
 </resources>

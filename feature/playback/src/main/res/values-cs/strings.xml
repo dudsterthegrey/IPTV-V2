@@ -49,6 +49,5 @@
     <string name="player_volume_down">Zeslabit</string>
     <string name="player_volume_mute">Ztlumit</string>
     <string name="player_volume_unmute">Zrušit ztlumení</string>
-    <string name="player_volume_device_hint" formatted="false">Mění hlasitost tohoto zařízení. Nad maximem aplikace zesílí tichý zvuk.</string>
-    <string name="player_volume_app_hint" formatted="false">Hlasitost tohoto zařízení řídí televizor, proto se mění hlasitost aplikace. Nad 100 % aplikace zesílí tichý zvuk.</string>
+    <string name="player_volume_app_hint" formatted="false">Hlasitost aplikace, uložená pro každý film, seriál i kanál. Nad 100 % aplikace zesílí tichý zvuk.</string>
 </resources>

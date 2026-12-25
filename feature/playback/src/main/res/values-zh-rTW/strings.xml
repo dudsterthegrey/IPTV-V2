@@ -49,6 +49,5 @@
     <string name="player_volume_down">調低音量</string>
     <string name="player_volume_mute">靜音</string>
     <string name="player_volume_unmute">取消靜音</string>
-    <string name="player_volume_device_hint" formatted="false">變更此裝置的音量。超過最大值後，應用程式會增強較小的聲音。</string>
-    <string name="player_volume_app_hint" formatted="false">此裝置的音量由電視控制，因此這裡變更的是應用程式音量。超過 100% 後，應用程式會增強較小的聲音。</string>
+    <string name="player_volume_app_hint" formatted="false">應用程式音量，所有電影、節目和頻道都會沿用。超過 100% 後，應用程式會增強較小的聲音。</string>
 </resources>

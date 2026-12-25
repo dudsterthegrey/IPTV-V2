@@ -49,6 +49,5 @@
     <string name="player_volume_down">Skru ned</string>
     <string name="player_volume_mute">Slå lyd fra</string>
     <string name="player_volume_unmute">Slå lyd til</string>
-    <string name="player_volume_device_hint" formatted="false">Ændrer enhedens lydstyrke. Over maksimum forstærker appen svag lyd.</string>
-    <string name="player_volume_app_hint" formatted="false">Enhedens lydstyrke styres af tv’et, så dette ændrer appens lydstyrke. Over 100 % forstærker appen svag lyd.</string>
+    <string name="player_volume_app_hint" formatted="false">Appens lydstyrke, gemt for alle film, serier og kanaler. Over 100 % forstærker appen svag lyd.</string>
 </resources>

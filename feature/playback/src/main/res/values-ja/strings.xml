@@ -49,6 +49,5 @@
     <string name="player_volume_down">音量を下げる</string>
     <string name="player_volume_mute">ミュート</string>
     <string name="player_volume_unmute">ミュート解除</string>
-    <string name="player_volume_device_hint" formatted="false">このデバイスの音量を変更します。最大を超えると、アプリが小さい音を増幅します。</string>
-    <string name="player_volume_app_hint" formatted="false">このデバイスの音量はテレビで制御されるため、アプリの音量を変更します。100%を超えると、アプリが小さい音を増幅します。</string>
+    <string name="player_volume_app_hint" formatted="false">アプリの音量です。すべての映画、番組、チャンネルで保持されます。100%を超えると、アプリが小さい音を増幅します。</string>
 </resources>

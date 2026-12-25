@@ -849,6 +849,8 @@ private fun PlayerLiveInfo(
             stringResource(if (isMuted) R.string.player_unmute else R.string.player_mute),
             onToggleMute
         ))
+        // Right after Mute, so it is reachable without the TV remote.
+        add(PlayerActionSpec("volume", stringResource(R.string.player_volume_title), onOpenVolume))
         add(PlayerActionSpec(
             "cast",
             stringResource(if (isCastConnected) R.string.player_stop_casting else R.string.player_cast),
@@ -879,7 +881,6 @@ private fun PlayerLiveInfo(
             onOpenIdleStandbyTimer
         ))
         add(PlayerActionSpec("brightness", stringResource(R.string.player_brightness_title), onOpenBrightness))
-        add(PlayerActionSpec("volume", stringResource(R.string.player_volume_title), onOpenVolume))
         add(PlayerActionSpec(
             "color_fix",
             stringResource(if (colorFixEnabled) R.string.player_color_fix_on else R.string.player_color_fix_off),
@@ -1140,6 +1141,8 @@ private fun PlayerVodInfo(
             stringResource(if (isMuted) R.string.player_unmute else R.string.player_mute),
             onToggleMute
         ))
+        // Right after Mute, so it is reachable without the TV remote.
+        add(PlayerActionSpec("volume", stringResource(R.string.player_volume_title), onOpenVolume))
         add(PlayerActionSpec("subtitles", stringResource(R.string.player_subs), onOpenSubtitleTracks))
         if (videoQualityCount > 0) {
             add(PlayerActionSpec("video_quality", stringResource(R.string.player_video_quality), onOpenVideoTracks))
@@ -1162,7 +1165,6 @@ private fun PlayerVodInfo(
             )
         )
         add(PlayerActionSpec("brightness", stringResource(R.string.player_brightness_title), onOpenBrightness))
-        add(PlayerActionSpec("volume", stringResource(R.string.player_volume_title), onOpenVolume))
         add(PlayerActionSpec(
             "color_fix",
             stringResource(if (colorFixEnabled) R.string.player_color_fix_on else R.string.player_color_fix_off),

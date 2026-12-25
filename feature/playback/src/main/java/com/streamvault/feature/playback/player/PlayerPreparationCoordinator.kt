@@ -207,6 +207,14 @@ class PlayerPreparationCoordinator @Inject constructor(
         temporaryPlaybackQualityPreference: ScopedPlaybackQualityPreference? = null,
         vodTrackPreferences: VodTrackPreferences? = null
     ) {
+        // The saved app volume, so every stream starts at the level the viewer last chose.
+        try {
+            engine.setVolume(playerPreferencesCoordinator.playerAppVolumePercent.first() / 100f)
+        } catch (cancelled: kotlinx.coroutines.CancellationException) {
+            throw cancelled
+        } catch (_: Exception) {
+        } catch (_: NullPointerException) {
+        }
         engine.setMuted(playerPreferencesCoordinator.playerMuted.first())
         engine.setPlaybackSpeed(
             if (contentType == ContentType.LIVE) {

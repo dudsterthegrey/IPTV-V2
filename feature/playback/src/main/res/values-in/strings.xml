@@ -49,6 +49,5 @@
     <string name="player_volume_down">Turunkan volume</string>
     <string name="player_volume_mute">Bisukan</string>
     <string name="player_volume_unmute">Bunyikan</string>
-    <string name="player_volume_device_hint" formatted="false">Mengubah volume perangkat ini. Di atas maksimum, aplikasi menguatkan suara pelan.</string>
-    <string name="player_volume_app_hint" formatted="false">Volume perangkat ini diatur oleh TV, jadi ini mengubah volume aplikasi. Di atas 100%, aplikasi menguatkan suara pelan.</string>
+    <string name="player_volume_app_hint" formatted="false">Volume aplikasi, tersimpan untuk setiap film, acara, dan saluran. Di atas 100%, aplikasi menguatkan suara pelan.</string>
 </resources>

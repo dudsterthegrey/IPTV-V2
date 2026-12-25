@@ -49,6 +49,5 @@
     <string name="player_volume_down">Volume omlaag</string>
     <string name="player_volume_mute">Dempen</string>
     <string name="player_volume_unmute">Dempen opheffen</string>
-    <string name="player_volume_device_hint" formatted="false">Wijzigt het volume van dit apparaat. Boven het maximum versterkt de app zacht geluid.</string>
-    <string name="player_volume_app_hint" formatted="false">Het volume van dit apparaat wordt door de tv geregeld, dus dit wijzigt het volume van de app. Boven 100% versterkt de app zacht geluid.</string>
+    <string name="player_volume_app_hint" formatted="false">Het volume van de app, bewaard voor elke film, serie en zender. Boven 100% versterkt de app zacht geluid.</string>
 </resources>

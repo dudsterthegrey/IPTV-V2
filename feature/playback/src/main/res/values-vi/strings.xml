@@ -49,6 +49,5 @@
     <string name="player_volume_down">Giảm âm lượng</string>
     <string name="player_volume_mute">Tắt tiếng</string>
     <string name="player_volume_unmute">Bật tiếng</string>
-    <string name="player_volume_device_hint" formatted="false">Thay đổi âm lượng của thiết bị này. Vượt mức tối đa, ứng dụng sẽ khuếch đại âm thanh nhỏ.</string>
-    <string name="player_volume_app_hint" formatted="false">Âm lượng của thiết bị này do TV điều khiển, nên mục này thay đổi âm lượng của ứng dụng. Trên 100%, ứng dụng sẽ khuếch đại âm thanh nhỏ.</string>
+    <string name="player_volume_app_hint" formatted="false">Âm lượng của ứng dụng, được giữ cho mọi phim, chương trình và kênh. Trên 100%, ứng dụng sẽ khuếch đại âm thanh nhỏ.</string>
 </resources>

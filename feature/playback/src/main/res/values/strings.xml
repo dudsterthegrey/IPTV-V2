@@ -58,6 +58,5 @@
     <string name="player_volume_down">Volume down</string>
     <string name="player_volume_mute">Mute</string>
     <string name="player_volume_unmute">Unmute</string>
-    <string name="player_volume_device_hint" formatted="false">Changes this device’s volume. Above the maximum, the app boosts quiet sound.</string>
-    <string name="player_volume_app_hint" formatted="false">This device’s volume is set by the TV, so this changes the app’s volume. Above 100%, the app boosts quiet sound.</string>
+    <string name="player_volume_app_hint" formatted="false">The app’s volume, kept for every movie, show and channel. Above 100%, the app boosts quiet sound.</string>
 </resources>

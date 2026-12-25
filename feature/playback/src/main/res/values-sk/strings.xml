@@ -49,6 +49,5 @@
     <string name="player_volume_down">Znížiť hlasitosť</string>
     <string name="player_volume_mute">Stlmiť</string>
     <string name="player_volume_unmute">Zrušiť stlmenie</string>
-    <string name="player_volume_device_hint" formatted="false">Mení hlasitosť tohto zariadenia. Nad maximom aplikácia zosilní tichý zvuk.</string>
-    <string name="player_volume_app_hint" formatted="false">Hlasitosť tohto zariadenia ovláda televízor, preto sa mení hlasitosť aplikácie. Nad 100 % aplikácia zosilní tichý zvuk.</string>
+    <string name="player_volume_app_hint" formatted="false">Hlasitosť aplikácie, uložená pre každý film, seriál aj kanál. Nad 100 % aplikácia zosilní tichý zvuk.</string>
 </resources>

@@ -49,6 +49,5 @@
     <string name="player_volume_down">Намали</string>
     <string name="player_volume_mute">Исклучи звук</string>
     <string name="player_volume_unmute">Вклучи звук</string>
-    <string name="player_volume_device_hint" formatted="false">Ја менува јачината на звукот на овој уред. Над максимумот апликацијата го засилува тивкиот звук.</string>
-    <string name="player_volume_app_hint" formatted="false">Јачината на звукот на овој уред ја контролира телевизорот, па ова ја менува јачината на апликацијата. Над 100% апликацијата го засилува тивкиот звук.</string>
+    <string name="player_volume_app_hint" formatted="false">Јачината на звукот на апликацијата, зачувана за секој филм, серија и канал. Над 100% апликацијата го засилува тивкиот звук.</string>
 </resources>

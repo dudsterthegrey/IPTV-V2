@@ -49,6 +49,5 @@
     <string name="player_volume_down">Baisser le volume</string>
     <string name="player_volume_mute">Couper le son</string>
     <string name="player_volume_unmute">Rétablir le son</string>
-    <string name="player_volume_device_hint" formatted="false">Modifie le volume de cet appareil. Au-delà du maximum, l’app amplifie les sons faibles.</string>
-    <string name="player_volume_app_hint" formatted="false">Le volume de cet appareil est géré par le téléviseur : ceci modifie donc le volume de l’app. Au-delà de 100 %, l’app amplifie les sons faibles.</string>
+    <string name="player_volume_app_hint" formatted="false">Le volume de l’app, conservé pour chaque film, série et chaîne. Au-delà de 100 %, l’app amplifie les sons faibles.</string>
 </resources>

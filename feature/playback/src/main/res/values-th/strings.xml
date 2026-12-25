@@ -49,6 +49,5 @@
     <string name="player_volume_down">ลดเสียง</string>
     <string name="player_volume_mute">ปิดเสียง</string>
     <string name="player_volume_unmute">เปิดเสียง</string>
-    <string name="player_volume_device_hint" formatted="false">เปลี่ยนระดับเสียงของอุปกรณ์นี้ เมื่อเกินระดับสูงสุด แอปจะขยายเสียงที่เบา</string>
-    <string name="player_volume_app_hint" formatted="false">ระดับเสียงของอุปกรณ์นี้ควบคุมโดยทีวี จึงเปลี่ยนระดับเสียงของแอปแทน เมื่อเกิน 100% แอปจะขยายเสียงที่เบา</string>
+    <string name="player_volume_app_hint" formatted="false">ระดับเสียงของแอป ซึ่งจำไว้สำหรับทุกภาพยนตร์ รายการ และช่อง เมื่อเกิน 100% แอปจะขยายเสียงที่เบา</string>
 </resources>

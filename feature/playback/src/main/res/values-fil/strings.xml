@@ -49,6 +49,5 @@
     <string name="player_volume_down">Hinaan</string>
     <string name="player_volume_mute">I-mute</string>
     <string name="player_volume_unmute">I-unmute</string>
-    <string name="player_volume_device_hint" formatted="false">Binabago ang volume ng device na ito. Lampas sa maximum, pinalalakas ng app ang mahinang tunog.</string>
-    <string name="player_volume_app_hint" formatted="false">Ang TV ang kumokontrol sa volume ng device na ito, kaya ang volume ng app ang nababago. Lampas sa 100%, pinalalakas ng app ang mahinang tunog.</string>
+    <string name="player_volume_app_hint" formatted="false">Ang volume ng app, naka-save para sa bawat pelikula, palabas at channel. Lampas sa 100%, pinalalakas ng app ang mahinang tunog.</string>
 </resources>

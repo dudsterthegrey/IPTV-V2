@@ -49,6 +49,5 @@
     <string name="player_volume_down">Utišaj</string>
     <string name="player_volume_mute">Isključi zvuk</string>
     <string name="player_volume_unmute">Uključi zvuk</string>
-    <string name="player_volume_device_hint" formatted="false">Mijenja glasnoću ovog uređaja. Iznad maksimuma aplikacija pojačava tihi zvuk.</string>
-    <string name="player_volume_app_hint" formatted="false">Glasnoću ovog uređaja upravlja televizor pa se mijenja glasnoća aplikacije. Iznad 100 % aplikacija pojačava tihi zvuk.</string>
+    <string name="player_volume_app_hint" formatted="false">Glasnoća aplikacije, spremljena za svaki film, seriju i kanal. Iznad 100 % aplikacija pojačava tihi zvuk.</string>
 </resources>

@@ -49,6 +49,5 @@
     <string name="player_volume_down">Μείωση έντασης</string>
     <string name="player_volume_mute">Σίγαση</string>
     <string name="player_volume_unmute">Κατάργηση σίγασης</string>
-    <string name="player_volume_device_hint" formatted="false">Αλλάζει την ένταση αυτής της συσκευής. Πάνω από το μέγιστο, η εφαρμογή ενισχύει τον χαμηλό ήχο.</string>
-    <string name="player_volume_app_hint" formatted="false">Την ένταση αυτής της συσκευής την ελέγχει η τηλεόραση, οπότε αλλάζει η ένταση της εφαρμογής. Πάνω από 100%, η εφαρμογή ενισχύει τον χαμηλό ήχο.</string>
+    <string name="player_volume_app_hint" formatted="false">Η ένταση της εφαρμογής, αποθηκευμένη για κάθε ταινία, σειρά και κανάλι. Πάνω από 100%, η εφαρμογή ενισχύει τον χαμηλό ήχο.</string>
 </resources>

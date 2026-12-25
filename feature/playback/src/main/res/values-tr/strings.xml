@@ -49,6 +49,5 @@
     <string name="player_volume_down">Sesi kıs</string>
     <string name="player_volume_mute">Sessize al</string>
     <string name="player_volume_unmute">Sesi aç (sessizden)</string>
-    <string name="player_volume_device_hint" formatted="false">Bu cihazın ses düzeyini değiştirir. En yüksek düzeyin üstünde uygulama kısık sesi güçlendirir.</string>
-    <string name="player_volume_app_hint" formatted="false">Bu cihazın ses düzeyini TV yönetir, bu yüzden uygulamanın ses düzeyi değişir. %100’ün üstünde uygulama kısık sesi güçlendirir.</string>
+    <string name="player_volume_app_hint" formatted="false">Uygulamanın ses düzeyi; her film, dizi ve kanal için saklanır. %100’ün üstünde uygulama kısık sesi güçlendirir.</string>
 </resources>

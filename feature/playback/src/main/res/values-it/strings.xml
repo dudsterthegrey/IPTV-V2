@@ -49,6 +49,5 @@
     <string name="player_volume_down">Abbassa volume</string>
     <string name="player_volume_mute">Disattiva audio</string>
     <string name="player_volume_unmute">Riattiva audio</string>
-    <string name="player_volume_device_hint" formatted="false">Cambia il volume di questo dispositivo. Oltre il massimo, l’app amplifica i suoni deboli.</string>
-    <string name="player_volume_app_hint" formatted="false">Il volume di questo dispositivo è gestito dalla TV, quindi questo cambia il volume dell’app. Oltre il 100%, l’app amplifica i suoni deboli.</string>
+    <string name="player_volume_app_hint" formatted="false">Il volume dell’app, salvato per ogni film, serie e canale. Oltre il 100%, l’app amplifica i suoni deboli.</string>
 </resources>

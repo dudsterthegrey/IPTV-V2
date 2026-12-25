@@ -49,6 +49,5 @@
     <string name="player_volume_down">Ul volumin</string>
     <string name="player_volume_mute">Hiq zërin</string>
     <string name="player_volume_unmute">Kthe zërin</string>
-    <string name="player_volume_device_hint" formatted="false">Ndryshon volumin e kësaj pajisjeje. Mbi maksimumin, aplikacioni përforcon zërin e ulët.</string>
-    <string name="player_volume_app_hint" formatted="false">Volumi i kësaj pajisjeje kontrollohet nga televizori, prandaj kjo ndryshon volumin e aplikacionit. Mbi 100%, aplikacioni përforcon zërin e ulët.</string>
+    <string name="player_volume_app_hint" formatted="false">Volumi i aplikacionit, i ruajtur për çdo film, serial dhe kanal. Mbi 100%, aplikacioni përforcon zërin e ulët.</string>
 </resources>

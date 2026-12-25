@@ -88,9 +88,7 @@ internal fun PlayerVolumeDialog(
                     color = Color.White
                 )
                 Text(
-                    text = stringResource(
-                        if (state.usesDeviceVolume) R.string.player_volume_device_hint else R.string.player_volume_app_hint
-                    ),
+                    text = stringResource(R.string.player_volume_app_hint),
                     style = MaterialTheme.typography.bodySmall,
                     color = Color.White.copy(alpha = 0.7f)
                 )
