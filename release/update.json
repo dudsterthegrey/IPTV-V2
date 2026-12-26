@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.27",
-  "versionCode": 32,
+  "versionName": "2.1.28",
+  "versionCode": 33,
   "downloadUrl": "https://raw.githubusercontent.com/dudsterthegrey/IPTV-V2/main/release/IPTVPlayer-V2-2.0.0.apk",
-  "sha256": "043ee531e375db25b376b8fe61de59503338a31fdcd1591cd38295ba90a19f07",
-  "releaseNotes": "Picture dimmer next to Volume, and reset for volume and dimmer in Settings (2.1.27)",
+  "sha256": "1edfd0f45f10899ece22e87fc1e0fb61f78407ab8f3ef2e72c4d24b1732d646d",
+  "releaseNotes": "Volume moves 1% at a time from 10% down (2.1.28)",
   "publishedAt": "2026-12-26",
   "downloaderCode": "7935478"
 }
