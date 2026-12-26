@@ -15,6 +15,17 @@ class PlayerVolumeActionsTest {
     }
 
     @Test
+    fun `from 10 down the volume moves one percent at a time`() {
+        assertThat(nextAppVolumePercent(20, up = false)).isEqualTo(10)
+        assertThat(nextAppVolumePercent(10, up = false)).isEqualTo(9)
+        assertThat(nextAppVolumePercent(9, up = false)).isEqualTo(8)
+        assertThat(nextAppVolumePercent(1, up = false)).isEqualTo(0)
+        assertThat(nextAppVolumePercent(0, up = true)).isEqualTo(1)
+        assertThat(nextAppVolumePercent(9, up = true)).isEqualTo(10)
+        assertThat(nextAppVolumePercent(10, up = true)).isEqualTo(20)
+    }
+
+    @Test
     fun `boost steps go up to the last step and back down to off`() {
         assertThat(nextVolumeBoostDb(0)).isEqualTo(3)
         assertThat(nextVolumeBoostDb(6)).isEqualTo(10)

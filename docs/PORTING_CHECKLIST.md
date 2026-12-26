@@ -341,7 +341,7 @@ Built and unit-tested, but not yet tried with real shows. Use the TV emulator (`
   episode the viewer opened.
 - Volume (`PlayerVolumeActions`, `PlayerVolumeDialog`): a button next to Settings in the movie and
   episode bar, Settings > Volume, and a Volume action right after Mute in the live controls. It
-  sets the app's own volume (`player_app_volume_percent`, steps of 10%), saved and applied to every
+  sets the app's own volume (`player_app_volume_percent`, steps of 10%, 1% from 10% down), saved and applied to every
   stream on prepare. Past 100% it adds the loudness boost (3, 6, 10 dB); down removes boost first.
   It does not move the system volume: HDMI boxes pin it at maximum while reporting it adjustable,
   so lowering it did nothing (2.1.25).

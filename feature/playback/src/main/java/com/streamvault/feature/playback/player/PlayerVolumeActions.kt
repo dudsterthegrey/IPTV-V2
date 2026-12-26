@@ -29,12 +29,20 @@ internal fun nextVolumeBoostDb(current: Int): Int? = PLAYER_VOLUME_BOOST_STEPS_D
 /** The next boost step down; 0 turns the boost off. */
 internal fun previousVolumeBoostDb(current: Int): Int = PLAYER_VOLUME_BOOST_STEPS_DB.lastOrNull { it < current } ?: 0
 
-internal fun nextAppVolumePercent(current: Int, up: Boolean): Int =
-    if (up) {
-        ((current / PLAYER_APP_VOLUME_STEP) + 1) * PLAYER_APP_VOLUME_STEP
-    } else {
-        ((current + PLAYER_APP_VOLUME_STEP - 1) / PLAYER_APP_VOLUME_STEP - 1) * PLAYER_APP_VOLUME_STEP
-    }.coerceIn(0, 100)
+/** Below this level the volume moves 1% at a time, for fine control of quiet listening. */
+internal const val PLAYER_APP_VOLUME_FINE_BELOW = 10
+
+internal fun nextAppVolumePercent(current: Int, up: Boolean): Int {
+    val level = current.coerceIn(0, 100)
+    val next = when {
+        // 0-10: one percent per press (10 -> 9 down, 9 -> 10 up).
+        up && level < PLAYER_APP_VOLUME_FINE_BELOW -> level + 1
+        !up && level <= PLAYER_APP_VOLUME_FINE_BELOW -> level - 1
+        up -> ((level / PLAYER_APP_VOLUME_STEP) + 1) * PLAYER_APP_VOLUME_STEP
+        else -> ((level + PLAYER_APP_VOLUME_STEP - 1) / PLAYER_APP_VOLUME_STEP - 1) * PLAYER_APP_VOLUME_STEP
+    }
+    return next.coerceIn(0, 100)
+}
 
 /** Re-reads the saved volume into [PlayerViewModel.volumeState]. */
 fun PlayerViewModel.refreshVolumeState() {
