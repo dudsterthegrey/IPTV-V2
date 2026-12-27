@@ -58,4 +58,5 @@
     <string name="player_dimmer_high">مرتفع</string>
     <string name="player_dimmer_max">أقصى</string>
     <string name="player_dimmer_value">المعتّم: %1$s</string>
+    <string name="player_play_from_beginning">التشغيل من البداية</string>
 </resources>

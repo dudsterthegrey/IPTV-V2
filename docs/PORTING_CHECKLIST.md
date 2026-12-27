@@ -373,3 +373,10 @@ Built and unit-tested, but not yet tried with real shows. Use the TV emulator (`
   final position save). It runs even if the app is frozen or closed right after.
 - Pulls read every page of changed items (`pullPagesSince`, 500 per page, up to 20 pages) instead
   of one page of 500, so newer progress is not stuck behind older items after binge-watching.
+
+## VOD transport row (2.1.31)
+
+- Play from beginning (RestartAlt) is the first transport button for movies and episodes:
+  seeks to 0 and plays.
+- Chapter jumps show only when the file has chapters (`showChapterAction`) and use double-arrow
+  icons, so they are no longer mistaken for the previous/next episode buttons (SkipPrevious/SkipNext).

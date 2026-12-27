@@ -169,6 +169,10 @@ internal fun PlayerControlsOverlayHost(
             onSeekPreviousChapter = {
                 vodOverlayState.previousChapterTargetMs?.let(viewModel::seekTo)
             },
+            onRestart = {
+                viewModel.seekTo(0L)
+                viewModel.play()
+            },
             onSeekNextChapter = {
                 vodOverlayState.nextChapterTargetMs?.let(viewModel::seekTo)
             },

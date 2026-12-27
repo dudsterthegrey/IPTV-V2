@@ -58,4 +58,5 @@
     <string name="player_dimmer_high">Yüksek</string>
     <string name="player_dimmer_max">En yüksek</string>
     <string name="player_dimmer_value">Karartıcı: %1$s</string>
+    <string name="player_play_from_beginning">Baştan oynat</string>
 </resources>

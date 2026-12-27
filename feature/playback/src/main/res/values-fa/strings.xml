@@ -58,4 +58,5 @@
     <string name="player_dimmer_high">زیاد</string>
     <string name="player_dimmer_max">حداکثر</string>
     <string name="player_dimmer_value">کم‌نور کننده: %1$s</string>
+    <string name="player_play_from_beginning">پخش از ابتدا</string>
 </resources>

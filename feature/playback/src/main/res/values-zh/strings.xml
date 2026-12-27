@@ -58,4 +58,5 @@
     <string name="player_dimmer_high">高</string>
     <string name="player_dimmer_max">最大</string>
     <string name="player_dimmer_value">调暗：%1$s</string>
+    <string name="player_play_from_beginning">从头播放</string>
 </resources>

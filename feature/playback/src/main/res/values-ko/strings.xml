@@ -58,4 +58,5 @@
     <string name="player_dimmer_high">강하게</string>
     <string name="player_dimmer_max">최대</string>
     <string name="player_dimmer_value">밝기 줄이기: %1$s</string>
+    <string name="player_play_from_beginning">처음부터 재생</string>
 </resources>

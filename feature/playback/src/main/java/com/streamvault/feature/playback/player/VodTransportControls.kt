@@ -8,8 +8,9 @@ import androidx.compose.material.icons.filled.Forward10
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Replay10
-import androidx.compose.material.icons.filled.SkipNext
-import androidx.compose.material.icons.filled.SkipPrevious
+import androidx.compose.material.icons.filled.KeyboardDoubleArrowRight
+import androidx.compose.material.icons.filled.KeyboardDoubleArrowLeft
+import androidx.compose.material.icons.filled.RestartAlt
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -30,6 +31,8 @@ internal fun VodTransportControls(
     timelineFocusRequester: FocusRequester,
     canSeekPreviousChapter: Boolean,
     canSeekNextChapter: Boolean,
+    showChapterButtons: Boolean,
+    onRestart: () -> Unit,
     onSeekPreviousChapter: () -> Unit,
     onSeekBackward: () -> Unit,
     onTogglePlayPause: () -> Unit,
@@ -43,11 +46,20 @@ internal fun VodTransportControls(
         verticalAlignment = Alignment.CenterVertically
     ) {
         VodTransportButton(
-            icon = Icons.Default.SkipPrevious,
-            label = stringResource(R.string.player_previous_chapter),
-            enabled = canSeekPreviousChapter,
-            onClick = onSeekPreviousChapter
+            icon = Icons.Default.RestartAlt,
+            label = stringResource(R.string.player_play_from_beginning),
+            onClick = onRestart
         )
+        // Chapter jumps only when the file has chapters, with their own icons, so they are not
+        // mistaken for the previous/next episode buttons.
+        if (showChapterButtons) {
+            VodTransportButton(
+                icon = Icons.Default.KeyboardDoubleArrowLeft,
+                label = stringResource(R.string.player_previous_chapter),
+                enabled = canSeekPreviousChapter,
+                onClick = onSeekPreviousChapter
+            )
+        }
         VodTransportButton(
             icon = Icons.Default.Replay10,
             label = stringResource(R.string.player_rewind_10_seconds),
@@ -72,12 +84,14 @@ internal fun VodTransportControls(
             label = stringResource(R.string.player_forward_10_seconds),
             onClick = onSeekForward
         )
-        VodTransportButton(
-            icon = Icons.Default.SkipNext,
-            label = stringResource(R.string.player_next_chapter),
-            enabled = canSeekNextChapter,
-            onClick = onSeekNextChapter
-        )
+        if (showChapterButtons) {
+            VodTransportButton(
+                icon = Icons.Default.KeyboardDoubleArrowRight,
+                label = stringResource(R.string.player_next_chapter),
+                enabled = canSeekNextChapter,
+                onClick = onSeekNextChapter
+            )
+        }
     }
 }
 
