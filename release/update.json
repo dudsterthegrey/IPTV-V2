@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.29",
-  "versionCode": 34,
+  "versionName": "2.1.30",
+  "versionCode": 35,
   "downloadUrl": "https://raw.githubusercontent.com/dudsterthegrey/IPTV-V2/main/release/IPTVPlayer-V2-2.0.0.apk",
-  "sha256": "b3baade535f26e4ad82e4ec2c3a01e2ad7626cf27aea2193dcdaa2434c88e859",
-  "releaseNotes": "Fix blue faces in movies and series on the Fire TV Stick 4K Max (2.1.29)",
+  "sha256": "fb6af4c74c7709146aa8664b6b75eb73957976c4e82398a3fe9a864f6c3bba3e",
+  "releaseNotes": "Sync watch progress when the app or TV turns off and when it comes back (2.1.30)",
   "publishedAt": "2026-12-27",
   "downloaderCode": "7935478"
 }
