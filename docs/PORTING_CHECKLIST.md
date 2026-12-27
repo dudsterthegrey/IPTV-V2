@@ -332,7 +332,11 @@ Built and unit-tested, but not yet tried with real shows. Use the TV emulator (`
   Focus starts on Keep. Subtitle files otherwise stay in `filesDir/subtitles/opensubtitles`.
 - Movie settings have Diagnostics (video codec, profile, bit depth, colour) and a Dolby Vision
   switch. With Dolby Vision off, the player hides Dolby Vision decoders, so profile 8 and 9 files
-  play their HDR10/SDR base layer on the HEVC/AVC decoder (Fire TV Stick 4K Max showed blue faces).
+  play their HDR10/SDR base layer on the HEVC/AVC decoder.
+- Blue faces on the Fire TV Stick 4K Max (AFTKA, mt8696, Fire OS 7) were not Dolby Vision: with Video
+  Surface on Auto, movies used a TextureView, and that chip's GPU swaps the two colour channels of
+  decoded video. Auto now picks SurfaceView on mt8696 (`AutoSurfacePolicy`). ADB screenshots go
+  through the GPU too, so they stay blue even when the TV is right.
 - Streams (`PlayerStreamOptions`): the swap button after the intro flag, and Settings > Streams,
   list other copies of the playing movie or episode on the same provider: the library's duplicate
   group plus title search (same title key, year within one). The quick popup plays the next copy;

@@ -168,8 +168,6 @@ class Media3PlayerEngine @Inject constructor(
 
     companion object {
         private const val TAG = "Media3PlayerEngine"
-        private const val LEGACY_TEXTURE_VIEW_MAX_SDK = Build.VERSION_CODES.N_MR1
-        private const val FIRE_TV_MEDIATEK_TEXTURE_VIEW_MAX_SDK = Build.VERSION_CODES.P
         private const val TEXTURE_VIEW_STARTUP_TIMEOUT_MS = 9_000L
         private const val TEXTURE_VIEW_BUFFERED_STARTUP_THRESHOLD_MS = 4_000L
         private const val LIVE_HLS_STARTUP_GRACE_MS = 15_000L
@@ -2547,12 +2545,11 @@ class Media3PlayerEngine @Inject constructor(
         }
     }
 
-    private fun shouldPreferTextureViewForAutoSurface(): Boolean {
-        if (Build.VERSION.SDK_INT <= LEGACY_TEXTURE_VIEW_MAX_SDK) return true
-        return Build.MANUFACTURER.equals("Amazon", ignoreCase = true) &&
-            Build.HARDWARE.orEmpty().startsWith("mt", ignoreCase = true) &&
-            Build.VERSION.SDK_INT <= FIRE_TV_MEDIATEK_TEXTURE_VIEW_MAX_SDK
-    }
+    private fun shouldPreferTextureViewForAutoSurface(): Boolean = prefersTextureViewForAutoSurface(
+        sdkInt = Build.VERSION.SDK_INT,
+        manufacturer = Build.MANUFACTURER.orEmpty(),
+        hardware = Build.HARDWARE.orEmpty()
+    )
 
     private fun shouldForceSurfaceViewForFireTvLiveHls(): Boolean {
         return Build.MANUFACTURER.equals("Amazon", ignoreCase = true) &&
