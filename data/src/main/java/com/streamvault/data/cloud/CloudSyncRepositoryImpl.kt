@@ -210,7 +210,7 @@ class CloudSyncRepositoryImpl @Inject constructor(
         val lastPulled = prefs.getLong(KEY_LAST_PULLED_AT, 0L)
         // Device clocks differ, so look back a little and rely on lastWatchedAt to skip repeats.
         val since = (lastPulled - PULL_OVERLAP_MS).coerceAtLeast(0L)
-        val documents = firebase.historyUpdatedSince(since)
+        val documents = pullAllSince(since)
         val localProviders = providerRepository.getProviders().first().associateBy { providerKeyOf(it.serverUrl, it.username) }
         var newestSeen = lastPulled
         val profileKeys = HashMap<Long, String>()
@@ -224,6 +224,12 @@ class CloudSyncRepositoryImpl @Inject constructor(
         }
         prefs.edit().putLong(KEY_LAST_PULLED_AT, newestSeen).apply()
     }
+
+    /** Every document changed since [since], page by page (see [pullPagesSince]). */
+    private suspend fun pullAllSince(since: Long): List<JSONObject> =
+        pullPagesSince(since, PULL_PAGE_SIZE, MAX_PULL_PAGES, { it.long("updatedAt") }) { cursor, size ->
+            firebase.historyUpdatedSince(cursor, size)
+        }
 
     private suspend fun applyRemote(providerId: Long, fields: JSONObject) {
         val type = runCatching { ContentType.valueOf(fields.str("contentType")) }.getOrNull() ?: return
@@ -312,5 +318,33 @@ class CloudSyncRepositoryImpl @Inject constructor(
         const val KEY_LAST_SYNCED_AT = "last_synced_at"
         const val PUSH_SCAN_LIMIT = 200
         const val PULL_OVERLAP_MS = 3L * 24 * 60 * 60 * 1000
+        const val PULL_PAGE_SIZE = 500
+        const val MAX_PULL_PAGES = 20
     }
+}
+
+/**
+ * Reads pages of items changed after [since] until a page comes back short. A single page could
+ * hold only older items (a long look-back after binge-watching), leaving newer progress behind it.
+ * Each next page starts one millisecond before the newest item seen, since items saved in that
+ * same millisecond would otherwise be skipped by the "greater than" query; repeats are harmless.
+ */
+internal suspend fun <T> pullPagesSince(
+    since: Long,
+    pageSize: Int,
+    maxPages: Int,
+    updatedAt: (T) -> Long,
+    fetchPage: suspend (cursor: Long, pageSize: Int) -> List<T>,
+): List<T> {
+    val all = ArrayList<T>()
+    var cursor = since
+    repeat(maxPages) {
+        val page = fetchPage(cursor, pageSize)
+        all += page
+        if (page.size < pageSize) return all
+        val next = page.maxOf(updatedAt) - 1
+        if (next <= cursor) return all
+        cursor = next
+    }
+    return all
 }

@@ -363,3 +363,13 @@ Built and unit-tested, but not yet tried with real shows. Use the TV emulator (`
 - All on-screen text goes in `strings.xml` and must be translated for every locale in
   `app/src/main/res/xml/locales_config.xml` (see `AGENTS.md`).
 - Keep the About screen credit to StreamVault / David Nashash and its links (license requirement).
+
+## Cross-device watch progress timing (2.1.29)
+
+- `CloudSyncRunner` also syncs as soon as the app comes back on screen (skipped if a sync finished
+  in the last 15 s), so another TV's progress shows up at once instead of up to 5 minutes later.
+- When the app leaves the screen (Home, another app, or the TV turning off), it enqueues
+  `CloudSyncWorker` (WorkManager, needs network, retries with backoff, waits 2 s for the player's
+  final position save). It runs even if the app is frozen or closed right after.
+- Pulls read every page of changed items (`pullPagesSince`, 500 per page, up to 20 pages) instead
+  of one page of 500, so newer progress is not stuck behind older items after binge-watching.
